@@ -3205,7 +3205,7 @@
    "brand": "corteiz",
    "date": "2026-11-28",
    "id": "corteiz-2026-11-28",
-   "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZBOMBER_OLIVE_01.png?v=1756984805",
+   "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZHELMUTBAG_GREENCAMO_01.png?v=1753360213",
    "method": "FCFS",
    "name": "Peças novas na loja",
    "origin": "shopify",
@@ -3213,42 +3213,74 @@
     {
      "available": true,
      "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZBOMBER_OLIVE_01.png?v=1756984805",
-     "name": "GUERILLAZ HEAVY DUTY BOMBER [OLIVE]",
-     "price": 120.0,
-     "url": "https://www.crtz.xyz/products/guerillaz-heavy-duty-bomber-olive"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/2LAYERSHUKUPANT_DESERTCAMO_01.png?v=1756984804",
-     "name": "DUAL-LAYER LITEWORK PANT [DESERT CAMO]",
-     "price": 65.0,
-     "url": "https://www.crtz.xyz/products/dual-layer-litework-pant-desert-camo"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/Sunglasses_Blue_02.png?v=1726478438",
-     "name": "SPORTEIZ SUNGLASSES [BLUE]",
-     "price": 60.0,
-     "url": "https://www.crtz.xyz/products/sporteiz-sunglasses-blue"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/1RAGLANLS_WHITEBLACK_01.png?v=1756984857",
-     "name": "NUMBER 1 RAGLAN LS [BLACK]",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZHELMUTBAG_GREENCAMO_01.png?v=1753360213",
+     "name": "GUERILLAZ HELMUT BAG [GREEN CAMO]",
      "price": 45.0,
-     "url": "https://www.crtz.xyz/products/number-1-raglan-ls-black"
+     "url": "https://www.crtz.xyz/products/guerillaz-helmut-bag-green-camo"
     },
     {
      "available": true,
      "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZCONVERTIBLEJACKET_GREENCAMO_01_c23044de-9809-4dc8-be3b-7b7514f84d77.png?v=1756984813",
-     "name": "GUERILLAZ JACKET [GREEN CAMO]",
-     "price": 95.0,
-     "url": "https://www.crtz.xyz/products/guerillaz-jacket-green-camo"
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZCONVERTIBLEPANTS_GREENCAMO_01.png?v=1756984812",
+     "name": "GUERILLAZ CONVERTIBLE PANT [GREEN CAMO]",
+     "price": 96.0,
+     "url": "https://www.crtz.xyz/products/guerillaz-convertible-pant-green-camo"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRESTARCHTRACKJACKET_BLACK_01.png?v=1756985056",
+     "name": "CREST ARCH TRACK JACKET [BLACK]",
+     "price": 65.0,
+     "url": "https://www.crtz.xyz/products/crest-arch-track-jacket-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/Sunglasses_Tortoise_02.png?v=1726478598",
+     "name": "SPORTEIZ SUNGLASSES [TORTOISE]",
+     "price": 60.0,
+     "url": "https://www.crtz.xyz/products/sporteiz-sunglasses-tortoise"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/97HEAVYWEIGHTRAGLANLS_BURGUNDY_01.png?v=1756984856",
+     "name": "97 HEAVYWEIGHT RAGLAN LS [BURGUNDY]",
+     "price": 52.5,
+     "url": "https://www.crtz.xyz/products/97-heavyweight-raglan-ls-burgundy"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZCARGOPANT_TAN_01_b2c4191b-e2e1-4e8b-99f6-68ba64d87487.png?v=1766062962",
+     "name": "GUERILLAZ CARGO PANT [TAN]",
+     "price": 72.0,
+     "url": "https://www.crtz.xyz/products/guerillaz-cargo-pant-tan"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/OpenMeshPanelJersey_BlueOrange_01.png?v=1756984899",
+     "name": "OPEN MESH PANEL JERSEY [BLUE/ORANGE]",
+     "price": 48.0,
+     "url": "https://www.crtz.xyz/products/open-mesh-panel-jersey-blue-orange"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/OpenMeshPanelJersey_PurpleYellow_01.png?v=1756984900",
+     "name": "OPEN MESH PANEL JERSEY [NAVY/YELLOW]",
+     "price": 48.0,
+     "url": "https://www.crtz.xyz/products/open-mesh-panel-jersey-navy-yellow"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/OpenMeshPanelJersey_BlackWhite_01.png?v=1756984902",
+     "name": "OPEN MESH PANEL JERSEY [BLACK]",
+     "price": 48.0,
+     "url": "https://www.crtz.xyz/products/open-mesh-panel-jersey-black"
     }
    ],
    "sources": [
@@ -3258,7 +3290,7 @@
     }
    ],
    "status": "confirmado",
-   "time": "19:37"
+   "time": "22:37"
   },
   {
    "brand": "nike",
