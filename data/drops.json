@@ -3205,7 +3205,7 @@
    "brand": "corteiz",
    "date": "2026-11-28",
    "id": "corteiz-2026-11-28",
-   "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ROYALEHEAVYWEIGHTGREY.png?v=1756985020",
+   "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZBOMBER_OLIVE_01.png?v=1756984805",
    "method": "FCFS",
    "name": "Peças novas na loja",
    "origin": "shopify",
@@ -3213,242 +3213,42 @@
     {
      "available": true,
      "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ROYALEHEAVYWEIGHTGREY.png?v=1756985020",
-     "name": "ROYALE HEAVYWEIGHT TEE LS [HEATHER GREY]",
-     "price": 60.0,
-     "url": "https://www.crtz.xyz/products/royale-heavyweight-tee-ls-heather-grey"
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZBOMBER_OLIVE_01.png?v=1756984805",
+     "name": "GUERILLAZ HEAVY DUTY BOMBER [OLIVE]",
+     "price": 120.0,
+     "url": "https://www.crtz.xyz/products/guerillaz-heavy-duty-bomber-olive"
     },
     {
      "available": true,
      "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRESTARCHTRACKJACKET_TRIPLEBLACK_01.png?v=1763033809",
-     "name": "CREST ARCH TRACK JACKET [TRIPLE BLACK]",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/2LAYERSHUKUPANT_DESERTCAMO_01.png?v=1756984804",
+     "name": "DUAL-LAYER LITEWORK PANT [DESERT CAMO]",
      "price": 65.0,
-     "url": "https://www.crtz.xyz/products/crest-arch-track-jacket-triple-black"
+     "url": "https://www.crtz.xyz/products/dual-layer-litework-pant-desert-camo"
     },
     {
      "available": true,
      "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRESTCHAINSTITCHDENIMTRUCKER_WASHEDBLACK_01.png?v=1756984867",
-     "name": "CREST CHAINSTITCH DENIM JACKET [WASHED BLACK]",
-     "price": 98.0,
-     "url": "https://www.crtz.xyz/products/crest-chainstitch-denim-jacket-washed-black"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/IslandBaggyJeans_Black_01.png?v=1756985279",
-     "name": "ISLAND BAGGY JEANS [WASHED BLACK]",
-     "price": 104.0,
-     "url": "https://www.crtz.xyz/products/island-baggy-jeans-washed-black"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZCARGOS_BLACK_01_0c8ecc80-80e7-445f-8032-70a8155879c3.png?v=1761822678",
-     "name": "ALCATRAZ CARGO PANT [BLACK]",
-     "price": 100.0,
-     "url": "https://www.crtz.xyz/products/alcatraz-cargo-pant-black"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/DUALSTRIPEBAGGYJEANS_STONEWASH_02_1.png?v=1763127768",
-     "name": "DUAL STRIPE BAGGY JEANS [MIDWASH]",
-     "price": 91.0,
-     "url": "https://www.crtz.xyz/products/dual-stripe-baggy-jeans-midwash"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRIB_CREP_OLIVE_1.png?v=1761866677",
-     "name": "CRIB CREP [OLIVE]",
-     "price": 35.0,
-     "url": "https://www.crtz.xyz/products/crib-crep-olive"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/STAR_RAGLAN_WAFFLE_THERMAL_BLACK_1.png?v=1761864954",
-     "name": "STAR RAGLAN WAFFLE THERMAL [BLACK]",
-     "price": 52.5,
-     "url": "https://www.crtz.xyz/products/star-raglan-waffle-thermal-black"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ISLAND_HYBRID_THERMAL_LS_CAMO_1.png?v=1761864788",
-     "name": "ISLAND HYBRID THERMAL LS [CAMO]",
-     "price": 54.0,
-     "url": "https://www.crtz.xyz/products/island-hybrid-thermal-ls-camo"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/DUAL_STRIPE_DENIM_TRUCKER_MIDWASH_1.png?v=1761864815",
-     "name": "DUAL STRIPE DENIM JACKET [MIDWASH]",
-     "price": 98.0,
-     "url": "https://www.crtz.xyz/products/dual-stripe-denim-jacket-midwash"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CREST_CHAINSTITCH_DENIM_TRUCKER_TAN_1.png?v=1761864856",
-     "name": "CREST CHAINSTITCH DENIM JACKET [TAN]",
-     "price": 98.0,
-     "url": "https://www.crtz.xyz/products/crest-chainstitch-denim-jacket-tan"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/STAR_RAGLAN_WAFFLE_THERMAL_OLIVE_1.png?v=1761865003",
-     "name": "STAR RAGLAN WAFFLE THERMAL [OLIVE]",
-     "price": 52.5,
-     "url": "https://www.crtz.xyz/products/star-raglan-waffle-thermal-olive"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/SHIELD_CREST_TWILL_JACKET_BLACK_1.png?v=1761865164",
-     "name": "SHIELD CREST TWILL JACKET [BLACK]",
-     "price": 90.0,
-     "url": "https://www.crtz.xyz/products/shield-crest-twill-jacket-black"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/SHIELD_SHUKU_PANT_NAVY_1.png?v=1761865271",
-     "name": "SHIELD SHUKU PANT [NAVY]",
-     "price": 72.0,
-     "url": "https://www.crtz.xyz/products/shield-shuku-pant-navy"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/SHIELD_SHUKU_JACKET_NAVY_1.png?v=1761865308",
-     "name": "SHIELD SHUKU JACKET [NAVY]",
-     "price": 78.0,
-     "url": "https://www.crtz.xyz/products/shield-shuku-jacket-navy"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/BIAS_PANEL_SHUKU_PANT_OLIVE_1.png?v=1761865466",
-     "name": "BIAS PANEL SHUKU PANT [OLIVE]",
-     "price": 72.0,
-     "url": "https://www.crtz.xyz/products/bias-panel-shuku-pant-olive"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/BIASPANELSHUKUJACKET_OLIVE_01_1.png?v=1763986596",
-     "name": "BIAS PANEL SHUKU JACKET [OLIVE]",
-     "price": 91.0,
-     "url": "https://www.crtz.xyz/products/bias-panel-shuku-jacket-olive"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/PIPING_TRICOT_TRACK_PANT_GREY_1.png?v=1761865694",
-     "name": "CONSIGLIERE TRACK PANT [GREY]",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/Sunglasses_Blue_02.png?v=1726478438",
+     "name": "SPORTEIZ SUNGLASSES [BLUE]",
      "price": 60.0,
-     "url": "https://www.crtz.xyz/products/consigliere-track-pant-grey"
+     "url": "https://www.crtz.xyz/products/sporteiz-sunglasses-blue"
     },
     {
      "available": true,
      "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/PIPING_TRICOT_TRACK_JACKET_GREY_1.png?v=1761865719",
-     "name": "CONSIGLIERE TRACK JACKET [GREY]",
-     "price": 65.0,
-     "url": "https://www.crtz.xyz/products/consigliere-track-jacket-grey"
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/1RAGLANLS_WHITEBLACK_01.png?v=1756984857",
+     "name": "NUMBER 1 RAGLAN LS [BLACK]",
+     "price": 45.0,
+     "url": "https://www.crtz.xyz/products/number-1-raglan-ls-black"
     },
     {
      "available": true,
      "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ISLAND_PUFF_PRINT_TRUCKER_HAT_BROWN_1.png?v=1761865749",
-     "name": "ISLAND PUFF PRINT TRUCKER HAT [BROWN]",
-     "price": 28.0,
-     "url": "https://www.crtz.xyz/products/island-puff-print-trucker-hat-brown"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ELITEWORK_WATERPROOF_SHELL_PANT_KHAKI_1.png?v=1761865784",
-     "name": "ELITEWORK™ WATERPROOF SHELL PANT [KHAKI]",
-     "price": 90.0,
-     "url": "https://www.crtz.xyz/products/eliteworktm-waterproof-shell-pant-khaki"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/UNI_HEAVYWEIGHT_TEE_BURGUNDY_1.png?v=1761866520",
-     "name": "UNI HEAVYWEIGHT TEE [BURGUNDY]",
-     "price": 35.0,
-     "url": "https://www.crtz.xyz/products/uni-heavyweight-tee-burgundy"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/EliteworkShellJacket_Yellow_01copy.png?v=1756985502",
-     "name": "ELITEWORK™ WATERPROOF SHELL JACKET [YELLA]",
-     "price": 154.0,
-     "url": "https://www.crtz.xyz/products/eliteworktm-waterproof-shell-jacket-yella"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/EliteworkShellPant_DigiCamo_01.png?v=1756985052",
-     "name": "ELITEWORK™ WATERPROOF SHELL PANT [DIGI CAMO]",
-     "price": 90.0,
-     "url": "https://www.crtz.xyz/products/eliteworktm-waterproof-shell-pant-digi-camo"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/EliteworkShellJacket_DigiCamo_01.png?v=1756985151",
-     "name": "ELITEWORK™ WATERPROOF SHELL JACKET V2 [DIGI CAMO]",
-     "price": 161.0,
-     "url": "https://www.crtz.xyz/products/eliteworktm-waterproof-shell-jacket-v2-digi-camo"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/AlcatrazHeavyKnitHoodie_White_02_1.png?v=1756985148",
-     "name": "ALCATRAZ HEAVY KNIT ZIP HOODIE [NATURAL]",
-     "price": 105.0,
-     "url": "https://www.crtz.xyz/products/alcatraz-heavy-knit-zip-hoodie-natural"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/AllstarzDenimBaggyJeans_WashedBlue_02_893d7af6-2932-4d96-bc7a-d7bfb0beb968.png?v=1758561778",
-     "name": "ALLSTARZ BAGGY JEANS [STONEWASH]",
-     "price": 91.0,
-     "url": "https://www.crtz.xyz/products/allstarz-baggy-jeans-stonewash"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/PANELEDRUGBY_WOODLANDCAMO_01_e81697dc-916f-440f-a318-7d6080767bee.png?v=1756984806",
-     "name": "PANELLED RUGBY [WOODLAND CAMO]",
-     "price": 69.0,
-     "url": "https://www.crtz.xyz/products/panelled-rugby-woodland-camo"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/EagleCamoThermalLSTee_Black_01_1.png?v=1756984989",
-     "name": "EAGLE HYBRID THERMAL LS [ARCTIC]",
-     "price": 54.0,
-     "url": "https://www.crtz.xyz/products/eagle-hybrid-thermal-ls-arctic"
-    },
-    {
-     "available": true,
-     "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPCONTRASTOPENHEMPANT_LIGHTHEATHER_01.png?v=1756984952",
-     "name": "HMP CONTRAST OPEN HEM SWEATPANT [HEATHER GREY]",
-     "price": 60.0,
-     "url": "https://www.crtz.xyz/products/hmp-contrast-open-hem-sweatpant-heather-grey"
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZCONVERTIBLEJACKET_GREENCAMO_01_c23044de-9809-4dc8-be3b-7b7514f84d77.png?v=1756984813",
+     "name": "GUERILLAZ JACKET [GREEN CAMO]",
+     "price": 95.0,
+     "url": "https://www.crtz.xyz/products/guerillaz-jacket-green-camo"
     }
    ],
    "sources": [
@@ -3458,7 +3258,7 @@
     }
    ],
    "status": "confirmado",
-   "time": "19:07"
+   "time": "19:37"
   },
   {
    "brand": "nike",
