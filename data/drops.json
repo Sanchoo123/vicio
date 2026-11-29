@@ -3293,6 +3293,113 @@
    "time": "22:37"
   },
   {
+   "brand": "corteiz",
+   "date": "2026-11-29",
+   "id": "corteiz-2026-11-29",
+   "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/DUFFLEBAG_OFFCREAM_02.png?v=1750941044",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/DUFFLEBAG_OFFCREAM_02.png?v=1750941044",
+     "name": "ISLAND DUFFLE BAG [CREAM]",
+     "price": 70.0,
+     "url": "https://www.crtz.xyz/products/island-duffle-bag-cream"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/LightWorkBaselayerLS_WoolandCamo_01.png?v=1756984915",
+     "name": "LITEWORK COMPRESSION TOP [WOODLAND CAMO]",
+     "price": 37.5,
+     "url": "https://www.crtz.xyz/products/litework-compression-top-woodland-camo"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/LightWorkBaselayerLS_Olive_01.png?v=1756984916",
+     "name": "LITEWORK COMPRESSION TOP [OLIVE]",
+     "price": 37.5,
+     "url": "https://www.crtz.xyz/products/litework-compression-top-olive"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/OLIVESHORT.png?v=1777455882",
+     "name": "GUERILLAZ CARGO SHORT [OLIVE]",
+     "price": 60.0,
+     "url": "https://www.crtz.xyz/products/guerillaz-cargo-short-olive"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/GUERILLAZCARGOSHORT_BLACK_01.png?v=1756984863",
+     "name": "GUERILLAZ CARGO SHORT [BLACK]",
+     "price": 60.0,
+     "url": "https://www.crtz.xyz/products/guerillaz-cargo-short-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZ_HMPPant_Green_01.png?v=1756985419",
+     "name": "HMP V2 SWEATPANT [FOREST GREEN]",
+     "price": 84.0,
+     "url": "https://www.crtz.xyz/products/hmp-v2-sweatpant-forest-green"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/RTWShukuJacket_Black_01.png?v=1756985086",
+     "name": "OG SHUKU JACKET [BLACK]",
+     "price": 65.0,
+     "url": "https://www.crtz.xyz/products/og-shuku-jacket-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZSlippers_Yellow_03.png?v=1707903991",
+     "name": "CRIB CREP [YELLOW]",
+     "price": 35.0,
+     "url": "https://www.crtz.xyz/products/crib-crep-yellow"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/Socks_Cream_03.png?v=1729857622",
+     "name": "CREME ALCATRAZ SOCKS [2 PACK]",
+     "price": 9.0,
+     "url": "https://www.crtz.xyz/products/creme-alcatraz-socks-2-pack"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/WHITELEATHERGLOVES.png?v=1772189825",
+     "name": "LEATHER GLOVES [WHITE]",
+     "price": 36.0,
+     "url": "https://www.crtz.xyz/products/leather-gloves-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/IMG_9446.png?v=1690370725",
+     "name": "USB 32GB [BLACK]",
+     "price": 9.0,
+     "url": "https://www.crtz.xyz/products/usb-32gb-black"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Corteiz",
+     "url": "https://www.crtz.xyz"
+    }
+   ],
+   "status": "confirmado",
+   "time": "11:07"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-02",
    "id": "nike-2026-12-02-snkrs-0800",
