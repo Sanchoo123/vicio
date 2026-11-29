@@ -218,6 +218,18 @@
   },
   {
    "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "d2b9d6ac66a1",
+   "image": null,
+   "published": "2026-11-23T20:18+00:00",
+   "quiet": true,
+   "source": "finally offline",
+   "title": "Supreme The North Face Mountain Jacket Fall 2026",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMzFTeHozcDZyZ29mX0N1ZjVWUkhXbnhHRW5wRGVHOHlTNWFMdlpQUDZXVTBKWU5qNGpWVzNXV1pVNFVoQTdlYXB0cTUtY1lDSmFBZFgwWTV0bU4tMXlBNDdXS3ViLWxuMl9QNGFrcUpvVW1PSDRtbDM1aWU3SERydVBCV1JBSzVtWHRFRUNXbWs4THdQUjVOb0hkOTF0U3E3Z2NLdHpEcw?oc=5"
+  },
+  {
+   "brand": "supreme",
    "date": "2026-11-27",
    "date_in_title": true,
    "droplist": false,
@@ -942,18 +954,6 @@
    "source": "Hypebeast",
    "title": "Jordan Brand Dresses the Air Jordan 4 \"Spotlight\" in Faux-Crocodile Leather",
    "url": "https://hypebeast.com/2026/11/air-jordan-4-spotlight-hv0823-002-first-look-release-info"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "1ee7c6ccb730",
-   "image": null,
-   "published": "2026-11-13T08:00+00:00",
-   "quiet": true,
-   "source": "PAUSE Online",
-   "title": "Billie Eilish and BAPE Join Forces for a Full-Circle Streetwear Collab",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUjU5RjI3TmNYa1ZkTGdnVFBtSDN0WjFNQ3Y0NS1UR3V2WlZoeFFMRndJQTlpSVJtZEhSdElmYUplSnRfQnFkUWxlcFdjWDE1WlU1VkpOdElXMWxkOFByR09JNUlQang3bVctRUd0Vmo3MmFPcmRuQzFsNkZmMk4wMjhIVHNUTU8tWE9rdGVtR3BUSnpNak9FTEN2WDdLTnJTS1N1Nw?oc=5"
   }
  ]
 }
