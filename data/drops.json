@@ -3631,11 +3631,20 @@
    "brand": "nike",
    "date": "2026-12-12",
    "id": "nike-2026-12-12-snkrs-0800",
-   "image": "https://static.nike.com/a/images/w_1536,c_limit/6c391554-f2b1-4003-82ce-059fb95143e5/behind-the-design-air%C2%A0jordan%C2%A011%C2%A0retro%C2%A0og-space-jam.jpg",
+   "image": "https://static.nike.com/a/images/w_1536,c_limit/bb2866ab-611f-4107-b927-02fe696f5251/air-jordan-10-black-and-dark-concord-hj6779-002-%E2%80%93-data-de-lan%C3%A7amento.jpg",
    "method": "SNKRS · FCFS",
-   "name": "Behind the Design “Air Jordan 11 Retro OG \"Space Jam\"” + 1 lançamento",
+   "name": "Air Jordan 10 “Black and Dark Concord” + 2 lançamentos",
    "origin": "nike",
    "products": [
+    {
+     "color": "Preto/Dark Concord/Prateado metalizado/Prateado metalizado",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/bb2866ab-611f-4107-b927-02fe696f5251/air-jordan-10-black-and-dark-concord-hj6779-002-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Air Jordan 10 “Black and Dark Concord”",
+     "price": 209.99,
+     "sku": "HJ6779-002",
+     "url": "https://www.nike.com/pt/launch/t/air-jordan-10-black-and-dark-concord-snkrs"
+    },
     {
      "color": "Multicolor/Branco/Preto/Varsity Royal",
      "currency": "EUR",
