@@ -1,6 +1,19 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date": "2026-12-03",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "781a4b3e9ba8",
+   "image": null,
+   "published": "2026-11-30T16:30+00:00",
+   "quiet": true,
+   "source": "Sneaker Bar Detroit",
+   "title": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie Releases December 3rd",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-04",
    "date_in_title": false,
@@ -228,6 +241,18 @@
    "source": "Culted",
    "title": "Palace Skateboards is getting playful with its Holiday 2026 collection",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUpYU0pWb0tnTzRaVFhaZVVQV2xDVUdzN01WQnotTk1zSUV4elN0eFNsdGFpNEx5b3hlam5UVll2VWgzTzRuQlpkZ2FsWmtfMXJkRTlyWWptVUFvT3BVYjd6bXpRSGtadDV0MHJCSFhqLVg4RDZ3RzhlREs3bUhHYUhJWFJRMHY5YUJWeTRYSmpMUWg1SDRHSVFKX2t3c0U?oc=5"
+  },
+  {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "4e8c03b1752c",
+   "image": null,
+   "published": "2026-11-24T08:00+00:00",
+   "quiet": true,
+   "source": "saywhomedia.com",
+   "title": "Palace Skateboards x A BATHING APE: Heritage Meets Irreverence",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVRCN014UDdNRV9jVVdPZ1VJTDVwVVNvTDYxN1lCRjNpbTZhczdrMnhxTkdVVXNPWHh5R0pIYjhldEQ1N1VIVl9PV0VGY2txQWdyZFFEZ2gtQlJUakl3cEJfOUhTallmRVNZSVJmZHBrblhTeUgzVXI5VDlJOUs0QjI1a3ByenctQ3NScmkyYzhfOElTOVNibmc4RQ?oc=5"
   },
   {
    "brand": "bape",
@@ -930,30 +955,6 @@
    "source": "Hypebae",
    "title": "Billie Eilish and BAPE Drop Their First-Ever Collaboration",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOT3I1enFMMU9MeFhjai1QeVFxU09taDhzQkplcGNrNHN6QkFYZ0k2WTFlZ3lYZktLa3FJMFloWmhtdm5PU0t3d3FQUm40dFpjeFAxbHNQSFNxbHRoUVRxc0NqT2NwS0JCNEt1UkVqdFBtOHlhT2ZlbEhnLXRhWXRkQlFEd0lucnFEMlAya2ZDU2VBVnlObU52SGRB?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "5f231b2b7995",
-   "image": null,
-   "published": "2026-11-16T08:00+00:00",
-   "quiet": true,
-   "source": "PAUSE Online",
-   "title": "Supreme and Dickies Get Down to Work for Fall 2026",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVFRaMHRjOWM2bkpQbDhEUkVQSllCQWkzRFI4bmFGVV9ROFRXdnBSMXZSMnpsM1A1cV9XMDFIajlSQnpPbU81Q2RmYkhDX2dnWEFVY3J5eVRqcTFFMExMby1JS3ZuVnRyR2tQSEZMSHZ6VmFST0RXSFVOY2J0aHlaV3gxanhYLVFTSHc?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "4be007f4dbfc",
-   "image": null,
-   "published": "2026-11-16T08:00+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Supreme and Dickies Reunite for an Extensive Fall 2026 Collection",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUW14UmlqZnVJemt0eTNvTzRHU1h6cHBYcmtBSFA4Z2JqMUphX0tjSnhUblV6RkVyWWNubjlnQmhaUlhPS0VQbXpmLWZ4S196Wl9QVnhMTXNRRUM3SmdGeVNObkVraTJ5SEVRcHJsQXN3YXdKdUdxTzROd0kwZUR6cEtvVC1mdw?oc=5"
   }
  ]
 }
