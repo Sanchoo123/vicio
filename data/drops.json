@@ -3403,7 +3403,7 @@
    "brand": "corteiz",
    "date": "2026-11-30",
    "id": "corteiz-2026-11-30",
-   "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/LightWorkBaselayerLS_Black_01.png?v=1756984916",
+   "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZStormCargo_White_01.png?v=1756985825",
    "method": "FCFS",
    "name": "Peças novas na loja",
    "origin": "shopify",
@@ -3411,18 +3411,242 @@
     {
      "available": true,
      "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/LightWorkBaselayerLS_Black_01.png?v=1756984916",
-     "name": "LITEWORK COMPRESSION TOP [BLACK]",
-     "price": 37.5,
-     "url": "https://www.crtz.xyz/products/litework-compression-top-black"
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZStormCargo_White_01.png?v=1756985825",
+     "name": "STORM CARGOS [WHITE]",
+     "price": 65.0,
+     "url": "https://www.crtz.xyz/products/storm-cargos-white"
     },
     {
      "available": true,
      "currency": "GBP",
-     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ISLANDPUFFOPENHEMSWEATPANT_OLIVE_01.png?v=1769006852",
-     "name": "ISLAND PUFF PRINT OPEN HEM SWEATPANT [OLIVE]",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CargoPant_Olive_01.png?v=1756985725",
+     "name": "STORM CARGOS [KHAKI]",
+     "price": 65.0,
+     "url": "https://www.crtz.xyz/products/storm-cargos-khaki"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/Beanie_Khaki_01.png?v=1756985790",
+     "name": "REPEAT ALCATRAZ BEANIE [KHAKI GREEN]",
+     "price": 21.0,
+     "url": "https://www.crtz.xyz/products/repeat-alcatraz-beanie-khaki-green"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/KnitZipJacket_Black_01.png?v=1756985649",
+     "name": "VVS KNIT-ZIP [BLACK]",
      "price": 60.0,
-     "url": "https://www.crtz.xyz/products/island-puff-print-open-hem-sweatpant-olive"
+     "url": "https://www.crtz.xyz/products/knit-zip-up-fleece-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/DenimC-StarJeans_02.png?v=1756985642",
+     "name": "C-STAR STITCH DOWN JEANS [WASHED BLUE]",
+     "price": 98.0,
+     "url": "https://www.crtz.xyz/products/c-star-denim-jeans"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/230405_SHGRIFFITHS_CORTEIZ_PRODUCT22_02.png?v=1756985633",
+     "name": "CROCHET BEANIE [BLACK MULTI]",
+     "price": 21.0,
+     "url": "https://www.crtz.xyz/products/crochet-beanie-black-multi"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ELITEWORKShellJacket_Orange_01.png?v=1756985641",
+     "name": "ELITEWORK™ WATERPROOF SHELL JACKET [ORANGE]",
+     "price": 176.0,
+     "url": "https://www.crtz.xyz/products/eliteworktm-waterproof-shell-jacket-orange"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/TracksuitJacket_BlackRed_01.png?v=1756985594",
+     "name": "SHOTTA’ JACKET [BLACK]",
+     "price": 78.0,
+     "url": "https://www.crtz.xyz/products/shotta-jacket-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZ_DenimShorts_Blue_02.png?v=1756985592",
+     "name": "C-STAR DENIM SHORT [MIDWASH]",
+     "price": 70.0,
+     "url": "https://www.crtz.xyz/products/c-star-denim-short-midwash"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ContrastStitchDenimJacket_Cream_02.png?v=1756985572",
+     "name": "C-STAR DENIM TRUCKER JACKET [NATURAL]",
+     "price": 112.0,
+     "url": "https://www.crtz.xyz/products/c-star-denim-trucker-jacket-natural"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZ_FootballJersey_RedBlack_01.png?v=1756985578",
+     "name": "ALCATRAZ FOOTBALL JERSEY [RED]",
+     "price": 50.0,
+     "url": "https://www.crtz.xyz/products/football-jersey-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/8A475D4C-9B5C-4939-B7D6-BDDC2A61F7FB.png?v=1756985545",
+     "name": "C STAR MOHAIR KNIT SWEATER [CREAM]",
+     "price": 65.0,
+     "url": "https://www.crtz.xyz/products/c-star-mohair-knit-sweater-cream"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/38CCDBAD-F61E-4577-AEB0-C734378CCCF7.png?v=1756985543",
+     "name": "VVS VELOUR JACKET [BLACK]",
+     "price": 65.0,
+     "url": "https://www.crtz.xyz/products/vvs-velour-jacket-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/DenimJacket_OffWhite_01.png?v=1756985535",
+     "name": "ALCATRAZ PATTERN DENIM JACKET [WHITE]",
+     "price": 98.0,
+     "url": "https://www.crtz.xyz/products/alcatraz-pattern-denim-jacket-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/27EE31DE-A457-4E44-9FAE-E630675DA2C3.png?v=1756985529",
+     "name": "BIG CROCHET BEANIE [BLACK & CREAM]",
+     "price": 21.0,
+     "url": "https://www.crtz.xyz/products/copy-of-big-crochet-beanie-v2-blue-1"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/DenimJeans_OffWhite_01.png?v=1756985534",
+     "name": "ALCATRAZ PATTERN DENIM JEANS [WHITE]",
+     "price": 65.0,
+     "url": "https://www.crtz.xyz/products/c-star-denim-jeans-wht-pattern"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/SSJersey_Black_01.png?v=1756985505",
+     "name": "5 STARZ SPECIAL JERSEY [BLACK/WHITE]",
+     "price": 50.0,
+     "url": "https://www.crtz.xyz/products/copy-of-talismo-football-jersey-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/SSJersey_Yellow_01.png?v=1756985503",
+     "name": "5 STARZ SPECIAL JERSEY [YELLOW]",
+     "price": 50.0,
+     "url": "https://www.crtz.xyz/products/copy-of-football-jersey-black-white-1"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZLogoHoodie_BlackGreen_01.png?v=1756985496",
+     "name": "ALCATRAZ HOODIE V2 [BLACK & GREEN]",
+     "price": 60.0,
+     "url": "https://www.crtz.xyz/products/v2-alcatraz-hoodie-black-grn-needs-info"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/EliteworkShellJacket_Blue_01.png?v=1756985501",
+     "name": "ELITEWORK™ WATERPROOF SHELL JACKET [BLUE]",
+     "price": 154.0,
+     "url": "https://www.crtz.xyz/products/eliteworktm-waterproof-shell-jacket-blue"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/686EBBED-B30E-4218-8C45-6E12B8F3E7F1.png?v=1756985494",
+     "name": "SATIN C STAR APPLIQUÉ BOTTOMS [OFF WHITE]",
+     "price": 66.0,
+     "url": "https://www.crtz.xyz/products/satin-c-star-applique-bottoms-cream"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/IMG-4799.png?v=1702899209",
+     "name": "ALCATRAZ PREMIUM TRUCKER [BLACK & RED]",
+     "price": 20.0,
+     "url": "https://www.crtz.xyz/products/alcatraz-premium-trucker-black-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZLogoHoodie_BlackYellow_01.png?v=1756985478",
+     "name": "ALCATRAZ HOODIE V2 [BLACK & YELLOW]",
+     "price": 60.0,
+     "url": "https://www.crtz.xyz/products/alcatraz-hoodie-v2-black-yellow"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZTruckerCap_BlackGreen_01_1.png?v=1702917840",
+     "name": "ALCATRAZ PREMIUM TRUCKER [BLACK & GREEN]",
+     "price": 20.0,
+     "url": "https://www.crtz.xyz/products/puff-print-alcatraz-trucker-black-green"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/OlympicShukuJacketBrazil_BlackGrey_01.png?v=1756985317",
+     "name": "OLYMPIC SHUKU JACKET - BRASIL [BLACK/GREY]",
+     "price": 70.0,
+     "url": "https://www.crtz.xyz/products/olympic-shuku-jacket-brazil-black-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/AlcatrazHoodie2024_Cream_01.png?v=1756985307",
+     "name": "ALCATRAZ HOODIE [OFF WHITE]",
+     "price": 60.0,
+     "url": "https://www.crtz.xyz/products/alcatraz-hoodie-off-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPThermalVest_Camo_01.png?v=1756985275",
+     "name": "HMP THERMAL VEST [CAMO]",
+     "price": 66.0,
+     "url": "https://www.crtz.xyz/products/hmp-thermal-vest-camo"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/IslandBaggyJeanShorts_Grey_01.png?v=1756985262",
+     "name": "ISLAND DENIM SHORT [LIGHT GREY]",
+     "price": 80.0,
+     "url": "https://www.crtz.xyz/products/island-denim-short-light-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/WingzAlcatrazHockeyJersey_White_01.png?v=1756985268",
+     "name": "WINGZ ALCATRAZ HOCKEY JERSEY [WHITE]",
+     "price": 60.0,
+     "url": "https://www.crtz.xyz/products/wingz-alcatraz-hockey-jersey-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/IslandBaggyJeanShorts_DarkWash_01.png?v=1756985261",
+     "name": "ISLAND DENIM SHORT [WASHED BLACK]",
+     "price": 80.0,
+     "url": "https://www.crtz.xyz/products/island-denim-short-washed-black"
     }
    ],
    "sources": [
@@ -3432,7 +3656,7 @@
     }
    ],
    "status": "confirmado",
-   "time": "12:07"
+   "time": "20:07"
   },
   {
    "brand": "nike",
@@ -3505,20 +3729,16 @@
    "id": "supreme-2026-12-03",
    "image": null,
    "method": "FCFS",
-   "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie",
-   "origin": "rss",
+   "name": "Drop semanal",
+   "origin": "pattern",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   {

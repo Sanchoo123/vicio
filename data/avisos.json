@@ -1,6 +1,20 @@
 {
  "avisos": [
   {
+   "message": "STORM CARGOS [WHITE], STORM CARGOS [KHAKI], REPEAT ALCATRAZ BEANIE [KHAKI GREEN]",
+   "open": null,
+   "t": "2026-11-30T20:07+00:00",
+   "title": "Corteiz: 100 peças novas na loja",
+   "url": "https://www.crtz.xyz"
+  },
+  {
+   "message": "Peças novas na loja\nAgora: SEG 30 NOV · 20:07 Lisboa\nAntes: SEG 30 NOV 12:07",
+   "open": "./#drop=corteiz-2026-11-30",
+   "t": "2026-11-30T20:07+00:00",
+   "title": "Mudou a data: Corteiz",
+   "url": "https://www.crtz.xyz"
+  },
+  {
    "message": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie\nQUI 3 DEZ · 16:00 Lisboa",
    "open": "./#drop=supreme-2026-12-03",
    "t": "2026-11-30T19:37+00:00",
@@ -405,20 +419,6 @@
    "t": "2026-11-21T08:07+00:00",
    "title": "BAPE: 5 peças novas na loja",
    "url": "https://eu.bape.com"
-  },
-  {
-   "message": "Palace x BAPE Winter 2026 Collection\nAgora: SEX 20 NOV · hora por confirmar\nAntes: SEX 20 NOV 11:00",
-   "open": "./#drop=palace-2026-11-20",
-   "t": "2026-11-21T00:37+00:00",
-   "title": "Mudou a data: Palace",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0NwSmNQaTBkOExYN3oybFNwelNwNjlDTjkxM3hMbi1LNnpsSVp6T0tSX3BtWVVYWlQ4ZTlQNW1oWFBCMVd4WVFDVmVjRXZhVW56cFkzNVJQMkpIWE51M1d6eDRKbjYyUHZjN1djRk9qZ0VTb1c1Tnc2Ui0xb1VHNmlYbnpHT1E0SnB5dU1JSTViQmFFbnRjaDV2OGc?oc=5"
-  },
-  {
-   "message": "Palace x BAPE Winter 2026 Collection\nSEX 20 NOV · 11:00 Lisboa",
-   "open": "./#drop=palace-2026-11-20",
-   "t": "2026-11-20T23:37+00:00",
-   "title": "Confirmado: Palace · SEX 20 NOV",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0NwSmNQaTBkOExYN3oybFNwelNwNjlDTjkxM3hMbi1LNnpsSVp6T0tSX3BtWVVYWlQ4ZTlQNW1oWFBCMVd4WVFDVmVjRXZhVW56cFkzNVJQMkpIWE51M1d6eDRKbjYyUHZjN1djRk9qZ0VTb1c1Tnc2Ui0xb1VHNmlYbnpHT1E0SnB5dU1JSTViQmFFbnRjaDV2OGc?oc=5"
   }
  ]
 }
