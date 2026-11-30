@@ -3400,6 +3400,41 @@
    "time": "11:07"
   },
   {
+   "brand": "corteiz",
+   "date": "2026-11-30",
+   "id": "corteiz-2026-11-30",
+   "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/LightWorkBaselayerLS_Black_01.png?v=1756984916",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/LightWorkBaselayerLS_Black_01.png?v=1756984916",
+     "name": "LITEWORK COMPRESSION TOP [BLACK]",
+     "price": 37.5,
+     "url": "https://www.crtz.xyz/products/litework-compression-top-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ISLANDPUFFOPENHEMSWEATPANT_OLIVE_01.png?v=1769006852",
+     "name": "ISLAND PUFF PRINT OPEN HEM SWEATPANT [OLIVE]",
+     "price": 60.0,
+     "url": "https://www.crtz.xyz/products/island-puff-print-open-hem-sweatpant-olive"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Corteiz",
+     "url": "https://www.crtz.xyz"
+    }
+   ],
+   "status": "confirmado",
+   "time": "12:07"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-02",
    "id": "nike-2026-12-02-snkrs-0800",
