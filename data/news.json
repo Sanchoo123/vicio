@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "stussy",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "996b5b4a07e0",
+   "image": null,
+   "published": "2026-12-01T09:03+00:00",
+   "quiet": true,
+   "source": "SNKRDUNK",
+   "title": "Stussy Stock Honolulu Tee \"Pink\"",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBudzQ2MWFMYXV3Q3AwdjdKaDdleTlUMU5ZdDNCUExoS3VJbVNtQ3BwbkFWMHhVQTRTTng3bFlCRTYxQmZoWUQxSnR3T050Mi01eWVxcQ?oc=5"
+  },
+  {
    "brand": "bape",
    "date_in_title": false,
    "droplist": false,
@@ -158,6 +170,18 @@
    "url": "https://hypebeast.com/2026/11/a-bathing-ape-bape-sta-25th-anniversary-china-exclusives-release-info"
   },
   {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "fd85574edf2a",
+   "image": null,
+   "published": "2026-11-27T05:51+00:00",
+   "quiet": true,
+   "source": "KicksOnFire",
+   "title": "Bape Sta #3 WMNS Beige / Black",
+   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zY1NhaFdreVlCOE9yNGxGM3ZCemFfR0V0YUNwU1luaERfS0NNU0d2NzFGUWhJSEd2ZlNhRng5VFl1SU4teGRSUGt3cW1WTjBuejRlanhqSnZUdF9YTjZFZ3d1QzZ1Zw?oc=5"
+  },
+  {
    "brand": "gallerydept",
    "date_in_title": false,
    "droplist": false,
@@ -267,8 +291,7 @@
   },
   {
    "brand": "bape",
-   "date": "2026-11-27",
-   "date_in_title": true,
+   "date_in_title": false,
    "droplist": false,
    "id": "38f84b3481dd",
    "image": null,
@@ -931,30 +954,6 @@
    "source": "finally offline",
    "title": "BAPE x Palace Skateboards Camo Shark Hoodie",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGQ4Tkl6TGxDTTRhbXhSTldyS0hRenBkcGlrclZOSkd1UW1uZ1k0c1V2T2JxVDdPX0FQQ2tCeDV4b1V3dXFpYVlZa1B3b1EtTDlkWjVBdzV2eUdwYUZMdVVwaFhob2FEWTNxWW96S0FPUXE0MTIweU1zVWJkenJ0Tm1rMVA2NjQySG5pTWtGY0hoWnI2TDk2LXh2SQ?oc=5"
-  },
-  {
-   "brand": "fivefourfive",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "78d10b5c830d",
-   "image": null,
-   "published": "2026-11-16T16:30+00:00",
-   "quiet": true,
-   "source": "freeyork",
-   "title": "Plissè Block’s Pleated Glass Sofa Refuses to Fade Into Milan’s Fivefourfive Store",
-   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5DajhPTjVGZTVTVFRibDYyZjdjMVFYSW83WnBfdVc1TDY3Wm5hdHVSZFc5bGtQSnB5S1YzdkdkQjYxeHl0UXJlanNnaXRJdDM1TE56YzRpMm9XNjgwZFJJ?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "89273e2d11c5",
-   "image": null,
-   "published": "2026-11-16T15:30+00:00",
-   "quiet": true,
-   "source": "Culted",
-   "title": "Supreme and Dickies reunite to rework classic workwear staples",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSEJ1bmlLa0VCU3hWU3lIMDB3STBINURsU094TnlLRDZhMjVyRXptYXV6NVM2SXk3c3hLTC1vTWVSeVF6amQwb3ltNGN5bW9SbFgwNVJMR2xXcHpab1dlc0NjQjhpbUpDMFJyTGUyVXFNTXJYbjBSUHYtU3o1TFRxZERnNldUbkpfZTZtNGVCcmQzbkRh?oc=5"
   }
  ]
 }
