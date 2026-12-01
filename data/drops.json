@@ -3729,16 +3729,20 @@
    "id": "supreme-2026-12-03",
    "image": null,
    "method": "FCFS",
-   "name": "Drop semanal",
-   "origin": "pattern",
+   "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie",
+   "origin": "rss",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
+    },
+    {
+     "name": "Sneaker Bar Detroit",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
     }
    ],
-   "status": "previsto",
+   "status": "confirmado",
    "time": "16:00"
   },
   {
@@ -3832,6 +3836,24 @@
    ],
    "status": "previsto",
    "time": "16:00"
+  },
+  {
+   "brand": "gallerydept",
+   "date": "2026-12-10",
+   "id": "gallerydept-2026-12-10",
+   "image": null,
+   "method": "FCFS",
+   "name": "Gallery Dept. x Vans “Checkerboard”",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "JustFreshKicks",
+     "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yLWhIZTZmcUE2cUNfOE80UGhURFlvWTVwTmU5LUhkYWs2SU4zTllwblptUjFXbkJndTV4VWdidm1fZnlmX1J6ckp1LUJ6SWI0Zl9Dczh1NS1CQW1iUVQxTGhIdThrYkREc21Wc0sxaEh5QXVjWW1Ca0t6WQ?oc=5"
+    }
+   ],
+   "status": "confirmado",
+   "time": null
   },
   {
    "brand": "palace",

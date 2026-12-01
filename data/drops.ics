@@ -495,9 +495,14 @@ UID:supreme-2026-12-03@vicio
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T160000Z
 DTEND:20261203T163000Z
-SUMMARY:Supreme · Drop semanal (previsto)
-DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- eu.supreme.com
+SUMMARY:Supreme · Supreme x Virgil Abloh Foundation Pan-African Flag Box 
+ Logo Hoodie
+DESCRIPTION:Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Ho
+ odie\nMétodo: FCFS\nRitmo habitual da marca: https://eu.supreme.com\nSne
+ aker Bar Detroit: https://news.google.com/rss/articles/CBMihgFBVV95cUxObT
+ VPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1
+ DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRj
+ UkUydDExcDJJVTdmZUJYUQ?oc=5
 URL:https://eu.supreme.com
 END:VEVENT
 BEGIN:VEVENT
@@ -544,6 +549,21 @@ SUMMARY:Supreme · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
  eu.supreme.com
 URL:https://eu.supreme.com
+END:VEVENT
+BEGIN:VEVENT
+UID:gallerydept-2026-12-10@vicio
+DTSTAMP:20261210T000000Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+SUMMARY:Gallery Dept. · Gallery Dept. x Vans “Checkerboard”
+DESCRIPTION:Gallery Dept. x Vans “Checkerboard”\nMétodo: FCFS\nJustFr
+ eshKicks: https://news.google.com/rss/articles/CBMie0FVX3lxTE9yLWhIZTZmcU
+ E2cUNfOE80UGhURFlvWTVwTmU5LUhkYWs2SU4zTllwblptUjFXbkJndTV4VWdidm1fZnlmX1J
+ 6ckp1LUJ6SWI0Zl9Dczh1NS1CQW1iUVQxTGhIdThrYkREc21Wc0sxaEh5QXVjWW1Ca0t6WQ?o
+ c=5
+URL:https://news.google.com/rss/articles/CBMie0FVX3lxTE9yLWhIZTZmcUE2cUNfO
+ E80UGhURFlvWTVwTmU5LUhkYWs2SU4zTllwblptUjFXbkJndTV4VWdidm1fZnlmX1J6ckp1LU
+ J6SWI0Zl9Dczh1NS1CQW1iUVQxTGhIdThrYkREc21Wc0sxaEh5QXVjWW1Ca0t6WQ?oc=5
 END:VEVENT
 BEGIN:VEVENT
 UID:palace-2026-12-11@vicio

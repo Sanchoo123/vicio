@@ -7,6 +7,7 @@
   "077c483efd9e",
   "0e2005631b40",
   "15b316a4f942",
+  "16c93cd8ccbb",
   "1764ac748981",
   "1825a7ed8351",
   "1846dfcb8982",
@@ -359,6 +360,14 @@
    "status": "confirmado",
    "time": "00:07"
   },
+  "gallerydept-2026-12-10": {
+   "date": "2026-12-10",
+   "droplist": false,
+   "img": false,
+   "n": 0,
+   "status": "confirmado",
+   "time": null
+  },
   "nike-2026-11-12-nike-air-bakin-varsity-royal": {
    "date": "2026-11-12",
    "droplist": false,
@@ -676,7 +685,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "previsto",
+   "status": "confirmado",
    "time": "16:00"
   },
   "supreme-2026-12-10": {
