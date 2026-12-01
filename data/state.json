@@ -81,6 +81,7 @@
   "7e7359753728",
   "82edacb4cecf",
   "883a9152e2df",
+  "88f01ae67476",
   "88f0551a247e",
   "89273e2d11c5",
   "8abb7c2316af",
@@ -698,7 +699,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "previsto",
+   "status": "confirmado",
    "time": "16:00"
   },
   "supreme-2026-12-10": {
@@ -3396,7 +3397,7 @@
     16633774211340,
     16633792692492
    ],
-   "locked": true,
+   "locked": false,
    "url": "https://vigilancesb.com",
    "watch": {}
   }

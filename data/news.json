@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "88f01ae67476",
+   "image": null,
+   "published": "2026-12-01T11:34+00:00",
+   "quiet": true,
+   "source": "The Sole Supplier",
+   "title": "Supreme & The Virgil Abloh Foundation Bring Back the Pan-African Flag Box Logo",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3pRSHF0WDZ1MXh3TEpMV0NLM3RRa3BrNXR1TTdPbUpJUzFIalVNUmozbTBpMHkyS1JQdWo2Yk1SNHJxa09TYXRKeC1vQWREQlkxNFhNWlM3ODlybU1wMV9IMHdoeUxrQXAyZmFsbzhFTFR5bzR1TkxKTXB4U25DOHd4ZlJLTFZqUUZ5MXBNR3Zkb2NCbjVkUjZqR051Ynhob3JQS0xnRk8zdU9SazFBVA?oc=5"
+  },
+  {
    "brand": "stussy",
    "date_in_title": false,
    "droplist": false,
@@ -942,18 +954,6 @@
    "source": "dscene magazine",
    "title": "Supreme and Dickies Bring Back Workwear Classics for Fall 2026",
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81QURXbE9oVy1sTTlJNWV4QXFNVV9CTExjVGUya25jSVhNMlc4bFRqZnE2WnVROVVtcEN0c0xJa0FYS0NLN2d3OWtvemo1VDVMNGxHSy1qemx4VElYUVVtVUh4QjEtZWJuTGNxVEhmNWdodWZmb1JN?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "93646a5dcc1d",
-   "image": null,
-   "published": "2026-11-16T18:30+00:00",
-   "quiet": true,
-   "source": "finally offline",
-   "title": "BAPE x Palace Skateboards Camo Shark Hoodie",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQWGQ4Tkl6TGxDTTRhbXhSTldyS0hRenBkcGlrclZOSkd1UW1uZ1k0c1V2T2JxVDdPX0FQQ2tCeDV4b1V3dXFpYVlZa1B3b1EtTDlkWjVBdzV2eUdwYUZMdVVwaFhob2FEWTNxWW96S0FPUXE0MTIweU1zVWJkenJ0Tm1rMVA2NjQySG5pTWtGY0hoWnI2TDk2LXh2SQ?oc=5"
   }
  ]
 }
