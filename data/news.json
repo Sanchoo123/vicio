@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "7a01814173de",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Fa-bathing-ape-BAPE-STA-25-YEARS-OF-STREET-CULTURE-Shanghai-Exhibition-Info.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-01T07:56+00:00",
+   "source": "Hypebeast",
+   "title": "The BAPE STA 25th Anniversary Exhibition Arrives in Shanghai",
+   "url": "https://hypebeast.com/2026/12/a-bathing-ape-bape-sta-25-years-of-street-culture-shanghai-exhibition-info"
+  },
+  {
    "brand": "gallerydept",
    "date": "2026-12-10",
    "date_in_title": true,
@@ -295,6 +306,18 @@
    "brand": "bape",
    "date_in_title": false,
    "droplist": false,
+   "id": "9ceac41aa863",
+   "image": null,
+   "published": "2026-11-24T06:41+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "BAPE® Re-Imagines Its Icons for Winter 2026",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Kc0dJaDJMOVduV0IteTdXYS11aEh5R3R0d0p6Z00tTXpqemZ0V1Ywd3VxZlJDTkd4UzhNYm8wc29FQnZ1REpJSWQwdmc5VGJEQUo0OGJ1NUg3S2tuZmtISmJaSkh4V0RNZ1h4ZzFON0RFTF9LWk5lajIwb3Q?oc=5"
+  },
+  {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
    "id": "e92f1d2ab519",
    "image": null,
    "published": "2026-11-24T06:37+00:00",
@@ -328,8 +351,7 @@
   },
   {
    "brand": "supreme",
-   "date": "2026-11-27",
-   "date_in_title": true,
+   "date_in_title": false,
    "droplist": false,
    "id": "cb609f00c180",
    "image": null,
@@ -933,29 +955,6 @@
    "source": "Culted",
    "title": "Supreme and Dickies reunite to rework classic workwear staples",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNSEJ1bmlLa0VCU3hWU3lIMDB3STBINURsU094TnlLRDZhMjVyRXptYXV6NVM2SXk3c3hLTC1vTWVSeVF6amQwb3ltNGN5bW9SbFgwNVJMR2xXcHpab1dlc0NjQjhpbUpDMFJyTGUyVXFNTXJYbjBSUHYtU3o1TFRxZERnNldUbkpfZTZtNGVCcmQzbkRh?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "33583835f740",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F16%2Fpalace-skateboards-a-bathing-ape-bape-winter-2026-collaboration-collection-release-info-000a.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-11-16T12:00+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Palace Skateboards x BAPE Winter 2026 Is Built on a Brand-New Camo",
-   "url": "https://hypebeast.com/2026/11/palace-skateboards-a-bathing-ape-bape-winter-2026-collaboration-collection-release-info"
-  },
-  {
-   "brand": "supreme",
-   "date": "2026-11-19",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "1864286e1161",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F15%2Fsupreme-dickies-fall-2026-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-11-16T11:30+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Supreme and Dickies Reunite for an Extensive Fall 2026 Collection",
-   "url": "https://hypebeast.com/2026/11/supreme-dickies-fall-2026-collection-release-info"
   }
  ]
 }
