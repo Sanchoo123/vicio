@@ -14,6 +14,18 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yLWhIZTZmcUE2cUNfOE80UGhURFlvWTVwTmU5LUhkYWs2SU4zTllwblptUjFXbkJndTV4VWdidm1fZnlmX1J6ckp1LUJ6SWI0Zl9Dczh1NS1CQW1iUVQxTGhIdThrYkREc21Wc0sxaEh5QXVjWW1Ca0t6WQ?oc=5"
   },
   {
+   "brand": "stussy",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "40a7285462e1",
+   "image": null,
+   "published": "2026-11-30T21:26+00:00",
+   "quiet": true,
+   "source": "Baker Botts",
+   "title": "A Crack in the Door that Cox Communications Slammed Shut: Stussy v. Shein and Platforms Hosting User Content",
+   "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ1FQb0hqd2h5a2pBNFZTTktRWUhUdklOMFFZdTBRdW5MT3NiUW5aNTdTai1MZHJhU3VFZjJFYlRWbU41X3k1M0Y2WUZPWVc0V2V1YzBybEhZeWkyZUozRXBFYzBPYktSZTJhTW52Zk5wYkRkUHI2TUl3TkdEVEVNQ3hTX2NJcGRNZUcyN3BhS1BmbnU3MVprMGN6c3RGWGF2X1ZZWUhrNDlkN05KWDg1SnRDQ0hsRjUwWmM3QlhGaGc?oc=5"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-03",
    "date_in_title": true,
@@ -944,18 +956,6 @@
    "source": "Hypebeast Fashion",
    "title": "Supreme and Dickies Reunite for an Extensive Fall 2026 Collection",
    "url": "https://hypebeast.com/2026/11/supreme-dickies-fall-2026-collection-release-info"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-11-19",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "d74b48e1a19b",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F16%2Fone-block-down-x-nike-air-max-95-lux-italy-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-11-16T10:01+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Nike and One Block Down Elevate an Icon With the Air Max 95 Lux “Italy”",
-   "url": "https://hypebeast.com/2026/11/one-block-down-nike-air-max-95-lux-italy-release-info"
   }
  ]
 }
