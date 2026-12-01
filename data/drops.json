@@ -3729,20 +3729,16 @@
    "id": "supreme-2026-12-03",
    "image": null,
    "method": "FCFS",
-   "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie",
-   "origin": "rss",
+   "name": "Drop semanal",
+   "origin": "pattern",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   {
@@ -3795,11 +3791,47 @@
    "brand": "nike",
    "date": "2026-12-05",
    "id": "nike-2026-12-05-snkrs-0800",
-   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/0f84c72d-bb9b-4b29-8aab-5c2f0ed66f52/air-jordan-5-retro-og-x-solefly-anthracite-and-aurora-green-iu0734-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+   "image": "https://static.nike.com/a/images/w_960,c_limit/300dbafc-5c41-42a0-b524-2c2961bc5816/hoodie-de-l%C3%A3-cardada-jordan%C2%A0flight-shillitna-iz8419-647-%E2%80%93-data-de-lan%C3%A7amento.jpg",
    "method": "SNKRS · FCFS",
-   "name": "Air Jordan 5 Retro OG x SoleFly “Anthracite and Aurora Green”",
+   "name": "Hoodie de lã cardada Jordan Flight “\"Shillitna\"” + 5 lançamentos",
    "origin": "nike",
    "products": [
+    {
+     "color": "Borgonha Ash",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/300dbafc-5c41-42a0-b524-2c2961bc5816/hoodie-de-l%C3%A3-cardada-jordan%C2%A0flight-shillitna-iz8419-647-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Hoodie de lã cardada Jordan Flight “\"Shillitna\"”",
+     "price": 109.99,
+     "sku": "IZ8419-647",
+     "url": "https://www.nike.com/pt/launch/t/iz8419-647-jordan-flight-fleece-hoodie-shillitna"
+    },
+    {
+     "color": "Borgonha Ash",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/e82899ba-0c40-43ad-b1e6-b06cf1a3c197/t-shirt-jordan%C2%A0flight-shillitna-ix8162-647-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "T-shirt Jordan Flight “\"Shillitna\"”",
+     "price": 44.99,
+     "sku": "IX8162-647",
+     "url": "https://www.nike.com/pt/launch/t/ix8162-647-jordan-flight-tee-shillitna"
+    },
+    {
+     "color": "Soft Pearl",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/2e24cc54-3577-4a66-b83a-e0208db66ed9/hoodie-de-l%C3%A3-cardada-jordan%C2%A0flight-shillitna-iz8419-047-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Hoodie de lã cardada Jordan Flight “\"Shillitna\"”",
+     "price": 109.99,
+     "sku": "IZ8419-047",
+     "url": "https://www.nike.com/pt/launch/t/iz8419-047-jordan-flight-fleece-hoodie-shillitna"
+    },
+    {
+     "color": "Soft Pearl",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/8a2c3221-1d83-4e55-9f24-5a1dcd6ed3e8/t-shirt-jordan%C2%A0flight-shillitna-ix8162-047-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "T-shirt Jordan Flight “\"Shillitna\"”",
+     "price": 44.99,
+     "sku": "IX8162-047",
+     "url": "https://www.nike.com/pt/launch/t/ix8162-047-jordan-flight-tee-shillitna"
+    },
     {
      "color": "Preto/Anthracite/Muslin/Verde Aurora",
      "currency": "EUR",
@@ -3808,12 +3840,21 @@
      "price": 224.99,
      "sku": "IU0734-001",
      "url": "https://www.nike.com/pt/launch/t/air-jordan-5-retro-og-solefly-anthracite-and-aurora-green"
+    },
+    {
+     "color": "Soft Pearl/Castanho Mink/Castanho Orewood claro/Pomegranate",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/a908d069-f7f3-474d-ac9b-7b36717897a6/air-jordan-3-retro-shillitna-ix6986-047-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Air Jordan 3 Retro “\"Shillitna\"”",
+     "price": 229.99,
+     "sku": "IX6986-047",
+     "url": "https://www.nike.com/pt/launch/t/air-jordan-3-air-jordan-3-retro-shillitna"
     }
    ],
    "sources": [
     {
      "name": "Nike SNKRS Portugal",
-     "url": "https://www.nike.com/pt/launch/t/air-jordan-5-retro-og-solefly-anthracite-and-aurora-green"
+     "url": "https://www.nike.com/pt/launch?s=upcoming"
     }
    ],
    "status": "confirmado",

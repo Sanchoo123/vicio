@@ -495,14 +495,9 @@ UID:supreme-2026-12-03@vicio
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T160000Z
 DTEND:20261203T163000Z
-SUMMARY:Supreme · Supreme x Virgil Abloh Foundation Pan-African Flag Box 
- Logo Hoodie
-DESCRIPTION:Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Ho
- odie\nMétodo: FCFS\nRitmo habitual da marca: https://eu.supreme.com\nSne
- aker Bar Detroit: https://news.google.com/rss/articles/CBMihgFBVV95cUxObT
- VPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1
- DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRj
- UkUydDExcDJJVTdmZUJYUQ?oc=5
+SUMMARY:Supreme · Drop semanal (previsto)
+DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
+ eu.supreme.com
 URL:https://eu.supreme.com
 END:VEVENT
 BEGIN:VEVENT
@@ -532,13 +527,12 @@ UID:nike-2026-12-05-snkrs-0800@vicio
 DTSTAMP:20261205T000000Z
 DTSTART:20261205T080000Z
 DTEND:20261205T083000Z
-SUMMARY:Nike · Air Jordan 5 Retro OG x SoleFly “Anthracite and Aurora G
- reen”
-DESCRIPTION:Air Jordan 5 Retro OG x SoleFly “Anthracite and Aurora Green
- ”\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt
- /launch/t/air-jordan-5-retro-og-solefly-anthracite-and-aurora-green
-URL:https://www.nike.com/pt/launch/t/air-jordan-5-retro-og-solefly-anthrac
- ite-and-aurora-green
+SUMMARY:Nike · Hoodie de lã cardada Jordan Flight “"Shillitna"” + 5 
+ lançamentos
+DESCRIPTION:Hoodie de lã cardada Jordan Flight “"Shillitna"” + 5 lan
+ çamentos\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.
+ com/pt/launch?s=upcoming
+URL:https://www.nike.com/pt/launch?s=upcoming
 END:VEVENT
 BEGIN:VEVENT
 UID:supreme-2026-12-10@vicio

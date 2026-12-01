@@ -549,7 +549,7 @@
    "date": "2026-12-05",
    "droplist": false,
    "img": true,
-   "n": 1,
+   "n": 6,
    "status": "confirmado",
    "time": "08:00"
   },
@@ -702,7 +702,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   "supreme-2026-12-10": {
@@ -1060,7 +1060,8 @@
     16036938678645,
     16036938842485,
     16036939104629,
-    16036939137397
+    16036939137397,
+    16043371135349
    ],
    "url": "https://eu.bape.com",
    "watch": {}
