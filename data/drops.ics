@@ -467,6 +467,16 @@ DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja Corteiz: https://www
 URL:https://www.crtz.xyz
 END:VEVENT
 BEGIN:VEVENT
+UID:represent-2026-12-01@vicio
+DTSTAMP:20261201T000000Z
+DTSTART:20261201T200700Z
+DTEND:20261201T203700Z
+SUMMARY:Represent · Peças novas na loja
+DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja Represent: https://r
+ epresentclo.com
+URL:https://representclo.com
+END:VEVENT
+BEGIN:VEVENT
 UID:nike-2026-12-02-snkrs-0800@vicio
 DTSTAMP:20261202T000000Z
 DTSTART:20261202T080000Z
