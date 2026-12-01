@@ -1,6 +1,30 @@
 {
  "news": [
   {
+   "brand": "represent",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "5f6805934814",
+   "image": null,
+   "published": "2026-12-01T14:13+00:00",
+   "quiet": true,
+   "source": "WWD",
+   "title": "Represent x Wrangler",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczh4UFNUU3dQRUlCbXJNWGxLQ1BYZWtHbnRGeUc4Zklra2RUSDNBUHlVZnhMcmlCN0ZjS2xhSDhIN2xKTnJ3dnpYakxCMHhtblhycUpzT3NnandCb2ZzajVIVXpoVkQ1aVNzbjI5TEhOT1gydmpEWTZrOWtuSUh4UHB6bHFBWGc?oc=5"
+  },
+  {
+   "brand": "represent",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "81c2dd4032df",
+   "image": null,
+   "published": "2026-12-01T13:44+00:00",
+   "quiet": true,
+   "source": "stupidDOPE",
+   "title": "247 by Represent x PUMA Deviate NITRO Elite 4 Headlines the Pair's Third Running Collaboration",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNSXVDZGFTX1V6NHpVM253eHJoOUxaUUVoakZFQjZMYzAzMlVYV1I1VU9UUFFvSjdlMGZJNzliY01VdXoyX2NhMGZfbkJLcmI2bzktcXBSa0pGOVFFMVZRQjRhXzlMQzM1NVM5TDRXTnNoS2hxcXE0VTd1blJNMWxPVzQxT1ExM0ljUl9ENmhjNlpEWFBGaGt0UnJrUUh5dVptMjVzaFJLVnlIMzFJcnRxNE4xTU9uYzI5cm9DUnBLTnRZUmM?oc=5"
+  },
+  {
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
@@ -562,6 +586,18 @@
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU3k1dUotTzBIaEJEQmhHX0ppUGFIeXNSMzlVOUo3dEU3WDQ4ZjZSNFgtdVNDdVoxX184Uko3OE5vQTZISWQxWHFYR01zQWxsal9KVFdWcW0wVEVhV1ZoU3FXa2xaNXlDWDJudVBhMDN3Q09XbEFDUF80VDc1aGJuM2hydlo?oc=5"
   },
   {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "34eeffba9f1f",
+   "image": null,
+   "published": "2026-11-22T08:00+00:00",
+   "quiet": true,
+   "source": "Yahoo",
+   "title": "BAPE's Music Collabs: A Complete History",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzBzaGo2M3M2TnZ0YUpRWWFtUnVYZHdWaTJZaGNscUhKbnQtUk5sZjJkRW9IdnR4SnAtclFQUloxdkdBbDF4d2F3WDJBWFRMM014UmRvNDFiTUd4SV9vZC00UGNXQzRJLUFBY29yRkpwWGs4ekhNOTJjRzRpdjVQd0RhZEFLTjlvZ3AzQ0VEc21NSFZ3STZnSTdJeFloMDkwLWxHZw?oc=5"
+  },
+  {
    "brand": "corteiz",
    "date_in_title": false,
    "droplist": false,
@@ -918,42 +954,6 @@
    "source": "Office Magazine",
    "title": "Back on The Job: Supreme X Dickies",
    "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5HOHlJdFoyM1I2b3FPMGdVTDBRdVo0R2RORlAwSzc1bDlIZ2pCcUlST1RUSHFMN3VQRnVMTWRuRHM2OXJZZnlKNnJDS18yMVdUVlhNSmNXNERVZ0RFaEhCWlp6bw?oc=5"
-  },
-  {
-   "brand": "fivefourfive",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "c8605939a2dc",
-   "image": null,
-   "published": "2026-11-16T22:35+00:00",
-   "quiet": true,
-   "source": "Trend Hunter",
-   "title": "Open Seating Designs: Fivefourfive Uses a Fluted Glass Sofa by Luca Ricci in Its Milan…",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBKR29XVTBYTG5BSmlCWlFEZ2t4UVFWLTFLdHVhaUliVTljSzlfc1I2MUwxMlR0NFU2RnVkTHE2QUNYaG9QSHlPMjNXeGlYODBzenpoUmllcHduQjhjUHQ3Qk5fMkZxZw?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "4926e4e5d4b4",
-   "image": null,
-   "published": "2026-11-16T21:50+00:00",
-   "quiet": true,
-   "source": "Shredder News",
-   "title": "Palace Skateboards and BAPE Finally Drop Their Long-Awaited Collaboration",
-   "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9XUkM3Vm1NcjltUTlnM0xUc0ZOMHFBS0ZCMS1iTHVNamYyLWtKV25EeHgxcTNGTmhrMW5XT0ZmVFhVQWNlWDVQT2tjeC0?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "6a17cd6b93c1",
-   "image": null,
-   "published": "2026-11-16T19:37+00:00",
-   "quiet": true,
-   "source": "dscene magazine",
-   "title": "Supreme and Dickies Bring Back Workwear Classics for Fall 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE81QURXbE9oVy1sTTlJNWV4QXFNVV9CTExjVGUya25jSVhNMlc4bFRqZnE2WnVROVVtcEN0c0xJa0FYS0NLN2d3OWtvemo1VDVMNGxHSy1qemx4VElYUVVtVUh4QjEtZWJuTGNxVEhmNWdodWZmb1JN?oc=5"
   }
  ]
 }
