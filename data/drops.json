@@ -3852,6 +3852,169 @@
    "time": null
   },
   {
+   "brand": "nike",
+   "date": "2026-12-11",
+   "id": "nike-2026-12-11-snkrs-0800",
+   "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+   "method": "SNKRS · FCFS",
+   "name": "Nike Gyakusou “Coleção de vestuário”",
+   "origin": "nike",
+   "products": [
+    {
+     "color": "Light Bone/Platinum Tint",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Casaco com isolamento Nike x Gyakusou para homem",
+     "price": 349.99,
+     "sku": "IO9473-072",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Platinum Tint/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "T-shirt Nike Dri-FIT x Gyakusou para homem",
+     "price": 49.99,
+     "sku": "IX1839-094",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Caqui Cargo/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Tights utilitárias Nike x Gyakusou para homem",
+     "price": 149.99,
+     "sku": "IO9483-325",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Caqui Cargo/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Calças Nike x Gyakusou para homem",
+     "price": 149.99,
+     "sku": "IO9486-325",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Caqui Cargo/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Luvas Nike x Gyakusou (1 par)",
+     "price": 44.99,
+     "sku": "IR4811-325",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Preto/Platinum Tint",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "T-shirt Nike Dri-FIT x Gyakusou para homem",
+     "price": 49.99,
+     "sku": "IX1839-010",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Phantom/Light Bone",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Tights utilitárias Nike x Gyakusou para mulher",
+     "price": 124.99,
+     "sku": "IO9490-030",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Preto/Caqui Cargo",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Colete térmico Nike x Gyakusou para homem",
+     "price": 249.99,
+     "sku": "IO9475-010",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Preto/Caqui Cargo",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Casaco com isolamento Nike x Gyakusou para homem",
+     "price": 349.99,
+     "sku": "IO9473-010",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Preto/Caqui Cargo/Light Bone",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Camisola de manga comprida Nike x Gyakusou para homem",
+     "price": 129.99,
+     "sku": "IO9477-010",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Light Bone/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Luvas Nike x Gyakusou (1 par)",
+     "price": 44.99,
+     "sku": "IR4811-072",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Phantom/Light Bone",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Tights utilitárias Nike x Gyakusou para homem",
+     "price": 149.99,
+     "sku": "IO9483-030",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Light Bone/Desert Sand",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Colete térmico Nike x Gyakusou para homem",
+     "price": 249.99,
+     "sku": "IO9475-072",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Platinum Tint/Phantom",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Calças Nike x Gyakusou para homem",
+     "price": 149.99,
+     "sku": "IO9486-003",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Caqui Cargo/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Tights utilitárias Nike x Gyakusou para mulher",
+     "price": 124.99,
+     "sku": "IO9490-325",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    },
+    {
+     "color": "Phantom/Light Bone/Desert Sand",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+     "name": "Camisola de manga comprida Nike x Gyakusou para homem",
+     "price": 129.99,
+     "sku": "IO9477-030",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nike SNKRS Portugal",
+     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+    }
+   ],
+   "status": "confirmado",
+   "time": "08:00"
+  },
+  {
    "brand": "palace",
    "date": "2026-12-11",
    "id": "palace-2026-12-11",

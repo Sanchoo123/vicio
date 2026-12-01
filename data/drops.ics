@@ -561,6 +561,18 @@ URL:https://news.google.com/rss/articles/CBMie0FVX3lxTE9yLWhIZTZmcUE2cUNfO
  J6SWI0Zl9Dczh1NS1CQW1iUVQxTGhIdThrYkREc21Wc0sxaEh5QXVjWW1Ca0t6WQ?oc=5
 END:VEVENT
 BEGIN:VEVENT
+UID:nike-2026-12-11-snkrs-0800@vicio
+DTSTAMP:20261211T000000Z
+DTSTART:20261211T080000Z
+DTEND:20261211T083000Z
+SUMMARY:Nike · Nike Gyakusou “Coleção de vestuário”
+DESCRIPTION:Nike Gyakusou “Coleção de vestuário”\nMétodo: SNKRS ·
+  FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/nike-gyakuso
+ u-apparel-collection-static
+URL:https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-stat
+ ic
+END:VEVENT
+BEGIN:VEVENT
 UID:palace-2026-12-11@vicio
 DTSTAMP:20261211T000000Z
 DTSTART:20261211T110000Z
