@@ -525,6 +525,14 @@
    "status": "confirmado",
    "time": "08:00"
   },
+  "nike-2026-12-02-snkrs-0829": {
+   "date": "2026-12-02",
+   "droplist": false,
+   "img": true,
+   "n": 1,
+   "status": "confirmado",
+   "time": "08:29"
+  },
   "nike-2026-12-03-nike-air-bakin-sp-black": {
    "date": "2026-12-03",
    "droplist": false,
@@ -569,7 +577,7 @@
    "date": "2026-12-11",
    "droplist": false,
    "img": true,
-   "n": 16,
+   "n": 18,
    "status": "confirmado",
    "time": "08:00"
   },
@@ -730,7 +738,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   "supreme-2026-12-10": {

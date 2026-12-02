@@ -3792,9 +3792,9 @@
   {
    "brand": "nike",
    "date": "2026-12-02",
-   "id": "nike-2026-12-02-snkrs-0800",
+   "id": "nike-2026-12-02-snkrs-0829",
    "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/7c0d8867-20c1-45d7-8db0-65ede993bca7/nike-sb-dunk-low-pro-black-spruce-and-metallic-gold-iq0431-300-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-   "method": "SNKRS · FCFS",
+   "method": "NIKE.COM",
    "name": "Nike SB Dunk Low Pro “Black Spruce and Metallic Gold”",
    "origin": "nike",
    "products": [
@@ -3815,7 +3815,7 @@
     }
    ],
    "status": "confirmado",
-   "time": "08:00"
+   "time": "08:29"
   },
   {
    "brand": "nike",
@@ -3860,20 +3860,16 @@
    "id": "supreme-2026-12-03",
    "image": null,
    "method": "FCFS",
-   "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie",
-   "origin": "rss",
+   "name": "Drop semanal",
+   "origin": "pattern",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   {
@@ -4053,11 +4049,29 @@
    "brand": "nike",
    "date": "2026-12-11",
    "id": "nike-2026-12-11-snkrs-0800",
-   "image": "https://static.nike.com/a/images/w_1536,c_limit/15d42795-ae16-4220-a730-fc2750ac85c9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0gyakusou.png",
+   "image": "https://static.nike.com/a/images/w_1536,c_limit/62cce4cd-c148-42b1-ab09-7f4c1e3b0bae/vomero-plus-sp-x-gyakusou-black-and-natural-ir0121-001-%E2%80%93-data-de-lan%C3%A7amento.png",
    "method": "SNKRS · FCFS",
-   "name": "Nike Gyakusou “Coleção de vestuário”",
+   "name": "Vomero Plus SP x Gyakusou “Black and Natural” + 2 lançamentos",
    "origin": "nike",
    "products": [
+    {
+     "color": "Preto/Caqui Cargo/Light Bone",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/62cce4cd-c148-42b1-ab09-7f4c1e3b0bae/vomero-plus-sp-x-gyakusou-black-and-natural-ir0121-001-%E2%80%93-data-de-lan%C3%A7amento.png",
+     "name": "Vomero Plus SP x Gyakusou “Black and Natural”",
+     "price": 189.99,
+     "sku": "IR0121-001",
+     "url": "https://www.nike.com/pt/launch/t/vomero-plus-sp-gyakusou-black-and-natural"
+    },
+    {
+     "color": "Sail/Vermelho University/Sequoia",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/5c3e5e31-775e-4c7d-b09f-86ecfe6fe18b/air%C2%A0zoom%C2%A0alphafly%C2%A0next-%C2%A04-x-gyakusou-sequoia-and-sail-iz1246-100-%E2%80%93-data-de-lan%C3%A7amento.png",
+     "name": "Air Zoom Alphafly Next% 4 x Gyakusou “Sequoia and Sail”",
+     "price": 274.99,
+     "sku": "IZ1246-100",
+     "url": "https://www.nike.com/pt/launch/t/air-zoom-alphafly-next-4-gyakusou-sequoia-and-sail"
+    },
     {
      "color": "Light Bone/Platinum Tint",
      "currency": "EUR",
@@ -4206,7 +4220,7 @@
    "sources": [
     {
      "name": "Nike SNKRS Portugal",
-     "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
+     "url": "https://www.nike.com/pt/launch?s=upcoming"
     }
    ],
    "status": "confirmado",

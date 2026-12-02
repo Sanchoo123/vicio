@@ -477,14 +477,14 @@ DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja Represent: https://r
 URL:https://representclo.com
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-02-snkrs-0800@vicio
+UID:nike-2026-12-02-snkrs-0829@vicio
 DTSTAMP:20261202T000000Z
-DTSTART:20261202T080000Z
-DTEND:20261202T083000Z
+DTSTART:20261202T082900Z
+DTEND:20261202T085900Z
 SUMMARY:Nike · Nike SB Dunk Low Pro “Black Spruce and Metallic Gold”
 DESCRIPTION:Nike SB Dunk Low Pro “Black Spruce and Metallic Gold”\nMé
- todo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launch/
- t/nike-sb-dunk-low-pro-black-spruce-and-metallic-gold
+ todo: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/nik
+ e-sb-dunk-low-pro-black-spruce-and-metallic-gold
 URL:https://www.nike.com/pt/launch/t/nike-sb-dunk-low-pro-black-spruce-and
  -metallic-gold
 END:VEVENT
@@ -505,14 +505,9 @@ UID:supreme-2026-12-03@vicio
 DTSTAMP:20261203T000000Z
 DTSTART:20261203T160000Z
 DTEND:20261203T163000Z
-SUMMARY:Supreme · Supreme x Virgil Abloh Foundation Pan-African Flag Box 
- Logo Hoodie
-DESCRIPTION:Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Ho
- odie\nMétodo: FCFS\nRitmo habitual da marca: https://eu.supreme.com\nSne
- aker Bar Detroit: https://news.google.com/rss/articles/CBMihgFBVV95cUxObT
- VPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1
- DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRj
- UkUydDExcDJJVTdmZUJYUQ?oc=5
+SUMMARY:Supreme · Drop semanal (previsto)
+DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
+ eu.supreme.com
 URL:https://eu.supreme.com
 END:VEVENT
 BEGIN:VEVENT
@@ -595,12 +590,12 @@ UID:nike-2026-12-11-snkrs-0800@vicio
 DTSTAMP:20261211T000000Z
 DTSTART:20261211T080000Z
 DTEND:20261211T083000Z
-SUMMARY:Nike · Nike Gyakusou “Coleção de vestuário”
-DESCRIPTION:Nike Gyakusou “Coleção de vestuário”\nMétodo: SNKRS ·
-  FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/nike-gyakuso
- u-apparel-collection-static
-URL:https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-stat
- ic
+SUMMARY:Nike · Vomero Plus SP x Gyakusou “Black and Natural” + 2 lan
+ çamentos
+DESCRIPTION:Vomero Plus SP x Gyakusou “Black and Natural” + 2 lançame
+ ntos\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/p
+ t/launch?s=upcoming
+URL:https://www.nike.com/pt/launch?s=upcoming
 END:VEVENT
 BEGIN:VEVENT
 UID:palace-2026-12-11@vicio
