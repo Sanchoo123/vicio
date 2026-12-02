@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-18",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "a042b4139d3d",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F01%2Ftekken-nike-air-max-1-low-poly-combo-IW1290-001-official-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-02T03:29+00:00",
+   "source": "Hypebeast",
+   "title": "Nike's .SWOOSH and Tekken Unveil the Air Max 1 Low Poly \"Combo\" Inspired by King",
+   "url": "https://hypebeast.com/2026/12/tekken-nike-air-max-1-low-poly-combo-iw1290-001-official-look-release-info"
+  },
+  {
    "brand": "stussy",
    "date_in_title": false,
    "droplist": false,
@@ -942,18 +954,6 @@
    "source": "nss magazine",
    "title": "Supreme x Timberland FW16 Boot and Apparel Collection",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQNHdTSUVxVTlFU0g0VVFiMU1CTnpYMHJGLVF3aVg4bGpZS0Jzd0xGMm9qbFJmd3oxSEZzRVZjQVNNX1R3clV1cVU2MldhQl94UDFUTG1pbFhFUTBNZlh5cXYtRlRCZzZITTR3?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "1846dfcb8982",
-   "image": null,
-   "published": "2026-11-17T08:00+00:00",
-   "quiet": true,
-   "source": "Yahoo",
-   "title": "BAPE x Billie Eilish Collection: Release Date And How To Buy",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNT0E0ZHhRLUFmRFJkNVRsdFJhUlpUR24zTk5TMUJ4NHU1aF84Q19MdzRhZGNWRnRkSGRRTi1HQ3NFb3lMNHBoem9uWFJWVUU4TkxXWDJhWk83UjZ4X1l1LVJlSUZxX1d2bHl3T1NLV1FZa1N4ckZJckIyMjlDeDE4NG1vQ0diV3dJS0pqTDViSi1YeFpjVzFjNUtrREFndw?oc=5"
   }
  ]
 }
