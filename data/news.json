@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "stussy",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "8199fc5d7b53",
+   "image": null,
+   "published": "2026-12-02T03:44+00:00",
+   "quiet": true,
+   "source": "Complex",
+   "title": "Stüssy and CDG's 12-Piece Capsule to Hit Stores Worldwide This Friday",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWJ1MGtXZUdOM01Pc2VzU3dwcjlReGgxMXkxZGVnSXVTcXpranVaZW9iZG1CaHBPQzlROG5jcnl2RG9qakcxekJLXzA3dTR5ZlFYaTVRdVg1NUlLTTIzenFMLWZmRW5GYVdCQzkwbzNHNnE5WWNHR1ZlZXRaZG9HXzQ4blU3eHR2ZG91ZnYyUlRkMUVGNmo0R2lEd2o?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-18",
    "date_in_title": false,
@@ -14,6 +26,19 @@
   },
   {
    "brand": "stussy",
+   "date": "2026-12-04",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "0485e77fb241",
+   "image": null,
+   "published": "2026-12-02T03:00+00:00",
+   "quiet": true,
+   "source": "finally offline",
+   "title": "Stüssy CDG World Tour Tee Releases December 4",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGNGYTl5V2xnSTJTWGtEd1U2eFlaS3k4RDI1M0RPeDRXZ3c1T29IN0t5YXZWMHl0NEVWa2tJQmJfVnBjQjNsWGxxeDduallwS1hHWW40ZEx0eF9Ydm9OVXVtNDNmTW5pUXh5LTFDYjI4UlNDajk2Y2VpR0FoWXNGVllCbWFLeVRwUHRtVg?oc=5"
+  },
+  {
+   "brand": "stussy",
    "date_in_title": false,
    "droplist": false,
    "id": "a599003caaae",
@@ -23,6 +48,18 @@
    "source": "Modern Notoriety",
    "title": "Stüssy & CDG Reunite With Fall/Winter ’26 Collection",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GLUd2dHBMLVo4cWFsdkpobGJtdUk2TDdkQm9xQjVjTHZTV1NXSl9WbW5oLUc3YnJqdURPLUh5RVFNUVhiQlFZQncxMXFoNGJzR2dTbF8yNlNyLWhucGF2V0d6OWFEcTZIYXFsQXpBRTRIVVB6Vzd3UWJB?oc=5"
+  },
+  {
+   "brand": "stussy",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "7a25d0a004a0",
+   "image": null,
+   "published": "2026-12-02T00:00+00:00",
+   "quiet": true,
+   "source": "PAP Magazine",
+   "title": "Stüssy and CDG Reunite",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDk5VlE2RGxqa0FMUmpURS0xRVFwdzFmUzdJV1BfRkxTTC1HNDJSd09PN3d0RVlIYnZOTDZtYTRQSFdmQWlPZ01DazhCRnYwRlNKTmVfVkloeGxtdXBiVzRYcGNPdm5wVWlrWDBmSi1xT3pOaksydFg5UzZ4SjR3d1RR?oc=5"
   },
   {
    "brand": "stussy",
@@ -918,42 +955,6 @@
    "source": "Sole Retriever",
    "title": "Stars and Triangles: Palace Brings Back Classic BAPE Looks for Collab Capsule",
    "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWFhodExGcGRBcFMtSndZalFaa2laUVVWSjJyLTl5X0VGSDhkZ20ta1BJRlJ6WHJxbnNDU1NCdjdNV3FsQXBWSk9XdTM0RFNfdGZYMkV3YU96dEd5Vmg1RHNqSk1faTNfVVJXS19RY3VWYm9JRmFXandRSWdLVUlnYkdRYjdqSHNtUHQtQw?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-11-21",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "2b5d00858172",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F17%2Ftravis-scott-gta-6-nike-air-force-1-low-apparel-collaboration-teaser-official-images-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-11-18T07:10+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Official Images of Collaborative Travis Scott and 'GTA 6'Nike Air Force 1 Low Plus Apparel Merch Leaked",
-   "url": "https://hypebeast.com/2026/11/travis-scott-gta-6-nike-air-force-1-low-apparel-collaboration-teaser-official-images-release-info"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-11-21",
-   "date_in_title": true,
-   "droplist": false,
-   "id": "f39501fe9736",
-   "image": "https://sneakernews.com/wp-content/uploads/2026/11/travis-scott-air-force-1-gta-6-collection-2.jpg",
-   "published": "2026-11-17T16:30+00:00",
-   "source": "Sneaker News",
-   "title": "Travis Scott x Nike Air Force 1 “GTA 6” Collection Dropping November 21st",
-   "url": "https://sneakernews.com/2026/11/17/travis-scott-nike-air-force-1-low-gta-6/"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "38afd8edcbb2",
-   "image": null,
-   "published": "2026-11-17T16:02+00:00",
-   "quiet": true,
-   "source": "nss magazine",
-   "title": "Supreme x Timberland FW16 Boot and Apparel Collection",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBQNHdTSUVxVTlFU0g0VVFiMU1CTnpYMHJGLVF3aVg4bGpZS0Jzd0xGMm9qbFJmd3oxSEZzRVZjQVNNX1R3clV1cVU2MldhQl94UDFUTG1pbFhFUTBNZlh5cXYtRlRCZzZITTR3?oc=5"
   }
  ]
 }

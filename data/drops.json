@@ -3919,6 +3919,24 @@
    "time": "11:00"
   },
   {
+   "brand": "stussy",
+   "date": "2026-12-04",
+   "id": "stussy-2026-12-04",
+   "image": null,
+   "method": "FCFS",
+   "name": "Stüssy CDG World Tour Tee",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "finally offline",
+     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGNGYTl5V2xnSTJTWGtEd1U2eFlaS3k4RDI1M0RPeDRXZ3c1T29IN0t5YXZWMHl0NEVWa2tJQmJfVnBjQjNsWGxxeDduallwS1hHWW40ZEx0eF9Ydm9OVXVtNDNmTW5pUXh5LTFDYjI4UlNDajk2Y2VpR0FoWXNGVllCbWFLeVRwUHRtVg?oc=5"
+    }
+   ],
+   "status": "confirmado",
+   "time": null
+  },
+  {
    "brand": "nike",
    "date": "2026-12-05",
    "id": "nike-2026-12-05-snkrs-0800",
