@@ -3860,7 +3860,7 @@
    "id": "supreme-2026-12-03",
    "image": null,
    "method": "FCFS",
-   "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie",
+   "name": "Supreme and the Virgil Abloh Foundation to",
    "origin": "rss",
    "products": [],
    "sources": [
@@ -3871,13 +3871,9 @@
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "rumor",
    "time": "16:00"
   },
   {
@@ -4311,6 +4307,34 @@
     {
      "name": "Nike SNKRS Portugal",
      "url": "https://www.nike.com/pt/launch?s=upcoming"
+    }
+   ],
+   "status": "confirmado",
+   "time": "08:00"
+  },
+  {
+   "brand": "nike",
+   "date": "2026-12-15",
+   "id": "nike-2026-12-15-snkrs-0800",
+   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/9c030692-b442-4354-840b-5e6f044ef22a/air%C2%A0force%C2%A01%C2%A0low%C2%A0protro-black-and-venom-green-iv4920-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+   "method": "SNKRS · FCFS",
+   "name": "Air Force 1 Low Protro “Black and Venom Green”",
+   "origin": "nike",
+   "products": [
+    {
+     "color": "Preto/Multicolor",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/9c030692-b442-4354-840b-5e6f044ef22a/air%C2%A0force%C2%A01%C2%A0low%C2%A0protro-black-and-venom-green-iv4920-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Air Force 1 Low Protro “Black and Venom Green”",
+     "price": 149.99,
+     "sku": "IV4920-001",
+     "url": "https://www.nike.com/pt/launch/t/air-force-1-low-protro-black-and-venom-green-snkrs"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nike SNKRS Portugal",
+     "url": "https://www.nike.com/pt/launch/t/air-force-1-low-protro-black-and-venom-green-snkrs"
     }
    ],
    "status": "confirmado",
