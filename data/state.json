@@ -554,6 +554,14 @@
    "status": "confirmado",
    "time": "08:00"
   },
+  "nike-2026-12-03-snkrs-0812": {
+   "date": "2026-12-03",
+   "droplist": false,
+   "img": true,
+   "n": 2,
+   "status": "confirmado",
+   "time": "08:12"
+  },
   "nike-2026-12-04-snkrs-0800": {
    "date": "2026-12-04",
    "droplist": false,
@@ -743,7 +751,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "rumor",
    "time": "16:00"
   },
   "supreme-2026-12-10": {

@@ -3820,9 +3820,9 @@
   {
    "brand": "nike",
    "date": "2026-12-03",
-   "id": "nike-2026-12-03-snkrs-0800",
+   "id": "nike-2026-12-03-snkrs-0812",
    "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/56960ed2-fef4-4848-899e-8ddbada84dbf/air-bakin-high-sp-varsity-royal-and-black-iq5365-400-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-   "method": "SNKRS · FCFS",
+   "method": "NIKE.COM",
    "name": "Air Bakin High SP “Varsity Royal and Black” + 1 lançamento",
    "origin": "nike",
    "products": [
@@ -3852,7 +3852,7 @@
     }
    ],
    "status": "confirmado",
-   "time": "08:00"
+   "time": "08:12"
   },
   {
    "brand": "supreme",
@@ -3860,7 +3860,7 @@
    "id": "supreme-2026-12-03",
    "image": null,
    "method": "FCFS",
-   "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie",
+   "name": "Supreme and the Virgil Abloh Foundation to",
    "origin": "rss",
    "products": [],
    "sources": [
@@ -3871,13 +3871,9 @@
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "rumor",
    "time": "16:00"
   },
   {
