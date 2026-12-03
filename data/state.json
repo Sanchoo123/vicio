@@ -136,6 +136,7 @@
   "b490c97af242",
   "b56530ac9739",
   "b6e8e6cc8ab1",
+  "bb6750a2875a",
   "bbfa97c1de5b",
   "bc90e75acb94",
   "bf6d684cc160",
@@ -721,7 +722,7 @@
    "droplist": false,
    "img": true,
    "n": 0,
-   "status": "rumor",
+   "status": "confirmado",
    "time": null
   },
   "supreme-2026-11-12": {
@@ -761,7 +762,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "rumor",
+   "status": "confirmado",
    "time": "16:00"
   },
   "supreme-2026-12-10": {
