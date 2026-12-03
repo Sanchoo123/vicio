@@ -1,6 +1,13 @@
 {
  "avisos": [
   {
+   "message": "APE HEAD CALENDAR 2027",
+   "open": null,
+   "t": "2026-12-03T10:07+00:00",
+   "title": "BAPE: 1 peça nova na loja",
+   "url": "https://eu.bape.com"
+  },
+  {
    "message": "Supreme and the Virgil Abloh Foundation to\nQUI 3 DEZ · 16:00 Lisboa",
    "open": "./#drop=supreme-2026-12-03",
    "t": "2026-12-03T08:07+00:00",
@@ -412,13 +419,6 @@
    "t": "2026-11-28T14:07+00:00",
    "title": "Vigilance: 2 peças novas na loja",
    "url": "https://vigilancesb.com"
-  },
-  {
-   "message": "CREST ARCH TRACK PANT [TRIPLE BLACK]",
-   "open": null,
-   "t": "2026-11-28T14:02+00:00",
-   "title": "Corteiz: 1 peça nova na loja",
-   "url": "https://www.crtz.xyz"
   }
  ]
 }
