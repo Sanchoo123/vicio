@@ -1,6 +1,19 @@
 {
  "news": [
   {
+   "brand": "stussy",
+   "date": "2026-12-04",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "6205394dab54",
+   "image": null,
+   "published": "2026-12-03T14:00+00:00",
+   "quiet": true,
+   "source": "Sneaker Bar Detroit",
+   "title": "Stüssy x CDG FW26 Collection Drops December 4th",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GRExjbUVlZHZIbWtiZ2J5bUIxR3lsLU0wTl9OdFBnUDU5OGwwNS10b2NuX2tQUFdaNGl5V0N6VUt0cTVUUVI4ekhkOVhHSXpsVTJlWFVMUmdaek5vYkRHTGpSYXlmYVNOcTRwV2xfVmxhSWI0OEU3MHZR?oc=5"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-03",
    "date_in_title": false,
@@ -945,18 +958,6 @@
    "source": "StreetInsider",
    "title": "Supreme Dental Clinic Expands Its Role in Digital Dentistry Through Strategic Collaboration with SHINING 3D Dental",
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQYXd2VlNJaTVxdk1aRXlPdjRoTjRRWTBOVTQ5VTlpa01zQUxFdWdmTHViaHlXM3M2WUtUUjcxX2VMZE5vNnRDMmIyOGlQdExuZHhmUXVVdUZaSHdsS3V6VjVVOTVERHk0SzlJM1RiX1JnN0pUdjRTNXBtQVVDYW8tWHBhWkRwV3dnaTFfWlZFejhWMy05TWZsMzFIM2tLTkxESVpqNDNBbjIyVk1uX0FTY0ttT1lKVjJPX3ROTUZCdkw1NzNKSmdIcktmU1F4UzB4amRYWTdfR1BkSFplZWM4RVFub1Q3enhqSFQyckt5aXN6NXRkcEF1OElLWG9mTUlzWElr?oc=5"
-  },
-  {
-   "brand": "represent",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "db1eff524a54",
-   "image": null,
-   "published": "2026-11-20T03:16+00:00",
-   "quiet": true,
-   "source": "Lyst",
-   "title": "Represent 247 Oversized T-Shirt in White for Men",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1XZXVZY1pJaGhBSHo2UXRmYlFaZW1kR0JkODBNNWo3LTZtSFlqUm1nQ0Y0MXFFNm5qaTVKUTkwT1E1WTZSSXh4Q0NRMXBtRVdaREI2d0NaaDdld2tzSGZxOGJXWlZvZVRVNzZfS3JoVmJpczdIbGVDaUpDaw?oc=5"
   }
  ]
 }
