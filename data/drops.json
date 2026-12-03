@@ -3860,16 +3860,20 @@
    "id": "supreme-2026-12-03",
    "image": null,
    "method": "FCFS",
-   "name": "Drop semanal",
-   "origin": "pattern",
+   "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie",
+   "origin": "rss",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
+    },
+    {
+     "name": "Sneaker Bar Detroit",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
     }
    ],
-   "status": "previsto",
+   "status": "confirmado",
    "time": "16:00"
   },
   {
