@@ -122,6 +122,7 @@
   "a87864f291f9",
   "aa30b551bdc7",
   "ab37ef9abc0e",
+  "abe36c2d8688",
   "ad1c75fc8848",
   "ad52e1103441",
   "afb6595b86b8",
@@ -697,9 +698,9 @@
   "stussy-2026-12-04": {
    "date": "2026-12-04",
    "droplist": false,
-   "img": false,
+   "img": true,
    "n": 0,
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   "supreme-2026-11-12": {

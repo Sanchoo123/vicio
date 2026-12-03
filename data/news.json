@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "stussy",
+   "date": "2026-12-04",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "abe36c2d8688",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fstssy-x-comme-des-garons-cdg-capsule-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-03T06:36+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule",
+   "url": "https://hypebeast.com/2026/12/stussy-x-comme-des-garcons-cdg-capsule-release-info"
+  },
+  {
+   "brand": "stussy",
    "date_in_title": false,
    "droplist": false,
    "id": "32b253486d5d",
@@ -945,18 +957,6 @@
    "source": "Fuel Cells Works",
    "title": "TESMauricie H2 Plant BAPE Public Hearing Information",
    "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQZ3Axd0pUUkVpMjQ2T3lKM3pSS0VvUFNDSVoyZklTYW43Qk1hRzBMOVUyU2VqVGg4VnZkSXpsS3R4X25zazBiR0l1WG5hQkpVREhQbVQ4SUVDWEFzdU5iUHB3SENwa3NGaEY5VnBvTWw0ZHNTaG13bXRObHpZdUk2X0lad1VDWE02bDhNb2N2MjJYNDJqY0dUY25rOEl5THB0Yk8tcTZIWWdFTU5hWVRrN25FODJ4UGJtdVlnMEpfaEs0dU9VS2pVVTZjdFhEdkQ4eEg3Yy1RR21qRVhWS1o0?oc=5"
-  },
-  {
-   "brand": "fivefourfive",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "dc192beeeab7",
-   "image": null,
-   "published": "2026-11-19T08:00+00:00",
-   "quiet": true,
-   "source": "nss magazine",
-   "title": "Golden Goose and FiveFourFive launch a co-creation experience in Milan",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQWxmWjdlT1h5UjlqaTVMS3FxSHFjdEtQRnpEek14SE9nMXEtdEd2Zmd1LU80TFZTaGlDU0ZHX09YbG1VcExNdC14NjkxbU1aNlZrNHVHcnpsb3FVSlJXWUlXUzRaUXdPbm9wLUJOTjF5Q2ZlTXNWbk1SVU42UVFJOS03dEluWmJyb0Y0bUxVMHlKTEVua2ZNVQ?oc=5"
   }
  ]
 }
