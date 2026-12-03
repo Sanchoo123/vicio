@@ -3860,16 +3860,20 @@
    "id": "supreme-2026-12-03",
    "image": null,
    "method": "FCFS",
-   "name": "Drop semanal",
-   "origin": "pattern",
+   "name": "Supreme and the Virgil Abloh Foundation to",
+   "origin": "rss",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
+    },
+    {
+     "name": "Hypebeast Fashion",
+     "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info"
     }
    ],
-   "status": "previsto",
+   "status": "rumor",
    "time": "16:00"
   },
   {
@@ -3924,20 +3928,16 @@
    "id": "stussy-2026-12-04",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fstssy-x-comme-des-garons-cdg-capsule-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
-   "name": "Stüssy CDG World Tour Tee",
+   "name": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule",
    "origin": "rss",
    "products": [],
    "sources": [
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/stussy-x-comme-des-garcons-cdg-capsule-release-info"
-    },
-    {
-     "name": "finally offline",
-     "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGNGYTl5V2xnSTJTWGtEd1U2eFlaS3k4RDI1M0RPeDRXZ3c1T29IN0t5YXZWMHl0NEVWa2tJQmJfVnBjQjNsWGxxeDduallwS1hHWW40ZEx0eF9Ydm9OVXVtNDNmTW5pUXh5LTFDYjI4UlNDajk2Y2VpR0FoWXNGVllCbWFLeVRwUHRtVg?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   {
@@ -3988,7 +3988,7 @@
     {
      "color": "Preto/Anthracite/Muslin/Verde Aurora",
      "currency": "EUR",
-     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/0f84c72d-bb9b-4b29-8aab-5c2f0ed66f52/air-jordan-5-retro-og-x-solefly-anthracite-and-aurora-green-iu0734-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/0f84c72d-bb9b-4b29-8aab-5c2f0ed66f52/air%C2%A0jordan%C2%A05%C2%A0retro%C2%A0og-x-solefly-anthracite-and-aurora-green-iu0734-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
      "name": "Air Jordan 5 Retro OG x SoleFly “Anthracite and Aurora Green”",
      "price": 224.99,
      "sku": "IU0734-001",

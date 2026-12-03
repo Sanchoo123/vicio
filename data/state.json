@@ -40,6 +40,7 @@
   "3a1718fe1f7a",
   "3dc3476313fa",
   "3e555fe4290f",
+  "3e9402483e33",
   "3fe377a0e23c",
   "4095223d609c",
   "40a7285462e1",
@@ -701,7 +702,7 @@
    "droplist": false,
    "img": true,
    "n": 0,
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   "supreme-2026-11-12": {
@@ -741,7 +742,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "previsto",
+   "status": "rumor",
    "time": "16:00"
   },
   "supreme-2026-12-10": {

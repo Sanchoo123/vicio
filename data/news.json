@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date": "2026-12-03",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "3e9402483e33",
+   "image": null,
+   "published": "2026-12-03T08:00+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "Supreme and the Virgil Abloh Foundation to Release Rare Pan-African Box Logo Sweatshirt",
+   "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info"
+  },
+  {
    "brand": "stussy",
    "date": "2026-12-04",
    "date_in_title": false,
@@ -945,18 +957,6 @@
    "source": "Hypebeast",
    "title": "8 Drops You Don't Want to Miss This Week Supreme",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWE1uLWM2b3dmeThjYmt1cUdBUUVvZTVNalEtVXZVX1o3U3dLNDZTTU5Gb2NGWXh1MzdtTDRHZFlyM1RXX2NlaVRlX2N6cjN1SkVYQjhmLXNGSXBHalVLbzFrclRuWjh4eEpIOXlXN2Q5a3B0aVNlOUh6Q2d6YVhvVHYtdDZCR2tlQkxtSE5wLWt5MUlKWFowOHF1SEk5WVlzSGt3?oc=5"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "c7636d459370",
-   "image": null,
-   "published": "2026-11-19T08:00+00:00",
-   "quiet": true,
-   "source": "SNKRDUNK",
-   "title": "Corteiz × Nike Shox R419 \"Metallic Silver/University Red\" IQ9951-001",
-   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA0eU9IeGtwSWhWUVhEdHM4cUxfYXJtZkV0WHFEaWFTcHVwbDBmcDB5TzBhakJ5YW9xUXBwdlJkeWs1YUE2LVNrWTBNSTlyQXpYWEl6SUJ3?oc=5"
   }
  ]
 }
