@@ -4604,6 +4604,24 @@
    "time": "08:00"
   },
   {
+   "brand": "bape",
+   "date": "2026-12-12",
+   "id": "bape-2026-12-12",
+   "image": null,
+   "method": "FCFS",
+   "name": "BAPE x Avengers: Doomsday Collection",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "House of Heat°",
+     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdFRpZi1CcHlicFRMUDJ2dENsV2hOT1pOdXZ4LVVRMmxyMmJndGxaeHliSGtIb2stN0xHaEROTmFYZUxkMVU1c0dkc0kxdU1DOElZMGF5dUp5SnJjcVlTSVU5TFlGWGZpNnNGNDNNSWZOR0N4Y0xLVGpQeThfLWc?oc=5"
+    }
+   ],
+   "status": "confirmado",
+   "time": null
+  },
+  {
    "brand": "nike",
    "date": "2026-12-15",
    "id": "nike-2026-12-15-snkrs-0800",

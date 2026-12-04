@@ -2,6 +2,31 @@
  "news": [
   {
    "brand": "bape",
+   "date": "2026-12-12",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "b0d7bb9fc03b",
+   "image": null,
+   "published": "2026-12-04T22:16+00:00",
+   "quiet": true,
+   "source": "House of Heat°",
+   "title": "BAPE x Avengers: Doomsday Collection Releasing Dec. 12",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdFRpZi1CcHlicFRMUDJ2dENsV2hOT1pOdXZ4LVVRMmxyMmJndGxaeHliSGtIb2stN0xHaEROTmFYZUxkMVU1c0dkc0kxdU1DOElZMGF5dUp5SnJjcVlTSVU5TFlGWGZpNnNGNDNNSWZOR0N4Y0xLVGpQeThfLWc?oc=5"
+  },
+  {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "3f46b7f1aeaa",
+   "image": null,
+   "published": "2026-12-04T21:45+00:00",
+   "quiet": true,
+   "source": "Sole Retriever",
+   "title": "Marvel and BAPE Team Up for Avengers: Doomsday Collection",
+   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPSmpuekJ5cWluWUk3M0FJQUVrb3phVGV1cHdpSlRqYWRRUXpZZVA3czM3eUlNSE0zQ25XU2tMSXBYMFMtSjFWVDdoTnZncnlrYzYzVVQzdFBnLW1OMFRXYXJaZ0ZTTU05WGpuQjd6VEFXWlBNZVJiSEEwMW4wMUhRSGR6M1pfckg0dmNjbkROcE5OV0l3cTJZR1RWa2FidDdGS2luV1pUemNGM19OLUc3Zm95NA?oc=5"
+  },
+  {
+   "brand": "bape",
    "date_in_title": false,
    "droplist": false,
    "id": "c42cf902e5f7",
@@ -69,6 +94,18 @@
    "source": "Hypebeast Fashion",
    "title": "BAPE Bows Down to Doctor Doom for Its ‘Avengers: Doomsday’ Collection",
    "url": "https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-a-bathing-ape-bape-collaboration-collection-release-info"
+  },
+  {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "46709d0a0c1d",
+   "image": null,
+   "published": "2026-12-04T09:13+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "BAPE Bows Down to Doctor Doom for Its ‘Avengers: Doomsday’ Collection",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPZkpFZDdPQWJMRGtCWGNreEY3cDAxWDFISFhpNnBTMTlIS3VDaFp4SV9kSmxTN2dQb2VVaHo0Z0VWR2l0b0E1cGxHM3NsN3hLcVdyQ2VLN0w2WjF3bGdFWmpPZzlZbjNqMVVqSzU4TkJCVThta1BXQmZuTS1hSk5DZ2lmc0w5cUxVQk8tc0IxanBWbVlKVVdJOVhrTWd0TFEzem9IMDZLNjZ2c2JzLWtyYjNVbUpuLWFqOHdv?oc=5"
   },
   {
    "brand": "nike",
@@ -921,41 +958,6 @@
    "source": "Hypebeast",
    "title": "BAPE STORE® PARIS Opens on Rue Saint-Honoré With an Exclusive Capsule Collection",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGlNLWM3cXNqU1ZTSW51THNFcXZQLW9aYUctaDB4MmtPQUtHcG4zVVNXV2RHWXdBRGxjeFA2NzBoX2RsRFFJZVRKaG82TmRhREhBajdVa0RBVmdObFlocldnNkJtZWtMYkZISS0zcXRvSUxwQ2NTY19UYnUxd1l2M2RoX2hhejJvYmhhMHJB?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "77d9c21d4dfd",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F16%2Fbape-flagship-store-rue-saint-honore-paris-opening-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-11-23T04:59+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "BAPE STORE® PARIS Opens on Rue Saint-Honoré With an Exclusive Capsule Collection",
-   "url": "https://hypebeast.com/2026/11/bape-flagship-store-rue-saint-honore-paris-opening-info"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "db70ed8d88b2",
-   "image": null,
-   "published": "2026-11-22T09:00+00:00",
-   "quiet": true,
-   "source": "nss magazine",
-   "title": "Supreme and Stone Island SS19 collection dropping this week",
-   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZcmVER29YUGFfdHVQRkpqT2Vvdk9OSUgycnFMUWUybjFfVDNlWnJPSXNseEU5dkZURUVKai1Vd3ZQV3J1ejR0bnAzU2dPY3Rna19tSzVXZm1FQVhfQUtYRHYzaTRhaXpKYm9sVFM5eHUxREhySWZqSQ?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "566bf4ecc0e8",
-   "image": null,
-   "published": "2026-11-22T08:00+00:00",
-   "quiet": true,
-   "source": "Yahoo Sports",
-   "title": "Ranking the 5 Biggest SEC Rivalry Week Games: One Rivalry Still Reigns Supreme",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU3k1dUotTzBIaEJEQmhHX0ppUGFIeXNSMzlVOUo3dEU3WDQ4ZjZSNFgtdVNDdVoxX184Uko3OE5vQTZISWQxWHFYR01zQWxsal9KVFdWcW0wVEVhV1ZoU3FXa2xaNXlDWDJudVBhMDN3Q09XbEFDUF80VDc1aGJuM2hydlo?oc=5"
   }
  ]
 }

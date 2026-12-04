@@ -44,12 +44,14 @@
   "3dc3476313fa",
   "3e555fe4290f",
   "3e9402483e33",
+  "3f46b7f1aeaa",
   "3fe377a0e23c",
   "4095223d609c",
   "40a7285462e1",
   "44de463acf17",
   "4514ec291d5c",
   "45706869ef30",
+  "46709d0a0c1d",
   "46c12d6a1351",
   "47ecc08d0b6b",
   "4926e4e5d4b4",
@@ -139,6 +141,7 @@
   "ad52e1103441",
   "aea91406233b",
   "afb6595b86b8",
+  "b0d7bb9fc03b",
   "b38556aea66a",
   "b3cb141ac80d",
   "b490c97af242",
@@ -273,6 +276,14 @@
    "n": 9,
    "status": "confirmado",
    "time": "08:07"
+  },
+  "bape-2026-12-12": {
+   "date": "2026-12-12",
+   "droplist": false,
+   "img": false,
+   "n": 0,
+   "status": "confirmado",
+   "time": null
   },
   "corteiz-2026-11-15": {
    "date": "2026-11-15",
