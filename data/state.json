@@ -576,6 +576,14 @@
    "status": "confirmado",
    "time": "08:00"
   },
+  "nike-2026-12-04-snkrs-0816": {
+   "date": "2026-12-04",
+   "droplist": false,
+   "img": true,
+   "n": 1,
+   "status": "confirmado",
+   "time": "08:16"
+  },
   "nike-2026-12-05-nike-air-foamposite-one-mummy": {
    "date": "2026-12-05",
    "droplist": false,
@@ -725,7 +733,7 @@
    "droplist": false,
    "img": true,
    "n": 0,
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   "supreme-2026-11-12": {
@@ -765,7 +773,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   "supreme-2026-12-10": {

@@ -505,27 +505,22 @@ UID:supreme-2026-12-03@vicio
 DTSTAMP:20261203T000000Z
 DTSTART;VALUE=DATE:20261203
 DTEND;VALUE=DATE:20261204
-SUMMARY:Supreme · Supreme x Virgil Abloh Foundation Pan-African Flag Box 
- Logo Hoodie
-DESCRIPTION:Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Ho
- odie\nMétodo: FCFS\nHypebeast Fashion: https://hypebeast.com/2026/12/sup
- reme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt
- -info\nSneaker Bar Detroit: https://news.google.com/rss/articles/CBMihgFB
- VV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwV
- zM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVj
- UwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5
+SUMMARY:Supreme · Supreme and the Virgil Abloh Foundation to (rumor)
+DESCRIPTION:Supreme and the Virgil Abloh Foundation to\nMétodo: FCFS\nHyp
+ ebeast Fashion: https://hypebeast.com/2026/12/supreme-virgil-abloh-founda
+ tion-release-rare-pan-african-box-logo-sweatshirt-info
 URL:https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-
  rare-pan-african-box-logo-sweatshirt-info
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-04-snkrs-0800@vicio
+UID:nike-2026-12-04-snkrs-0816@vicio
 DTSTAMP:20261204T000000Z
-DTSTART:20261204T080000Z
-DTEND:20261204T083000Z
+DTSTART:20261204T081600Z
+DTEND:20261204T084600Z
 SUMMARY:Nike · Air Max 95 Big Bubble “Sport Green and Safety Orange”
 DESCRIPTION:Air Max 95 Big Bubble “Sport Green and Safety Orange”\nMé
- todo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launch/
- t/air-max-95-big-bubble-sport-green-and-safety-orange-2
+ todo: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/air
+ -max-95-big-bubble-sport-green-and-safety-orange-2
 URL:https://www.nike.com/pt/launch/t/air-max-95-big-bubble-sport-green-and
  -safety-orange-2
 END:VEVENT
@@ -544,13 +539,11 @@ UID:stussy-2026-12-04@vicio
 DTSTAMP:20261204T000000Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
-SUMMARY:Stüssy · Stüssy x CDG FW26 Collection
-DESCRIPTION:Stüssy x CDG FW26 Collection\nMétodo: FCFS\nHypebeast Fashio
- n: https://hypebeast.com/2026/12/stussy-x-comme-des-garcons-cdg-capsule-r
- elease-info\nSneaker Bar Detroit: https://news.google.com/rss/articles/CB
- MiekFVX3lxTE9GRExjbUVlZHZIbWtiZ2J5bUIxR3lsLU0wTl9OdFBnUDU5OGwwNS10b2NuX2t
- QUFdaNGl5V0N6VUt0cTVUUVI4ekhkOVhHSXpsVTJlWFVMUmdaek5vYkRHTGpSYXlmYVNOcTRw
- V2xfVmxhSWI0OEU3MHZR?oc=5
+SUMMARY:Stüssy · Stüssy and COMME des GARÇONS’ CDG Reunite With a 12
+ -Piece Capsule (rumor)
+DESCRIPTION:Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece 
+ Capsule\nMétodo: FCFS\nHypebeast Fashion: https://hypebeast.com/2026/12/
+ stussy-x-comme-des-garcons-cdg-capsule-release-info
 URL:https://hypebeast.com/2026/12/stussy-x-comme-des-garcons-cdg-capsule-r
  elease-info
 END:VEVENT
