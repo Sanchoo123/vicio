@@ -364,6 +364,14 @@
    "status": "confirmado",
    "time": "12:13"
   },
+  "ementa-2026-12-04": {
+   "date": "2026-12-04",
+   "droplist": false,
+   "img": true,
+   "n": 2,
+   "status": "confirmado",
+   "time": "13:07"
+  },
   "fivefourfive-2026-11-14": {
    "date": "2026-11-14",
    "droplist": false,
@@ -616,7 +624,7 @@
    "date": "2026-12-12",
    "droplist": false,
    "img": true,
-   "n": 5,
+   "n": 6,
    "status": "confirmado",
    "time": "08:00"
   },
@@ -785,7 +793,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   "supreme-2026-12-10": {
@@ -2101,6 +2109,7 @@
     11321304613191,
     11321514852679,
     11321525862727,
+    11321592086855,
     11368682258759,
     11368941420871,
     11373155057991,
@@ -2146,7 +2155,8 @@
     11612716892487,
     11612952166727,
     11613721755975,
-    11636064092487
+    11636064092487,
+    11666949079367
    ],
    "url": "https://ementasb.com",
    "watch": {}

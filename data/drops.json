@@ -3860,20 +3860,16 @@
    "id": "supreme-2026-12-03",
    "image": null,
    "method": "FCFS",
-   "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie",
+   "name": "Supreme and the Virgil Abloh Foundation to",
    "origin": "rss",
    "products": [],
    "sources": [
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   {
@@ -4174,6 +4170,41 @@
    "time": "11:37"
   },
   {
+   "brand": "ementa",
+   "date": "2026-12-04",
+   "id": "ementa-2026-12-04",
+   "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/EMENTA_263USB01101_LUNECHUNKYCORD_GREEN_FRONT.webp?v=1792667629",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/EMENTA_263USB01101_LUNECHUNKYCORD_GREEN_FRONT.webp?v=1792667629",
+     "name": "Lune Chunky Corduroy Crossbody Bag",
+     "price": 90.0,
+     "url": "https://ementasb.com/products/lune-chunky-corduroy-crossbody-bag"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/DIOGO_SETEMBRO26_81.webp?v=1796388599",
+     "name": "Lune Chuncky Napa Crossbody Bag",
+     "price": 100.0,
+     "url": "https://ementasb.com/products/lune-chuncky-napa-crossbody-bag"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Ementa",
+     "url": "https://ementasb.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "13:07"
+  },
+  {
    "brand": "stussy",
    "date": "2026-12-04",
    "id": "stussy-2026-12-04",
@@ -4195,46 +4226,46 @@
    "brand": "nike",
    "date": "2026-12-05",
    "id": "nike-2026-12-05-snkrs-0800",
-   "image": "https://static.nike.com/a/images/w_960,c_limit/300dbafc-5c41-42a0-b524-2c2961bc5816/hoodie-de-l%C3%A3-cardada-jordan%C2%A0flight-shillitna-iz8419-647-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+   "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
    "method": "SNKRS · FCFS",
-   "name": "Hoodie de lã cardada Jordan Flight “\"Shillitna\"” + 5 lançamentos",
+   "name": "Jordan Middle East “Coleção de vestuário” + 2 lançamentos",
    "origin": "nike",
    "products": [
     {
-     "color": "Borgonha Ash",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/w_960,c_limit/300dbafc-5c41-42a0-b524-2c2961bc5816/hoodie-de-l%C3%A3-cardada-jordan%C2%A0flight-shillitna-iz8419-647-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "Hoodie de lã cardada Jordan Flight “\"Shillitna\"”",
-     "price": 109.99,
-     "sku": "IZ8419-647",
-     "url": "https://www.nike.com/pt/launch/t/iz8419-647-jordan-flight-fleece-hoodie-shillitna"
-    },
-    {
-     "color": "Borgonha Ash",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/w_960,c_limit/e82899ba-0c40-43ad-b1e6-b06cf1a3c197/t-shirt-jordan%C2%A0flight-shillitna-ix8162-647-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "T-shirt Jordan Flight “\"Shillitna\"”",
-     "price": 44.99,
-     "sku": "IX8162-647",
-     "url": "https://www.nike.com/pt/launch/t/ix8162-647-jordan-flight-tee-shillitna"
-    },
-    {
      "color": "Soft Pearl",
      "currency": "EUR",
-     "image": "https://static.nike.com/a/images/w_960,c_limit/2e24cc54-3577-4a66-b83a-e0208db66ed9/hoodie-de-l%C3%A3-cardada-jordan%C2%A0flight-shillitna-iz8419-047-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "Hoodie de lã cardada Jordan Flight “\"Shillitna\"”",
-     "price": 109.99,
-     "sku": "IZ8419-047",
-     "url": "https://www.nike.com/pt/launch/t/iz8419-047-jordan-flight-fleece-hoodie-shillitna"
-    },
-    {
-     "color": "Soft Pearl",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/w_960,c_limit/8a2c3221-1d83-4e55-9f24-5a1dcd6ed3e8/t-shirt-jordan%C2%A0flight-shillitna-ix8162-047-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "T-shirt Jordan Flight “\"Shillitna\"”",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
+     "name": "T-shirt Jordan para homem",
      "price": 44.99,
      "sku": "IX8162-047",
-     "url": "https://www.nike.com/pt/launch/t/ix8162-047-jordan-flight-tee-shillitna"
+     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
+    },
+    {
+     "color": "Borgonha Ash",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
+     "name": "T-shirt Jordan para homem",
+     "price": 44.99,
+     "sku": "IX8162-647",
+     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
+    },
+    {
+     "color": "Borgonha Ash",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
+     "name": "Hoodie Jordan para homem",
+     "price": 109.99,
+     "sku": "IZ8419-647",
+     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
+    },
+    {
+     "color": "Soft Pearl",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
+     "name": "Hoodie Jordan para homem",
+     "price": 109.99,
+     "sku": "IZ8419-047",
+     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
     },
     {
      "color": "Preto/Anthracite/Muslin/Verde Aurora",
@@ -4505,7 +4536,7 @@
    "id": "nike-2026-12-12-snkrs-0800",
    "image": "https://static.nike.com/a/images/w_1536,c_limit/bb2866ab-611f-4107-b927-02fe696f5251/air-jordan-10-black-and-dark-concord-hj6779-002-%E2%80%93-data-de-lan%C3%A7amento.jpg",
    "method": "SNKRS · FCFS",
-   "name": "Air Jordan 10 “Black and Dark Concord” + 2 lançamentos",
+   "name": "Air Jordan 10 “Black and Dark Concord” + 3 lançamentos",
    "origin": "nike",
    "products": [
     {
@@ -4525,6 +4556,15 @@
      "price": 209.99,
      "sku": "CT8012-900",
      "url": "https://www.nike.com/pt/launch/t/behind-the-design-air-jordan-11-retro-og-space-jam"
+    },
+    {
+     "color": "Preto/Stealth",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/f398af81-e67f-4ce2-9af0-969c239985b2/ovolo-black-iq7315-001-%E2%80%93-data-de-lan%C3%A7amento.png",
+     "name": "Ovolo “Black”",
+     "price": 179.99,
+     "sku": "IQ7315-001",
+     "url": "https://www.nike.com/pt/launch/t/ovolo-black"
     },
     {
      "color": "Multicolor/Branco/Preto/Varsity Royal",
