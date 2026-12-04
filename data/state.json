@@ -733,7 +733,7 @@
   "stussy-2026-12-04": {
    "date": "2026-12-04",
    "droplist": false,
-   "img": true,
+   "img": false,
    "n": 0,
    "status": "confirmado",
    "time": null
@@ -775,7 +775,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   "supreme-2026-12-10": {
