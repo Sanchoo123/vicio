@@ -86,6 +86,18 @@
   },
   {
    "brand": "stussy",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "aea91406233b",
+   "image": null,
+   "published": "2026-12-03T06:39+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYlhaWUUwMEI5MDNWMnBLOXNqdDlsTXlwTk5aU3o5WHBkblA1S0dTcldFejM1N0N4bmlaXzVSaW5YTmNiLUx6dHQxM0FTN2RreUROWTl3RXJqQ2MycTlwcllvaUR4N2hNWXZWamtfcFRFenRkZ0NtY1dfVk1FeXdiVGJ4M0JpTmNL?oc=5"
+  },
+  {
+   "brand": "stussy",
    "date": "2026-12-04",
    "date_in_title": false,
    "droplist": false,
@@ -95,18 +107,6 @@
    "source": "Hypebeast Fashion",
    "title": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule",
    "url": "https://hypebeast.com/2026/12/stussy-x-comme-des-garcons-cdg-capsule-release-info"
-  },
-  {
-   "brand": "stussy",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "aea91406233b",
-   "image": null,
-   "published": "2026-12-03T06:36+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYlhaWUUwMEI5MDNWMnBLOXNqdDlsTXlwTk5aU3o5WHBkblA1S0dTcldFejM1N0N4bmlaXzVSaW5YTmNiLUx6dHQxM0FTN2RreUROWTl3RXJqQ2MycTlwcllvaUR4N2hNWXZWamtfcFRFenRkZ0NtY1dfVk1FeXdiVGJ4M0JpTmNL?oc=5"
   },
   {
    "brand": "palace",
@@ -421,6 +421,18 @@
    "source": "Hypebeast Fashion",
    "title": "Jun Takahashi’s UNDERCOVER and Nike Return With a Minimalist GYAKUSOU Capsule",
    "url": "https://hypebeast.com/2026/11/nike-undercover-gyakusou-collab-release-info"
+  },
+  {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "572640f9406d",
+   "image": null,
+   "published": "2026-11-27T21:24+00:00",
+   "quiet": true,
+   "source": "The Hype Magazine",
+   "title": "palace-bape",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHNKYmd4a3NkcVRoVzdON2ZfNnJwZ0phdHRCajNUdW9FLU9UU2YwSkdIU2E1VXJUd1d6ZkgxUVdkRkczM3V1M2VFTmN6VHlYdlpzX1NvSEdaeHh1RDY0MXFtNV9mSHltM3hsNXRwQ3EwTjZheExhbUhzMEZ5Slh1aFVWWjFubUVLWE5BRDNWcE5LTHQ2ZDdwOFJaRkdLMS1UWnJYb3QwbV8yUlF5?oc=5"
   },
   {
    "brand": "gallerydept",
@@ -945,18 +957,6 @@
    "source": "SNKRDUNK",
    "title": "PALACE x A BATHING APE Ape Head T-Shirt \"White\"",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1iNTlFOUg1amx0UXFSMGJkejNac0pBdHNIdk1aeVlzWmgxbGgyeTZ0MUpvcXd5aXdZTWJmdElVb3ZmVWdPMlNidkV6NnRyTjhXa2Ntbw?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "7d99dce0e72a",
-   "image": null,
-   "published": "2026-11-21T01:36+00:00",
-   "quiet": true,
-   "source": "SNKRDUNK",
-   "title": "PALACE x A BATHING APE Classic Down Jacket \"Brown\"",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE00RlFGV0E2NnI4emk5VGhqNHp4UUdxSzFQS2VpWGRmNlZ4a0RrLXlfeW5wTzRiV0ZPNDd3Tml1TkF3UHd6VlNDa2ppMlN3cGZsZG5pOQ?oc=5"
   }
  ]
 }
