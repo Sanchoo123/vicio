@@ -723,7 +723,7 @@
    "droplist": false,
    "img": true,
    "n": 0,
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   "supreme-2026-11-12": {
@@ -763,8 +763,8 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
-   "time": "16:00"
+   "status": "rumor",
+   "time": null
   },
   "supreme-2026-12-10": {
    "date": "2026-12-10",
