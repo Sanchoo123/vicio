@@ -4,7 +4,6 @@
    "ok": true
   },
   "Google Notícias": {
-   "msg": "represent: bloqueado (HTTP 429)",
    "ok": true
   },
   "Hypebeast": {
@@ -45,8 +44,7 @@
    "ok": true
   },
   "Sneaker News": {
-   "msg": "erro: IncompleteRead",
-   "ok": false
+   "ok": true
   },
   "Sole Retriever": {
    "ok": true
