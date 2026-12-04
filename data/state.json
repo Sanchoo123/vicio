@@ -15,6 +15,7 @@
   "1825a7ed8351",
   "1846dfcb8982",
   "1864286e1161",
+  "18ca3692d23e",
   "196ec70c38c8",
   "1a409b276599",
   "1cebe634448d",
@@ -178,6 +179,7 @@
   "e9344b20b569",
   "ecc11143d906",
   "edec0fb61543",
+  "eea18581f073",
   "f18f20378a29",
   "f39501fe9736",
   "f51d8e237bdd",
@@ -733,7 +735,7 @@
    "droplist": false,
    "img": true,
    "n": 0,
-   "status": "rumor",
+   "status": "confirmado",
    "time": null
   },
   "supreme-2026-11-12": {
@@ -773,7 +775,7 @@
    "droplist": false,
    "img": false,
    "n": 0,
-   "status": "rumor",
+   "status": "confirmado",
    "time": null
   },
   "supreme-2026-12-10": {

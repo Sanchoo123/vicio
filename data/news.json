@@ -1,6 +1,29 @@
 {
  "news": [
   {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "eea18581f073",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F04%2Fmarvel-studios-Avengers-Doomsday-a-bathing-ape-BAPE-Collaboration-collection-Release-Info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-04T09:13+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "BAPE Bows Down to Doctor Doom for Its ‘Avengers: Doomsday’ Collection",
+   "url": "https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-a-bathing-ape-bape-collaboration-collection-release-info"
+  },
+  {
+   "brand": "nike",
+   "date": "2026-12-25",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "18ca3692d23e",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Fnike-kobe-6-protro-coals-io6261-001-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-04T09:00+00:00",
+   "source": "Hypebeast",
+   "title": "Nike Channels Holiday Coal Traditions on the Kobe 6 Protro \"Coals\"",
+   "url": "https://hypebeast.com/2026/12/nike-kobe-6-protro-coals-io6261-001-release-info"
+  },
+  {
    "brand": "palace",
    "date_in_title": false,
    "droplist": false,
@@ -934,30 +957,6 @@
    "source": "The Hype Magazine",
    "title": "Palace x BAPE Winter 2026 Collection Launches Nov. 20",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT0NwSmNQaTBkOExYN3oybFNwelNwNjlDTjkxM3hMbi1LNnpsSVp6T0tSX3BtWVVYWlQ4ZTlQNW1oWFBCMVd4WVFDVmVjRXZhVW56cFkzNVJQMkpIWE51M1d6eDRKbjYyUHZjN1djRk9qZ0VTb1c1Tnc2Ui0xb1VHNmlYbnpHT1E0SnB5dU1JSTViQmFFbnRjaDV2OGc?oc=5"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "bf6d684cc160",
-   "image": null,
-   "published": "2026-11-20T08:00+00:00",
-   "quiet": true,
-   "source": "Nice Kicks",
-   "title": "Corteiz x Nike Shox R419 “Silver Surfer”",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNbnF5RUs5SUdSY2dnVHpOTV9LdzNmOGpncHVDbmZaZWZoUmpxZDdWaDdtbEFDYVZGMlF1SjRTOXJzMkVTSTlUT2JlTkgzb3NTbWM3eks4R0NxakExbFVnY1VvaEtWRmROa3RBX3BUM2tvd0lrcExxMmVxX25JWlE2WllrMG9tWGM?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "b3cb141ac80d",
-   "image": null,
-   "published": "2026-11-20T08:00+00:00",
-   "quiet": true,
-   "source": "Broadsheet",
-   "title": "Coffee Supreme’s Holiday Cafe Pops Up in Sydney This Week",
-   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPdGFUdm1kTHliTE0wZ3R5V19oTlQ2cTJtRU9SWHYzRUE1WkFSNlhKemoyQlUzYmN2QjRPUnl6WlBoR3BNWWZNM3AzZ0MzUVhKeU1YaFpNNkxTOHJndTE3ZDdlRUxUaEU2bzU0M2NNRWtxZ19wb3NXQlBoRXFxRWZ1Qmt5YWlLY1J0bUpDR29ZS1NiWFBOSWt1dDVNMURCdXE1TG1YX3A2YVhacktXLUI1cE5YbGZHQQ?oc=5"
   }
  ]
 }
