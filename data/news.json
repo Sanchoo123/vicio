@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "stussy",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "55abb79bb5aa",
+   "image": null,
+   "published": "2026-12-04T18:31+00:00",
+   "quiet": true,
+   "source": "House of Heat°",
+   "title": "Stussy Teams Up With CDG for Holiday 2026",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBmcDhQdVVzVlduQ1VBcnBVZkdWaWU2emdsclhpNWFKd2o2LWhfX2VoX3BEYVpPVU5LaDJmX3RNUjdldWQ0ZlQ5aXhYV0c4Q0F4R2ZsRXBkVmlkMmJ6X1doSjZ6eEgyTVV5?oc=5"
+  },
+  {
    "brand": "bape",
    "date_in_title": false,
    "droplist": false,
@@ -945,18 +957,6 @@
    "source": "Artsy",
    "title": "50L Collapsable Storage Container (A BATHING APE) (2021) by BAPE - For Sale",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZmlSR1JjT3g2TzliNVpDLVdsNUh2ZEpja3lqVlNaTXZFY2RCUkwtUUE5M0MyeXJha2RXYjVKSjh0cDVDNXNzXzdhNklEaFZuY09uY1ZVb3lwMlRiNTluNWtDaDBGOU85SG5HRTJfOU9NR0tEenZhUmVyUVJCcFdQYUVyVmJBNG5zejZZRDBR?oc=5"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "c0560e57be70",
-   "image": null,
-   "published": "2026-11-21T13:13+00:00",
-   "quiet": true,
-   "source": "KicksUnderCost",
-   "title": "Corteiz Set to Release Nike Shox R4 Collection in 2026",
-   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE03ZENqVlZJaWJtZHpWZERYWDhaN1pCYWo3Z19xa0tWYVkzNzNyS2FyUFBWQ3dNYWY1OENTd3NSUExId253ZF9BaldvOTI3cnkyeDJIZWNPamUyekhPWmpORElvTUkza0VFYTB6enl2OUtURDlTVHM4?oc=5"
   }
  ]
 }
