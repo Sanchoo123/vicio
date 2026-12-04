@@ -1,12 +1,24 @@
 {
  "news": [
   {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "5fcf108bbd09",
+   "image": null,
+   "published": "2026-12-04T04:44+00:00",
+   "quiet": true,
+   "source": "RADII",
+   "title": "Palace Skateboards Shreds Through Beijing to Christen Its Sanlitun Flagship",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5zMXR1bk5raWVLblNhekdOZkZpai16Tm9tbnlmUXdsQ3ZkeENCa1NvTzlPM2x3RWxKN296QmN4OUY2NDFHTTJvOFlURHR6RjVpazY1Wmd1Yms2eUttR0F2MnNGZDZ0M0c3dnc4Q3FueWVXazU2bUR5Qw?oc=5"
+  },
+  {
    "brand": "bape",
    "date_in_title": false,
    "droplist": false,
    "id": "fc8ddbc972e7",
    "image": null,
-   "published": "2026-12-03T22:01+00:00",
+   "published": "2026-12-04T04:01+00:00",
    "quiet": true,
    "source": "House of Heat°",
    "title": "Disney's Mickey & Friends Closes Out 2026 With a BAPE Collection",
@@ -946,18 +958,6 @@
    "source": "SNKRDUNK",
    "title": "PALACE x A BATHING APE Monogram T-Shirt \"White\"",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5vZ0U3R3FYcUhuai1XNkFUX2dUcGlQVFZEUWp6QUxIYUpaNjROMWlQaF9qTUk1SVg5WUhpN1VRUjR6ZDNFOVZBYjdaQWFqdVhhSlA4Nw?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "706ef9583ba1",
-   "image": null,
-   "published": "2026-11-20T08:00+00:00",
-   "quiet": true,
-   "source": "SNKRDUNK",
-   "title": "PALACE x A BATHING APE Down Jacket \"Green\"",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5uOFRjcU9yVUR4dVgwQ0dBYlRBRnFvcEhoNWoyNkJnNkJsSHZRaUs3blVFMlpTcjBTM202Si1JNVZpMTJSU3Uyem1UdlNBNVN1QkIzUg?oc=5"
   }
  ]
 }
