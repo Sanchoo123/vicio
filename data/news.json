@@ -1,6 +1,29 @@
 {
  "news": [
   {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "c42cf902e5f7",
+   "image": "https://sneakernews.com/wp-content/uploads/2026/12/avengers-doomsday-a-bathing-ape-bapesta-doctor-doom-1.jpg",
+   "published": "2026-12-04T21:30+00:00",
+   "source": "Sneaker News",
+   "title": "Baby Milo Gets A Doctor Doom Mask In Bape Sta x Avengers: Doomsday Collection",
+   "url": "https://sneakernews.com/2026/12/04/avengers-doomsday-a-bathing-ape-bapesta-doctor-doom/"
+  },
+  {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "cfc31d0070d9",
+   "image": null,
+   "published": "2026-12-04T21:30+00:00",
+   "quiet": true,
+   "source": "Sneaker News",
+   "title": "Baby Milo Gets A Doctor Doom Mask In Bape Sta x Avengers: Doomsday Collection",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRDEycEtnSGFvTUd1YVl5WHZtWHQ2czJ3Ujg5SXM0TmpycU1Dd1daNE5ZVHpKVnZKZ2owQ2Z1cTRab0hBRUsyQzZHLTY2Tk1VSEZqSDI5bzVibXJzX0ppUHpLWVdUdzROUmIwUGVPWFJKcWdUaGJjMnBmb093cURNYVo4eUFPa3I5YklGUUE4ckHSAZABQVVfeXFMUEQxMnBLZ0hhb01HdWFZeVh2bVh0NnMyd1I4OUlzNE5qcnFNQ3dXWjROWVR6SlZ2SmdqMENmdXE0Wm9IQUVLMkM2Ry02Nk5NVUhGakgyOW81Ym1yc19KaVB6S1lXVHc0TlJiMFBlT1hSSnFnVGhiYzJwZm9Pd3FETWFaOHlBT2tyOWJJRlFBOHJB?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-05",
    "date_in_title": false,
@@ -933,30 +956,6 @@
    "source": "Yahoo Sports",
    "title": "Ranking the 5 Biggest SEC Rivalry Week Games: One Rivalry Still Reigns Supreme",
    "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU3k1dUotTzBIaEJEQmhHX0ppUGFIeXNSMzlVOUo3dEU3WDQ4ZjZSNFgtdVNDdVoxX184Uko3OE5vQTZISWQxWHFYR01zQWxsal9KVFdWcW0wVEVhV1ZoU3FXa2xaNXlDWDJudVBhMDN3Q09XbEFDUF80VDc1aGJuM2hydlo?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "34eeffba9f1f",
-   "image": null,
-   "published": "2026-11-22T08:00+00:00",
-   "quiet": true,
-   "source": "Yahoo",
-   "title": "BAPE's Music Collabs: A Complete History",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNYzBzaGo2M3M2TnZ0YUpRWWFtUnVYZHdWaTJZaGNscUhKbnQtUk5sZjJkRW9IdnR4SnAtclFQUloxdkdBbDF4d2F3WDJBWFRMM014UmRvNDFiTUd4SV9vZC00UGNXQzRJLUFBY29yRkpwWGs4ekhNOTJjRzRpdjVQd0RhZEFLTjlvZ3AzQ0VEc21NSFZ3STZnSTdJeFloMDkwLWxHZw?oc=5"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "ecc11143d906",
-   "image": null,
-   "published": "2026-11-21T18:11+00:00",
-   "quiet": true,
-   "source": "KicksUnderCost",
-   "title": "Corteiz x Nike Shox R4 First Look Revealed in Silver",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSmlaQ3IyQzdFODhXa2VqellvS2NjWWp0c1BBaFltWmRQZC1mZWpLV2V3RUZIV2RyQzhWc3MtbEl5Y2s3WG5xX05sZE9RU1drMWJxVXREUDR4b3lJZjhkbE9sU3cwUHhWRkhjTjg0Y3J5Z21HLW9yOTVxZWdoUEQzS2RiZnF2UQ?oc=5"
   }
  ]
 }
