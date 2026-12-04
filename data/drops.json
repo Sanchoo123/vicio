@@ -3860,16 +3860,20 @@
    "id": "supreme-2026-12-03",
    "image": null,
    "method": "FCFS",
-   "name": "Supreme and the Virgil Abloh Foundation to",
+   "name": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie",
    "origin": "rss",
    "products": [],
    "sources": [
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/supreme-virgil-abloh-foundation-release-rare-pan-african-box-logo-sweatshirt-info"
+    },
+    {
+     "name": "Sneaker Bar Detroit",
+     "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
     }
    ],
-   "status": "rumor",
+   "status": "confirmado",
    "time": null
   },
   {
@@ -3917,6 +3921,257 @@
    ],
    "status": "previsto",
    "time": "11:00"
+  },
+  {
+   "brand": "represent",
+   "date": "2026-12-04",
+   "id": "represent-2026-12-04",
+   "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Playing-Cards-Flat-White_MLM114444-72_Packshot_01.jpg?v=1796299146",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Playing-Cards-Flat-White_MLM114444-72_Packshot_01.jpg?v=1796299146",
+     "name": "Represent Playing Cards - Flat White",
+     "price": 45.0,
+     "url": "https://representclo.com/products/represent-playing-cards-flat-white"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Doberman-Bauble-Gold_MLM114440-56_Packshot_01.jpg?v=1796299139",
+     "name": "Doberman Bauble - Gold",
+     "price": 70.0,
+     "url": "https://representclo.com/products/doberman-bauble-gold"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Fragrance-Discovery-Kit-Jet-Black_MLM114650-01_Packshot_01.jpg?v=1796299132",
+     "name": "Fragrance Discovery Kit - Jet Black",
+     "price": 120.0,
+     "url": "https://representclo.com/products/fragrance-discovery-kit-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Owners-Club-Enamel-Badges-Multi_OCM114407-52_Packshot_01.jpg?v=1796299137",
+     "name": "Represent Owners Club Enamel Badges - Multi",
+     "price": 65.0,
+     "url": "https://representclo.com/products/represent-owners-club-enamel-badges-multi"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Initial-Dressing-Gown-Jet-Black_INM3992-01_Packshot_01.jpg?v=1796299116",
+     "name": "Initial Dressing Gown - Jet Black",
+     "price": 190.0,
+     "url": "https://representclo.com/products/initial-dressing-gown-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Owners-Waffle-Beanie-Ice-Grey-Marl_OCM114548-50_Packshot_01.jpg?v=1796299112",
+     "name": "Owners Waffle Beanie - Ice Grey Marl",
+     "price": 70.0,
+     "url": "https://representclo.com/products/owners-waffle-beanie-ice-grey-marl"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Dominoes-Flat-White_MLM114424-72_Packshot_01.jpg?v=1796299113",
+     "name": "Dominoes - Flat White",
+     "price": 55.0,
+     "url": "https://representclo.com/products/dominoes-flat-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Mini-Owners-Club-Fleece-Beanie-Ice-Grey-Marl_OCK4017-50_Packshot_01.jpg?v=1796299115",
+     "name": "Represent Mini Owners Club Fleece Beanie - Ice Grey Marl",
+     "price": 60.0,
+     "url": "https://representclo.com/products/represent-mini-owners-club-fleece-beanie-ice-grey-marl"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Mini-Owners-Club-Sweatpants-Cherry-Red_OCK114288-13_Packshot_01.jpg?v=1796299110",
+     "name": "Represent Mini Owners Club Sweatpants - Cherry Red",
+     "price": 70.0,
+     "url": "https://representclo.com/products/represent-mini-owners-club-sweatpants-cherry-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Mini-Owners-Club-Hoodie-Sprayed-Ice-Grey-Marl_OCK100007-50_Packshot_01.jpg?v=1796299101",
+     "name": "Represent Mini Owners Club Hoodie - Sprayed Ice Grey Marl",
+     "price": 85.0,
+     "url": "https://representclo.com/products/represent-mini-owners-club-hoodie-sprayed-ice-grey-marl"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Micro-Owners-Club-Travel-Pouch-Jet-Black_OCM4072-01_Packshot_01.jpg?v=1796299090",
+     "name": "Micro Owners Club Travel Pouch - Jet Black",
+     "price": 75.0,
+     "url": "https://representclo.com/products/micro-owners-club-travel-pouch-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Mini-Owners-Club-Sweatpants-Sprayed-Ice-Grey-Marl_OCK3974-50_Packshot_01.jpg?v=1796299108",
+     "name": "Represent Mini Owners Club Sweatpants - Sprayed Ice Grey Marl",
+     "price": 70.0,
+     "url": "https://representclo.com/products/represent-mini-owners-club-sweatpants-sprayed-ice-grey-marl"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Initial-Boxer-Short-Jet-Black_INM4024-01_Packshot_01.jpg?v=1796299080",
+     "name": "Initial Boxer Short - Jet Black",
+     "price": 65.0,
+     "url": "https://representclo.com/products/initial-boxer-short-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Owners-Club-Car-Air-Fresheners-Jet-Black_OCM114404-01_Packshot_01.jpg?v=1796299079",
+     "name": "Represent Owners Club Car Air Fresheners - Jet Black",
+     "price": 20.0,
+     "url": "https://representclo.com/products/represent-owners-club-car-air-fresheners-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Mini-Owners-Club-Sweater-Sprayed-Ice-Grey-Marl_OCK100006-50_Packshot_01.jpg?v=1796299078",
+     "name": "Represent Mini Owners Club Sweater - Sprayed Ice Grey Marl",
+     "price": 70.0,
+     "url": "https://representclo.com/products/represent-mini-owners-club-sweater-sprayed-ice-grey-marl"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Owners-Club-Sweater-Cherry-Red_OCW114293-13_Packshot_01.jpg?v=1796299070",
+     "name": "Represent Owners Club Sweater - Cherry Red",
+     "price": 165.0,
+     "url": "https://representclo.com/products/womens-represent-owners-club-sweater-cherry-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Owners-Club-Sweatpants-Cherry-Red_OCW114294-13_Packshot_01.jpg?v=1796299033",
+     "name": "Represent Owners Club Sweatpants - Cherry Red",
+     "price": 175.0,
+     "url": "https://representclo.com/products/womens-represent-owners-club-sweatpants-cherry-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Owners-Club-Hoodie-Cherry-Red_OCM114295-13_Packshot_01.jpg?v=1796299023",
+     "name": "Represent Owners Club Hoodie - Cherry Red",
+     "price": 200.0,
+     "url": "https://representclo.com/products/represent-owners-club-hoodie-cherry-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Owners-Club-Sweatpants-Cherry-Red_OCM114298-13_Packshot_01.jpg?v=1796298978",
+     "name": "Represent Owners Club Sweatpants - Cherry Red",
+     "price": 175.0,
+     "url": "https://representclo.com/products/represent-owners-club-sweatpants-cherry-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Mini-Owners-Club-Sweater-Cherry-Red_OCK114290-13_Packshot_01.jpg?v=1796299021",
+     "name": "Represent Mini Owners Club Sweater - Cherry Red",
+     "price": 70.0,
+     "url": "https://representclo.com/products/represent-mini-owners-club-sweater-cherry-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Initial-Sleeping-Mask-Jet-Black_INM3994-01_Packshot_01.jpg?v=1796299014",
+     "name": "Initial Sleeping Mask - Jet Black",
+     "price": 50.0,
+     "url": "https://representclo.com/products/initial-sleeping-mask-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Owners-Club-Sweater-Sprayed-Ice-Grey-Marl_OCW3973-50_Packshot_01.jpg?v=1796298937",
+     "name": "Represent Owners Club Sweater - Sprayed Ice Grey Marl",
+     "price": 165.0,
+     "url": "https://representclo.com/products/womens-represent-owners-club-sweater-sprayed-ice-grey-marl"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Mini-Owners-Club-Fleece-Ice-Grey-Marl_OCK3975-50_Packshot_01.jpg?v=1796298935",
+     "name": "Represent Mini Owners Club Fleece - Ice Grey Marl",
+     "price": 100.0,
+     "url": "https://representclo.com/products/represent-mini-owners-club-fleece-ice-grey-marl"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Mini-Owners-Club-Hoodie-Cherry-Red_OCK114287-13_Packshot_01.jpg?v=1796298928",
+     "name": "Represent Mini Owners Club Hoodie - Cherry Red",
+     "price": 85.0,
+     "url": "https://representclo.com/products/represent-mini-owners-club-hoodie-cherry-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Owners-Club-Sweater-Cherry-Red_OCM114296-13_Packshot_01.jpg?v=1796298892",
+     "name": "Represent Owners Club Sweater - Cherry Red",
+     "price": 175.0,
+     "url": "https://representclo.com/products/represent-owners-club-sweater-cherry-red"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Doberman-Bracelet-Gold_MLM114426-56_Packshot_01.jpg?v=1796298891",
+     "name": "Doberman Bracelet - Gold",
+     "price": 225.0,
+     "url": "https://representclo.com/products/doberman-bracelet-gold"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Loops-Bracelet-Gold_MLM114554-56_Packshot_01.jpg?v=1796298889",
+     "name": "Loop Bracelet - Gold",
+     "price": 225.0,
+     "url": "https://representclo.com/products/represent-loops-bracelet-gold"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Doberman-Initial-Key-Chain-Gold_MLM114428-56_Packshot_01.jpg?v=1796298830",
+     "name": "Doberman Initial Key Chain - Gold",
+     "price": 270.0,
+     "url": "https://representclo.com/products/doberman-initial-key-chain-gold"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Loops-Necklace-Gold_MLM114555-56_Packshot_01.jpg?v=1796298878",
+     "name": "Loop Necklace - Gold",
+     "price": 330.0,
+     "url": "https://representclo.com/products/represent-loops-necklace-gold"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Represent",
+     "url": "https://representclo.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "11:37"
   },
   {
    "brand": "stussy",
