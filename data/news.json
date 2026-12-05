@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "a152c92e0889",
+   "image": null,
+   "published": "2026-12-05T11:33+00:00",
+   "quiet": true,
+   "source": "Traders Union",
+   "title": "The Supreme Industries Limited Stock Price Prediction: Today, Tomorrow, Next Week (SUPREMEIND/INR)",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYWJIYk1FbC01aXFtaEl3STZnSGEta0Y3Tml5a1MwZW5IZWNNcU52LVBJM1p0R2VkUW81ZkVEMFBfR3lvZnI1M0xlZVRGd1hRekFNQk9PQXJVaGNfb0lqSkpPc0xjbmFaR21NWXRsTWxDTEtjVy1sc0ZhV1locU9xYTMxUQ?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2027-01-22",
    "date_in_title": false,
@@ -946,18 +958,6 @@
    "source": "Hypebeast",
    "title": "Supreme and The North Face Unveil Fall 2026 Bones Collection",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZ0lvLXlLMmVwTzkzU0N5dmhkbmVad3dVTEdMbERvaFA5VzJJV3FCeWd4amgtOUwtSUFScjdCVnE3dWFKck1vWExDNDdTOHRnQjZvOHdSZ2JJeUxKRmJKRW5velVQX1Vmb09CZEVrandhQkpzeXFwQS1lTHlRUnREdmFXLUk2aGJMWFI4Z1lITGNLeU85cUhv?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-01",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "3277bf99f498",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F22%2Fchevy-nike-book-2-light-chocolate-io9841-200-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-11-23T07:23+00:00",
-   "source": "Hypebeast",
-   "title": "Chevy x Nike Book 2 \"Light Chocolate\" IO9841-200 Release Info",
-   "url": "https://hypebeast.com/2026/11/chevy-nike-book-2-light-chocolate-io9841-200-release-info"
   }
  ]
 }
