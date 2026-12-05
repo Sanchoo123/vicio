@@ -530,16 +530,6 @@ URL:https://www.nike.com/pt/launch/t/air-max-95-big-bubble-sport-green-and
  -safety-orange-2
 END:VEVENT
 BEGIN:VEVENT
-UID:palace-2026-12-04@vicio
-DTSTAMP:20261204T000000Z
-DTSTART:20261204T110000Z
-DTEND:20261204T113000Z
-SUMMARY:Palace · Drop semanal (previsto)
-DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- www.palaceskateboards.com
-URL:https://www.palaceskateboards.com
-END:VEVENT
-BEGIN:VEVENT
 UID:represent-2026-12-04@vicio
 DTSTAMP:20261204T000000Z
 DTSTART:20261204T113700Z

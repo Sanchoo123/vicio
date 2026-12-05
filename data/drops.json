@@ -3901,24 +3901,6 @@
    "time": "08:16"
   },
   {
-   "brand": "palace",
-   "date": "2026-12-04",
-   "id": "palace-2026-12-04",
-   "image": null,
-   "method": "FCFS",
-   "name": "Drop semanal",
-   "origin": "pattern",
-   "products": [],
-   "sources": [
-    {
-     "name": "Ritmo habitual da marca",
-     "url": "https://www.palaceskateboards.com"
-    }
-   ],
-   "status": "previsto",
-   "time": "11:00"
-  },
-  {
    "brand": "represent",
    "date": "2026-12-04",
    "id": "represent-2026-12-04",
