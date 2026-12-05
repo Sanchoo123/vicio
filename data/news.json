@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2027-01-22",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "21a801a35ed2",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F05%2Ffree-the-youth-x-air-jordan-3-retro-iu0737-001-collab-release-info-0000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-05T10:00+00:00",
+   "source": "Hypebeast",
+   "title": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels",
+   "url": "https://hypebeast.com/2026/12/free-the-youth-air-jordan-3-retro-iu0737-001-collaboration-release-info"
+  },
+  {
    "brand": "bape",
    "date": "2026-12-12",
    "date_in_title": true,
@@ -142,6 +154,18 @@
    "source": "House of Heat°",
    "title": "Disney's Mickey & Friends Closes Out 2026 With a BAPE Collection",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUzdyYVZNTkZEMm4ydXVUNko4cENZaUNGTTlpWDRPX2dPeG1wWllBek5ZajViSloxNlhVMVRELTBiVzVUU2xvS0V1bVZFX0hXMW0wb254c0Z5d2IwVlI1UGt4a1JNMndlQmtwTkxIVldaU3l6dGxtV3VNV005SG11QzNmUUNYR3RM?oc=5"
+  },
+  {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "9a36596098c7",
+   "image": null,
+   "published": "2026-12-03T15:20+00:00",
+   "quiet": true,
+   "source": "Shredder News",
+   "title": "Palace Skateboards Joins Apple for New iPhone 18 Pro Campaign Skate Edit",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FNDNNNDdRVk9VaEdTZTU4cUphczJLeHJFeV9KcFVtV3BDWUt6dUNOcVktei12MHVZaDNIWl80ME9ERmdidG9ycG9INWZ4UU9wd0k5dERZOVVXX2pXMVE?oc=5"
   },
   {
    "brand": "stussy",
@@ -934,30 +958,6 @@
    "source": "Hypebeast",
    "title": "Chevy x Nike Book 2 \"Light Chocolate\" IO9841-200 Release Info",
    "url": "https://hypebeast.com/2026/11/chevy-nike-book-2-light-chocolate-io9841-200-release-info"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "b490c97af242",
-   "image": null,
-   "published": "2026-11-23T05:02+00:00",
-   "quiet": true,
-   "source": "Character Media",
-   "title": "Palace x BAPE Is Here, and a Giant Baby Milo Stole a Skateboard",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNcUVXdGRZckx4d0owZzhnMXlvb3NsTjlQRjc2aF9SVzF3ZExDVld0SG9aclRsRHdCQVVQVlJrOUxuekV6YmxSaDhzVzlfMVNCYUJiNEs4RXkybmw1VVF3X2tjV0VjbzItd3JLRG9rOFRGMEJjVWxtVVN5dFBIRURvd19URlZSN0hkTHU2N0QxZkwxaFdS?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "9219817e59be",
-   "image": null,
-   "published": "2026-11-23T05:00+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "BAPE STORE® PARIS Opens on Rue Saint-Honoré With an Exclusive Capsule Collection",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPcGlNLWM3cXNqU1ZTSW51THNFcXZQLW9aYUctaDB4MmtPQUtHcG4zVVNXV2RHWXdBRGxjeFA2NzBoX2RsRFFJZVRKaG82TmRhREhBajdVa0RBVmdObFlocldnNkJtZWtMYkZISS0zcXRvSUxwQ2NTY19UYnUxd1l2M2RoX2hhejJvYmhhMHJB?oc=5"
   }
  ]
 }
