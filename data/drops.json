@@ -4205,79 +4205,6 @@
    "time": null
   },
   {
-   "brand": "nike",
-   "date": "2026-12-05",
-   "id": "nike-2026-12-05-snkrs-0800",
-   "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
-   "method": "SNKRS · FCFS",
-   "name": "Jordan Middle East “Coleção de vestuário” + 2 lançamentos",
-   "origin": "nike",
-   "products": [
-    {
-     "color": "Soft Pearl",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
-     "name": "T-shirt Jordan para homem",
-     "price": 44.99,
-     "sku": "IX8162-047",
-     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
-    },
-    {
-     "color": "Borgonha Ash",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
-     "name": "T-shirt Jordan para homem",
-     "price": 44.99,
-     "sku": "IX8162-647",
-     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
-    },
-    {
-     "color": "Borgonha Ash",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
-     "name": "Hoodie Jordan para homem",
-     "price": 109.99,
-     "sku": "IZ8419-647",
-     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
-    },
-    {
-     "color": "Soft Pearl",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
-     "name": "Hoodie Jordan para homem",
-     "price": 109.99,
-     "sku": "IZ8419-047",
-     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
-    },
-    {
-     "color": "Preto/Anthracite/Muslin/Verde Aurora",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/0f84c72d-bb9b-4b29-8aab-5c2f0ed66f52/air%C2%A0jordan%C2%A05%C2%A0retro%C2%A0og-x-solefly-anthracite-and-aurora-green-iu0734-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "Air Jordan 5 Retro OG x SoleFly “Anthracite and Aurora Green”",
-     "price": 224.99,
-     "sku": "IU0734-001",
-     "url": "https://www.nike.com/pt/launch/t/air-jordan-5-retro-og-solefly-anthracite-and-aurora-green"
-    },
-    {
-     "color": "Soft Pearl/Castanho Mink/Castanho Orewood claro/Pomegranate",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/w_960,c_limit/a908d069-f7f3-474d-ac9b-7b36717897a6/air-jordan-3-retro-shillitna-ix6986-047-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "Air Jordan 3 Retro “\"Shillitna\"”",
-     "price": 229.99,
-     "sku": "IX6986-047",
-     "url": "https://www.nike.com/pt/launch/t/air-jordan-3-air-jordan-3-retro-shillitna"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Nike SNKRS Portugal",
-     "url": "https://www.nike.com/pt/launch?s=upcoming"
-    }
-   ],
-   "status": "confirmado",
-   "time": "08:00"
-  },
-  {
    "brand": "bape",
    "date": "2026-12-05",
    "id": "bape-2026-12-05",
@@ -4367,6 +4294,79 @@
    ],
    "status": "confirmado",
    "time": "08:07"
+  },
+  {
+   "brand": "nike",
+   "date": "2026-12-05",
+   "id": "nike-2026-12-05-snkrs-0816",
+   "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
+   "method": "NIKE.COM",
+   "name": "Jordan Middle East “Coleção de vestuário” + 2 lançamentos",
+   "origin": "nike",
+   "products": [
+    {
+     "color": "Soft Pearl",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
+     "name": "T-shirt Jordan para homem",
+     "price": 44.99,
+     "sku": "IX8162-047",
+     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
+    },
+    {
+     "color": "Borgonha Ash",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
+     "name": "T-shirt Jordan para homem",
+     "price": 44.99,
+     "sku": "IX8162-647",
+     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
+    },
+    {
+     "color": "Borgonha Ash",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
+     "name": "Hoodie Jordan para homem",
+     "price": 109.99,
+     "sku": "IZ8419-647",
+     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
+    },
+    {
+     "color": "Soft Pearl",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/03c5e727-4f31-4d5b-b195-618c06271850/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan%C2%A0middle%C2%A0east.jpg",
+     "name": "Hoodie Jordan para homem",
+     "price": 109.99,
+     "sku": "IZ8419-047",
+     "url": "https://www.nike.com/pt/launch/t/jordan-middle-east-apparel-collection-static"
+    },
+    {
+     "color": "Preto/Anthracite/Muslin/Verde Aurora",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/0f84c72d-bb9b-4b29-8aab-5c2f0ed66f52/air%C2%A0jordan%C2%A05%C2%A0retro%C2%A0og-x-solefly-anthracite-and-aurora-green-iu0734-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Air Jordan 5 Retro OG x SoleFly “Anthracite and Aurora Green”",
+     "price": 224.99,
+     "sku": "IU0734-001",
+     "url": "https://www.nike.com/pt/launch/t/air-jordan-5-retro-og-solefly-anthracite-and-aurora-green"
+    },
+    {
+     "color": "Soft Pearl/Castanho Mink/Castanho Orewood claro/Pomegranate",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_960,c_limit/a908d069-f7f3-474d-ac9b-7b36717897a6/air-jordan-3-retro-shillitna-ix6986-047-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Air Jordan 3 Retro “\"Shillitna\"”",
+     "price": 229.99,
+     "sku": "IX6986-047",
+     "url": "https://www.nike.com/pt/launch/t/air-jordan-3-air-jordan-3-retro-shillitna"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nike SNKRS Portugal",
+     "url": "https://www.nike.com/pt/launch?s=upcoming"
+    }
+   ],
+   "status": "confirmado",
+   "time": "08:16"
   },
   {
    "brand": "supreme",

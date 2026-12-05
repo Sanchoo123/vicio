@@ -564,18 +564,6 @@ URL:https://news.google.com/rss/articles/CBMiekFVX3lxTE9GRExjbUVlZHZIbWtiZ
  hHSXpsVTJlWFVMUmdaek5vYkRHTGpSYXlmYVNOcTRwV2xfVmxhSWI0OEU3MHZR?oc=5
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-05-snkrs-0800@vicio
-DTSTAMP:20261205T000000Z
-DTSTART:20261205T080000Z
-DTEND:20261205T083000Z
-SUMMARY:Nike · Jordan Middle East “Coleção de vestuário” + 2 lanç
- amentos
-DESCRIPTION:Jordan Middle East “Coleção de vestuário” + 2 lançamen
- tos\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt
- /launch?s=upcoming
-URL:https://www.nike.com/pt/launch?s=upcoming
-END:VEVENT
-BEGIN:VEVENT
 UID:bape-2026-12-05@vicio
 DTSTAMP:20261205T000000Z
 DTSTART:20261205T080700Z
@@ -584,6 +572,18 @@ SUMMARY:BAPE · Peças novas na loja
 DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja BAPE: https://eu.bap
  e.com
 URL:https://eu.bape.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nike-2026-12-05-snkrs-0816@vicio
+DTSTAMP:20261205T000000Z
+DTSTART:20261205T081600Z
+DTEND:20261205T084600Z
+SUMMARY:Nike · Jordan Middle East “Coleção de vestuário” + 2 lanç
+ amentos
+DESCRIPTION:Jordan Middle East “Coleção de vestuário” + 2 lançamen
+ tos\nMétodo: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/laun
+ ch?s=upcoming
+URL:https://www.nike.com/pt/launch?s=upcoming
 END:VEVENT
 BEGIN:VEVENT
 UID:supreme-2026-12-10@vicio
