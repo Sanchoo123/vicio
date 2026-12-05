@@ -4278,6 +4278,97 @@
    "time": "08:00"
   },
   {
+   "brand": "bape",
+   "date": "2026-12-05",
+   "id": "bape-2026-12-05",
+   "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001TEM801023_WH3_A_4.jpg?v=1796401942",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001TEM801023_WH3_A_4.jpg?v=1796401942",
+     "name": "COLOR CAMO APE FACE TEE",
+     "price": 95.0,
+     "url": "https://eu.bape.com/products/0zxtem023101r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001FWM802301_BLK_B_2.jpg?v=1796295918",
+     "name": "BAPE STA #1 LADIES",
+     "price": 299.0,
+     "url": "https://eu.bape.com/products/0zxshw301912r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001FWM801301_BLK_B_4.jpg?v=1796293638",
+     "name": "BAPE STA #1 MENS",
+     "price": 299.0,
+     "url": "https://eu.bape.com/products/0zxshm301911r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001ZPM731906_GRN_A_4.jpg?v=1796298472",
+     "name": "BAPE X DISNEY ABC CAMO SHARK RELAXED FIT FULL ZIP HOODIE",
+     "price": 449.0,
+     "url": "https://eu.bape.com/products/0zxswm906151r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001ZPM733901_BLU_A_6.jpg?v=1796301238",
+     "name": "BAPE X DISNEY ABC CAMO SHARK ZIP HOODIE KIDS",
+     "price": 259.0,
+     "url": "https://eu.bape.com/products/0zxswk901153r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002ZPM731901_IVY_A_6.jpg?v=1796300720",
+     "name": "BAPE X DISNEY MILOGRAM RELAXED FIT FULL ZIP HOODIE",
+     "price": 429.0,
+     "url": "https://eu.bape.com/products/0zxswmx90115r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001ZPM732901_PNK_A_6.jpg?v=1796316347",
+     "name": "BAPE X DISNEY ABC CAMO SHARK WIDE CROPPED FULL ZIP HOODIE LADIES",
+     "price": 429.0,
+     "url": "https://eu.bape.com/products/0zxsww901152r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001ZPM701003_BLK_A_2.jpg?v=1796396608",
+     "name": "SPACE CAMO TIGER SHARK FULL ZIP HOODIE",
+     "price": 429.0,
+     "url": "https://eu.bape.com/products/0zxswmx00315r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001DNM801307_GRN_A_2.jpg?v=1796292089",
+     "name": "HYBRID CAMO DOWN JACKET",
+     "price": 549.0,
+     "url": "https://eu.bape.com/products/0zxdnm307441r"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja BAPE",
+     "url": "https://eu.bape.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "08:07"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-10",
    "id": "supreme-2026-12-10",
