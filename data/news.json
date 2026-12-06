@@ -1,6 +1,19 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-19",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "5f90e945f905",
+   "image": null,
+   "published": "2026-12-05T15:43+00:00",
+   "quiet": true,
+   "source": "Sneaker Bar Detroit",
+   "title": "Kyle Wilson x Nike SB Air Max 95 Releases December 19th",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUkFEVDE0dWJGSGxYdFJxY0tYSS1MNTNsS2I4V2gyZGhFRmJSSjgzUWxoQk9BQlhMLTRKWmtXSl9yaVc2T2NZam1JZlR4RmpfQ2REdHlRQ1BOTy1nQUtBczJEaEZ0VnJFRjFWN3VDSmJkOFpuWFJFZEIwbERmNGFjOUg2UTQ4OFhmSVZhVXN2eVBRME5LazJv?oc=5"
+  },
+  {
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
@@ -945,18 +958,6 @@
    "source": "Hypebeast",
    "title": "Palace Skateboards Unveils Holiday 2026 Lookbook",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE51UHExaW9sUUpVdmJCUHVnMGROeUJCR1hfQ0NDei14RUxMNkh0X01RWkFEeDBfbzJ5MXpNNkg1VjBFSnQ1dmtOMkp6eUZSUExWd29URjc3eURlTUhqbVJRVVdFb3d2VkQ4ZjM1SjhDWktJSDlaZGZ1VXV3?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "cb609f00c180",
-   "image": null,
-   "published": "2026-11-23T08:00+00:00",
-   "quiet": true,
-   "source": "Sneaker Bar Detroit",
-   "title": "Supreme x The North Face “Bones” Collection Drops November 27th",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9HMFBaakxVODU2Vzd2dlJsV2t6SjV3S01tbXU1cWhpU3h4QlJfRkpIdjJkLVJFLU1ydW0wSVVPUU1qQWg1UVlHVUlIVVYtMUVtVjdNTFZfLS1zbkNmSDk2NTFoME1oX3BhSVNyY193LUhRREtHMHlRalRn?oc=5"
   }
  ]
 }
