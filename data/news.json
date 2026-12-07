@@ -1,6 +1,41 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-10",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "f1846c9bcf9c",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fnike-zellerfeld-airmax-1000-3-oat-arctic-green-jv2916-002-collaboration-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-07T06:55+00:00",
+   "source": "Hypebeast",
+   "title": "Nike and Zellerfeld Revive the 3D-Printed AIRMAX 1000.3 in “Oat”",
+   "url": "https://hypebeast.com/2026/12/nike-zellerfeld-airmax-1000-3-oat-arctic-green-jv2916-002-collaboration-official-images-release-info"
+  },
+  {
+   "brand": "gallerydept",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "c08b43ac7660",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fgallery-dept-x-otw-by-vans-authentic-44-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-07T06:42+00:00",
+   "source": "Hypebeast",
+   "title": "Paint Meets Print on the New GALLERY DEPT. x OTW by Vans Collaboration",
+   "url": "https://hypebeast.com/2026/12/gallery-dept-otw-by-vans-authentic-44-checkerboard-collaboration-release-info"
+  },
+  {
+   "brand": "gallerydept",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "d5bc9ef96d0c",
+   "image": null,
+   "published": "2026-12-07T06:42+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Paint Meets Print on the New GALLERY DEPT. x OTW by Vans Collaboration",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVZoLTJ5U1NrOFg2eWhFTDVrRjY4ZXR1a0ZuNHRRdmQyblZMaXNNQ3VYc09ZcGxDSWpGVmJpOHQ4Y29ZbTJQZ3ZHNFA3MHVJdnFndmNuRk40Z1QzQnYyazJfcTFMSUFUVXFZZVdJRkJPc002VmtVcFcyWWJwMHI2UWpCeXpOUU1INkZ4M0lVTEwwZzhmQmp2WGY4X1IyWXlrRFRFNmdOQ3Ywc3M?oc=5"
+  },
+  {
    "brand": "supreme",
    "date_in_title": false,
    "droplist": true,
@@ -923,41 +958,6 @@
    "source": "Hypebeast Fashion",
    "title": "Palace Skateboards Unveils Holiday 2026 Lookbook",
    "url": "https://hypebeast.com/2026/11/palace-skateboards-holiday-2026-lookbook"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "547b03f67ffd",
-   "image": null,
-   "published": "2026-11-23T11:56+00:00",
-   "quiet": true,
-   "source": "PAUSE Online",
-   "title": "The North Face x Supreme Get Ready for Winter",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPVlNvNlhhdllaWDl4R3BVd24xT3llMks1NENGNVRDWFFGZjFocENSV2FHSG53bDJlTHh2Rk1xb1p1V0JRVXFtbTdER3E5b09KX09lN1NIMUh6TWJPREpjSHdNNjVIalBwTm80R2llbzdiSDhmeWJhc3hTbU50ODVIOFVhTQ?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "8ce3e1566189",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F23%2Fsupreme-the-north-face-fall-2026-bones-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-11-23T11:30+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Supreme and The North Face Unveil Fall 2026 Bones Collection",
-   "url": "https://hypebeast.com/2026/11/supreme-the-north-face-fall-2026-bones-collection-release-info"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "44de463acf17",
-   "image": null,
-   "published": "2026-11-23T10:15+00:00",
-   "quiet": true,
-   "source": "PAUSE Online",
-   "title": "BAPE Opens New Paris Store Feat. City-Exclusive Drop",
-   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaXZjb2U3VXZLQUhzUEtFZEgtbHRfU1pubWVIUUJLMjNSNVN0cnB2VWw4QlZaTldRNTQxZWZ2S2RENmIwbTdnWmlDTVh4THpuNmhHRjVmMGI1TThrUEFHd1Q3M1JKRWNxS3pqTl9haEhKbVlYeE9zRUZXa2xzMS1wZUJoLURablRfbzNZ?oc=5"
   }
  ]
 }

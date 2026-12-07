@@ -160,6 +160,7 @@
   "bc90e75acb94",
   "bf6d684cc160",
   "c0560e57be70",
+  "c08b43ac7660",
   "c3d52c311001",
   "c42cf902e5f7",
   "c7636d459370",
@@ -176,6 +177,7 @@
   "d26644387055",
   "d2b9d6ac66a1",
   "d304da5a3ee9",
+  "d5bc9ef96d0c",
   "d6ed8c38d560",
   "d74b48e1a19b",
   "d81ffc21c5f9",
@@ -198,6 +200,7 @@
   "ecc11143d906",
   "edec0fb61543",
   "eea18581f073",
+  "f1846c9bcf9c",
   "f18f20378a29",
   "f39501fe9736",
   "f51d8e237bdd",
@@ -838,10 +841,10 @@
   },
   "supreme-2026-12-10": {
    "date": "2026-12-10",
-   "droplist": false,
+   "droplist": true,
    "img": false,
    "n": 0,
-   "status": "previsto",
+   "status": "confirmado",
    "time": "16:00"
   },
   "supreme-2026-12-17": {
