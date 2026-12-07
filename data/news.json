@@ -15,6 +15,18 @@
   {
    "brand": "palace",
    "date_in_title": false,
+   "droplist": false,
+   "id": "4f2630d4a538",
+   "image": null,
+   "published": "2026-12-07T12:49+00:00",
+   "quiet": true,
+   "source": "PAUSE Online",
+   "title": "Palace x Carhartt WIP Are Back With a Holiday 2026 Collection",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOa1lPWm9ydGhqclhiYlFaVTZIdVhudjFPUXJwMFEtVk8xYWZhX2NMR2N2T0FUbXQ3UFNHS2tPU2RUQVhiSlpLQ1BjS3RuUlZpWEF6SDB0b1BHdWJ5U3NLbUxmVUlucTFPeEF3a0Q4eHZqSXpDME9Hc0RsYnJDMno4aEJ4Wl9uQmVqNHhUcXJqX0JONDVXa0ZsMw?oc=5"
+  },
+  {
+   "brand": "palace",
+   "date_in_title": false,
    "droplist": true,
    "id": "c5589b79a967",
    "image": null,
@@ -945,18 +957,6 @@
    "source": "saywhomedia.com",
    "title": "Palace Skateboards x A BATHING APE: Heritage Meets Irreverence",
    "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQdVRCN014UDdNRV9jVVdPZ1VJTDVwVVNvTDYxN1lCRjNpbTZhczdrMnhxTkdVVXNPWHh5R0pIYjhldEQ1N1VIVl9PV0VGY2txQWdyZFFEZ2gtQlJUakl3cEJfOUhTallmRVNZSVJmZHBrblhTeUgzVXI5VDlJOUs0QjI1a3ByenctQ3NScmkyYzhfOElTOVNibmc4RQ?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "9ceac41aa863",
-   "image": null,
-   "published": "2026-11-24T06:41+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "BAPE® Re-Imagines Its Icons for Winter 2026",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Kc0dJaDJMOVduV0IteTdXYS11aEh5R3R0d0p6Z00tTXpqemZ0V1Ywd3VxZlJDTkd4UzhNYm8wc29FQnZ1REpJSWQwdmc5VGJEQUo0OGJ1NUg3S2tuZmtISmJaSkh4V0RNZ1h4ZzFON0RFTF9LWk5lajIwb3Q?oc=5"
   }
  ]
 }
