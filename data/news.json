@@ -1,6 +1,42 @@
 {
  "news": [
   {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": true,
+   "id": "c5589b79a967",
+   "image": null,
+   "published": "2026-12-07T12:30+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Everything Dropping at Palace This Week",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
+  },
+  {
+   "brand": "palace",
+   "date": "2026-12-11",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "8dc5f376b963",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpalace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-07T12:15+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "Palace Skateboards and Carhartt WIP Reunite for Heavyweight Holiday '26 Capsule",
+   "url": "https://hypebeast.com/2026/12/palace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info"
+  },
+  {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "0122f05226dc",
+   "image": null,
+   "published": "2026-12-07T12:15+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Palace Skateboards and Carhartt WIP Reunite for Heavyweight Holiday '26 Capsule",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVJNRFAzUlAtRnBfVmxwR2pBOGZwQmtGaE45UGFXakFNSWlYanVDSl9SLVRtLVNSZF9fTkpNak1mYk1LM3kzb0diRmpEX3BLdzFCN3hPRkZ3UGJpUFhnd1lhUXJoTUdxb1RSUUtSQjV2cS1aSjk2X2FRRmxkem9obkd6a0dVVTdacTVvNV9nU0Q0OEMxNG1HZEVXNkxhZWZNVWI4?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-10",
    "date_in_title": false,
@@ -921,41 +957,6 @@
    "source": "House of Heat°",
    "title": "Palace Skateboards Unveils Holiday 2026 Collection",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5LZTMzMnpYUnFRclpYSEd3d3U1Rjd4dTNyN0FlNkhfWlhzdmZja28wc2xOTlB6UEdKMGJ5SXQxMHVNNmw5X2dnNWhMeWhmSXQ2VmVKRi1ZNF8xT1pDRF84Rm1Zb2lmdFRXUXpPaVMzRHJIUmNlZzdGa3NwbDI?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "d2b9d6ac66a1",
-   "image": null,
-   "published": "2026-11-23T20:18+00:00",
-   "quiet": true,
-   "source": "finally offline",
-   "title": "Supreme The North Face Mountain Jacket Fall 2026",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMzFTeHozcDZyZ29mX0N1ZjVWUkhXbnhHRW5wRGVHOHlTNWFMdlpQUDZXVTBKWU5qNGpWVzNXV1pVNFVoQTdlYXB0cTUtY1lDSmFBZFgwWTV0bU4tMXlBNDdXS3ViLWxuMl9QNGFrcUpvVW1PSDRtbDM1aWU3SERydVBCV1JBSzVtWHRFRUNXbWs4THdQUjVOb0hkOTF0U3E3Z2NLdHpEcw?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-11",
-   "date_in_title": true,
-   "droplist": false,
-   "id": "a21dbf2889a8",
-   "image": "https://sneakernews.com/wp-content/uploads/2026/11/nike-gyakusou-release-date-9.jpg",
-   "published": "2026-11-23T17:00+00:00",
-   "source": "Sneaker News",
-   "title": "The 2026 Nike Gyakusou Collection Releases December 11th",
-   "url": "https://sneakernews.com/2026/11/23/nike-gyakusou-vomero-plus-alphafly/"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "077c483efd9e",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F22%2Fpalace-skateboards-holiday-2026-lookbook-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-11-23T12:30+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Palace Skateboards Unveils Holiday 2026 Lookbook",
-   "url": "https://hypebeast.com/2026/11/palace-skateboards-holiday-2026-lookbook"
   }
  ]
 }

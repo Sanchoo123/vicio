@@ -2,6 +2,7 @@
  "gnews_ok": true,
  "news_seen": [
   "00cfcd58fdff",
+  "0122f05226dc",
   "0359765f88fc",
   "03dec0ab07db",
   "0485e77fb241",
@@ -118,6 +119,7 @@
   "8c20003c7608",
   "8ce3e1566189",
   "8dab50157081",
+  "8dc5f376b963",
   "904dc78afbce",
   "90ee64e7991c",
   "9219817e59be",
@@ -163,6 +165,7 @@
   "c08b43ac7660",
   "c3d52c311001",
   "c42cf902e5f7",
+  "c5589b79a967",
   "c7636d459370",
   "c8605939a2dc",
   "c8b0f1fabe46",
@@ -713,10 +716,10 @@
   },
   "palace-2026-12-11": {
    "date": "2026-12-11",
-   "droplist": false,
-   "img": false,
+   "droplist": true,
+   "img": true,
    "n": 0,
-   "status": "previsto",
+   "status": "rumor",
    "time": "11:00"
   },
   "palace-2026-12-18": {
@@ -849,10 +852,10 @@
   },
   "supreme-2026-12-10": {
    "date": "2026-12-10",
-   "droplist": false,
+   "droplist": true,
    "img": false,
    "n": 0,
-   "status": "previsto",
+   "status": "confirmado",
    "time": "16:00"
   },
   "supreme-2026-12-17": {
