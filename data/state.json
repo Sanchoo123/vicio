@@ -849,10 +849,10 @@
   },
   "supreme-2026-12-10": {
    "date": "2026-12-10",
-   "droplist": false,
+   "droplist": true,
    "img": false,
    "n": 0,
-   "status": "previsto",
+   "status": "confirmado",
    "time": "16:00"
   },
   "supreme-2026-12-17": {
