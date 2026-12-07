@@ -586,16 +586,23 @@ DESCRIPTION:Jordan Middle East “Coleção de vestuário” + 2 lançamen
 URL:https://www.nike.com/pt/launch?s=upcoming
 END:VEVENT
 BEGIN:VEVENT
+UID:represent-2026-12-07@vicio
+DTSTAMP:20261207T000000Z
+DTSTART:20261207T090700Z
+DTEND:20261207T093700Z
+SUMMARY:Represent · Peças novas na loja
+DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja Represent: https://r
+ epresentclo.com
+URL:https://representclo.com
+END:VEVENT
+BEGIN:VEVENT
 UID:supreme-2026-12-10@vicio
 DTSTAMP:20261210T000000Z
 DTSTART:20261210T160000Z
 DTEND:20261210T163000Z
-SUMMARY:Supreme · Drop semanal
+SUMMARY:Supreme · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- eu.supreme.com\nstupidDOPE: https://news.google.com/rss/articles/CBMioAFB
- VV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZ
- UVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QW
- JhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5
+ eu.supreme.com
 URL:https://eu.supreme.com
 END:VEVENT
 BEGIN:VEVENT

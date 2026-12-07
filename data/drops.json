@@ -4351,9 +4351,267 @@
    "time": "08:16"
   },
   {
+   "brand": "represent",
+   "date": "2026-12-07",
+   "id": "represent-2026-12-07",
+   "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/gsn4O07kWFiyfu-aCpjZ5jsfi-7u-qGaG9qUYB15M30.jpg?v=1786711990",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/gsn4O07kWFiyfu-aCpjZ5jsfi-7u-qGaG9qUYB15M30.jpg?v=1786711990",
+     "name": "247 Numbers T-Shirt - Jet Black",
+     "price": 100.0,
+     "url": "https://representclo.com/products/247-numbers-t-shirt-jet-black-v2"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/fRLZmAVsBERWjdMhEtYpYjyvJZnxdacRDYIPbL0Qzvg.jpg?v=1790776242",
+     "name": "Represent Owners Club Mesh Tote Bag - Jet Black",
+     "price": 95.0,
+     "url": "https://representclo.com/products/represent-owners-club-mesh-tote-bag-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/QRWXY__b2JcJqhslzoEk_UA18JpEU4zZzKZqUdrq5XQ.jpg?v=1789136447",
+     "name": "Initial Sweatpants - Jet Black",
+     "price": 120.0,
+     "url": "https://representclo.com/products/initial-wide-leg-sweatpants-jet-black-v2"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/D7CjqIdPQqjTdOFNH2EkifHZR-XXFchgjR5VQlTiAYQ.jpg?v=1789136445",
+     "name": "Initial Sweatpants - Vintage Grey",
+     "price": 120.0,
+     "url": "https://representclo.com/products/initial-wide-leg-sweatpants-vintage-grey-v2"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/2GtfbkGdz2fPr8zNJjJx44_gWVOzZzURvFgy53VTRRA.jpg?v=1788968088",
+     "name": "247 On A Mission High Support Sports Bra - 247 Ombre",
+     "price": 85.0,
+     "url": "https://representclo.com/products/womens-247-on-a-mission-high-support-sports-bra-247-ombre"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/rA-MYWvShRLTGHh-xUgkXKmI2jzm9PhcekRDC9euaf8.jpg?v=1786711988",
+     "name": "247 Numbers Vest - Jet Black",
+     "price": 95.0,
+     "url": "https://representclo.com/products/247-numbers-vest-jet-black-v2"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/y2NHPqlgyBsXHrqEAMgMsT3V2ZFDj6LcNevyshYzyhg.jpg?v=1780655958",
+     "name": "Team 247 Oversized Tank - Fern",
+     "price": 85.0,
+     "url": "https://representclo.com/products/team-247-oversized-tank-fern"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/YP_kM-Lt8wVnMT3_hxPB_xFUdNeL0JNuMSfQgwxWxMM.jpg?v=1769418169",
+     "name": "Rodeo Leather Jacket - Jet Black",
+     "price": 630.0,
+     "url": "https://representclo.com/products/rodeo-leather-jacket-jet-black"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/0000_041526_BELSTAFFPACKSHOTS1787copy.jpg?v=1778693634",
+     "name": "Represent X Belstaff Panelled Cap - Charcoal",
+     "price": 52.5,
+     "url": "https://representclo.com/products/represent-x-belstaff-panelled-cap-charcoal"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/tjokfd_ozQzpdDkTKcBH6gnYsnOZoWnOTVWmSuJbP-o.jpg?v=1780656055",
+     "name": "247 DNA T-Shirt 2.0 - Flat White",
+     "price": 90.0,
+     "url": "https://representclo.com/products/247-dna-graphic-t-shirt-flat-white-26"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/HmGujOCeViPc3KWgQSXRlkQiNrHfrh1vXNb6zxwnptI.jpg?v=1779812326",
+     "name": "Long Sleeve Slub Knit T-Shirt - Flat White",
+     "price": 102.5,
+     "url": "https://representclo.com/products/long-sleeve-slub-knit-t-shirt-flat-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/5_d6_vcEhOhBTkgECQQZonizmdBS7-qcmayVk89EXio.jpg?v=1789136446",
+     "name": "Initial Sweatpants - Ice Grey Marl",
+     "price": 120.0,
+     "url": "https://representclo.com/products/initial-wide-leg-sweatpants-ice-grey-marl-v2"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/HC4nkh6vHlskUIu-U4RxRGdyU-i6ngUWBEySZ-sV1nc.jpg?v=1780655572",
+     "name": "247 DNA T-Shirt 2.0- Jet Black",
+     "price": 90.0,
+     "url": "https://representclo.com/products/247-dna-graphic-t-shirt-jet-black-26"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/qEJkuDsflf63COMbCGaKEpKWwxQtBwT8FDtoQTth260.jpg?v=1780655621",
+     "name": "247 DNA T-Shirt 2.0 - Graphene",
+     "price": 90.0,
+     "url": "https://representclo.com/products/247-dna-graphic-t-shirt-graphene-26"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/z3tXjpUOCGk3B7cpw39SBTM1hkcI9UXOW_XgbTwejgY.jpg?v=1784107231",
+     "name": "Represent X 47 Initial Cap - Charcoal",
+     "price": 65.0,
+     "url": "https://representclo.com/products/represent-x-47-initial-cap-charcoal"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Dw16MQWY_OuE29FJOxMsTFNNKOVnkVo5rp-Di5jNXZo.jpg?v=1779812116",
+     "name": "Rep-Cap - Flat White Black",
+     "price": 165.0,
+     "url": "https://representclo.com/products/rep-cap-flat-white-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/3p3hFSbWAYyQ6HXWO21usgcnXoDHByoD5OE4jGVmcJ0.jpg?v=1780394516",
+     "name": "Track Star Pant - Jet Black",
+     "price": 270.0,
+     "url": "https://representclo.com/products/track-star-pant-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/KSjRc9JUPLkVu_mikd_bPPWTDNmG6TjD6xccx2zEUbk.jpg?v=1779812805",
+     "name": "Private Members x 47 Cap - Washed Navy",
+     "price": 100.0,
+     "url": "https://representclo.com/products/private-members-x-47-cap-washed-navy"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/0G29L0V3rME2h2_8Iwi0FbUxK_aoYwuDoecOsOTgzEk.jpg?v=1778693635",
+     "name": "Represent X Belstaff Racing Hoodie - Dark Grey",
+     "price": 300.0,
+     "url": "https://representclo.com/products/represent-x-belstaff-racing-hoodie-dark-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/nrTeQ692k_tuevNS7iVWYFs1DJZEox8wTd45zdr-XIY.jpg?v=1781088761",
+     "name": "Represent x Beach Boys Tour x 47 Cap - Washed Black",
+     "price": 120.0,
+     "url": "https://representclo.com/products/represent-x-beach-boys-tour-cap-washed-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/247-Race-Cap-Washed-Grey_247M100248-46_Packshot_01.jpg?v=1792943792",
+     "name": "247 Race Cap - Washed Grey",
+     "price": 60.0,
+     "url": "https://representclo.com/products/247-race-cap-washed-grey"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/ZMhjxXXJy7nfFQBMXAeHaow2DB0CzyEBHWTcn5yTQhQ.jpg?v=1781088782",
+     "name": "Represent x Beach Boys Tour x 47 Cap - Bright Blue",
+     "price": 120.0,
+     "url": "https://representclo.com/products/represent-x-beach-boys-tour-x-47-cap-bright-blue"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/7ck4oKj3GFzXBV78As2KHc2VVw3VpKMfXpStLdCLhyE.jpg?v=1779812745",
+     "name": "Santa Monica x 47 Cap - Light Blue",
+     "price": 100.0,
+     "url": "https://representclo.com/products/santa-monica-x-47-cap-light-blue"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/usbDnF7YPTCmiV64XVgb1dzcKxV-1mJC6M20vPZdH5w.jpg?v=1776779649",
+     "name": "Los Angeles Rams x Represent Hoodie - Stained Black",
+     "price": 270.0,
+     "url": "https://representclo.com/products/los-angeles-rams-x-represent-hoodie-stained-black"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/5upI647f76bPEn-e3dm-RvLEPB_kPQ4FRLZl3l33lRo.jpg?v=1779812837",
+     "name": "Beaded Represent Bracelet - Silver",
+     "price": 175.0,
+     "url": "https://representclo.com/products/beaded-represent-bracelet-silver"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Iqx5wDBr3OgnUi-dqgCDXaE9iSS1A4kglF0Jb00Jw8o.jpg?v=1779812056",
+     "name": "Carpenter Short - Beige",
+     "price": 105.0,
+     "url": "https://representclo.com/products/carpenter-short-beige"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/9ZE-Q_qjVCEL1FtfKgSTpd1lby7ZW14kJs6Ablci7XQ.jpg?v=1780394759",
+     "name": "Represent England Football - Flat White",
+     "price": 180.0,
+     "url": "https://representclo.com/products/represent-england-football-flat-white"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/9tvx16xUaaxNhDpVk76G7FZXQdJHcYVrnxccJilqXOU.jpg?v=1779350992",
+     "name": "247 Numbers T-Shirt - Teal",
+     "price": 100.0,
+     "url": "https://representclo.com/products/247-numbers-t-shirt-teal"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/B4uvbWUEkYCn3fAwq-5FEBKWACUHLOuKU2t-P8wvbqI.jpg?v=1779351045",
+     "name": "Team 247 Star Oversized T-Shirt - Racing Red",
+     "price": 50.0,
+     "url": "https://representclo.com/products/team-247-star-oversized-t-shirt-racing-red"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/P_1z0n399gN9KPnUW2gz11sKX-OUHCrk5A6m3uSjYzg.jpg?v=1774450576",
+     "name": "Loaded Cargo Short - Beige",
+     "price": 102.5,
+     "url": "https://representclo.com/products/loaded-cargo-short-beige"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Represent",
+     "url": "https://representclo.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "09:07"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-10",
-   "droplist": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5",
    "id": "supreme-2026-12-10",
    "image": null,
    "method": "FCFS",
@@ -4364,13 +4622,9 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
-    },
-    {
-     "name": "stupidDOPE",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   {
