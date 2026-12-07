@@ -4610,9 +4610,219 @@
    "time": "09:07"
   },
   {
+   "brand": "fivefourfive",
+   "date": "2026-12-07",
+   "id": "fivefourfive-2026-12-07",
+   "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-herringbone-grey-1.jpg?v=1796380386",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-herringbone-grey-1.jpg?v=1796380386",
+     "name": "545 Herringbone Wool Coat",
+     "price": 280.0,
+     "url": "https://fivefourfive.it/products/545-herringbone-wool-coat-grey"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-herringbone-black-1.jpg?v=1796380329",
+     "name": "545 Herringbone Wool Coat",
+     "price": 280.0,
+     "url": "https://fivefourfive.it/products/545-herringbone-wool-coat-black"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/swar-pin-1.jpg?v=1796380496",
+     "name": "545 Crystal Pin",
+     "price": 45.0,
+     "url": "https://fivefourfive.it/products/545-crystal-pin"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-full-zip-h-grey-1.jpg?v=1796380242",
+     "name": "545 Full Zip Heavy",
+     "price": 165.0,
+     "url": "https://fivefourfive.it/products/545-full-zip-heavy-1"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-full-zip-h-brown-1wRAcju1mAch2JWOPInU93iMrjh4URqRy-1.jpg?v=1796394211",
+     "name": "545 Full Zip Heavy",
+     "price": 165.0,
+     "url": "https://fivefourfive.it/products/545-full-zip-heavy"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-cable-full-zip-brown-1.jpg?v=1796380069",
+     "name": "545 Cable Knit Full Zip",
+     "price": 180.0,
+     "url": "https://fivefourfive.it/products/545-cable-knit-full-zip-1"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-cable-full-zip-white-1.jpg?v=1796380071",
+     "name": "545 Cable Knit Full Zip",
+     "price": 180.0,
+     "url": "https://fivefourfive.it/products/545-cable-knit-full-zip"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-shearling-brown-14YZLzf_RjLGUk2ho0lBgg7H8hhztOffm-1.jpg?v=1796394238",
+     "name": "545 Shearling Jacket",
+     "price": 850.0,
+     "url": "https://fivefourfive.it/products/545-shearling-jacket-1"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-corduroy-01-black-1.jpg?v=1796380068",
+     "name": "545 Mended Corduroy 01",
+     "price": 160.0,
+     "url": "https://fivefourfive.it/products/545-corduroy-pants-copy-1"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-corduroy-01-brown-1.jpg?v=1796380104",
+     "name": "545 Mended Corduroy 01",
+     "price": 160.0,
+     "url": "https://fivefourfive.it/products/545-corduroy-pants-copy"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-corduroy-01-camel-1.jpg?v=1796380122",
+     "name": "545 Mended Corduroy 01",
+     "price": 160.0,
+     "url": "https://fivefourfive.it/products/545-martingala-corduroy-pants-copy"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-scarf-grey-1.jpg?v=1796380399",
+     "name": "545 Premium Wool Scarf",
+     "price": 85.0,
+     "url": "https://fivefourfive.it/products/545-premium-wool-scarf"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-ev-full-zip-red-1.jpg?v=1796380508",
+     "name": "545 Full Zip Jumper",
+     "price": 160.0,
+     "url": "https://fivefourfive.it/products/545-full-zip-jumper"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-denim-01-tartan-1.jpg?v=1796380169",
+     "name": "545 Denim 01",
+     "price": 180.0,
+     "url": "https://fivefourfive.it/products/545-denim-01"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-full-zip-h-sand-1mnwLHjuVgtnNzZUjjt8Xu79MB7HTkZsV-1.jpg?v=1796394205",
+     "name": "545 Full Zip Heavy",
+     "price": 165.0,
+     "url": "https://fivefourfive.it/products/545-full-zip-heavy-2"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-pergamena-ls-red-1.jpg?v=1796378608",
+     "name": "St. Ambroeus Pergamena LS",
+     "price": 70.0,
+     "url": "https://fivefourfive.it/products/st-ambroeus-pergamena-ls"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-medallion-ls-navy-1.jpg?v=1796378564",
+     "name": "St. Ambroeus Medallion LS",
+     "price": 70.0,
+     "url": "https://fivefourfive.it/products/st-ambroeus-medallion-ls-1"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-medallion-ls-black-1.jpg?v=1796378543",
+     "name": "St. Ambroeus Medallion LS",
+     "price": 70.0,
+     "url": "https://fivefourfive.it/products/st-ambroeus-medallion-ls"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-scarf-red-1.jpg?v=1796380412",
+     "name": "545 Premium Wool Scarf",
+     "price": 85.0,
+     "url": "https://fivefourfive.it/products/545-premium-wool-scarf-1"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-car-lighter-case-1.png?v=1796380051",
+     "name": "545 Car Lighter Case",
+     "price": 80.0,
+     "url": "https://fivefourfive.it/products/545-car-lighter-case-brushed-nickel"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-five-brooch-1.jpg?v=1796380141",
+     "name": "545 \"Five\" Brooch",
+     "price": 30.0,
+     "url": "https://fivefourfive.it/products/545-five-pin"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-pergamena-hoodie-black-1.jpg?v=1796378587",
+     "name": "St. Ambroeus Pergamena Hoodie",
+     "price": 130.0,
+     "url": "https://fivefourfive.it/products/st-ambroeus-pergamena-hoodie"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-pergamena-tee-black-1.jpg?v=1796378629",
+     "name": "St. Ambroeus Pergamena Tee",
+     "price": 60.0,
+     "url": "https://fivefourfive.it/products/st-ambroeus-pergamena-tee"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0577/2515/7538/files/fw26-d3-shearling-black-1.jpg?v=1796380456",
+     "name": "545 Shearling Jacket",
+     "price": 850.0,
+     "url": "https://fivefourfive.it/products/545-shearling-jacket"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja FiveFourFive",
+     "url": "https://fivefourfive.it"
+    }
+   ],
+   "status": "confirmado",
+   "time": "17:07"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-10",
-   "droplist": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5",
    "id": "supreme-2026-12-10",
    "image": null,
    "method": "FCFS",
@@ -4623,13 +4833,9 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
-    },
-    {
-     "name": "stupidDOPE",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   {
@@ -4834,7 +5040,7 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
+   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info",
    "id": "palace-2026-12-11",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpalace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
@@ -4853,10 +5059,6 @@
     {
      "name": "Hypebeast",
      "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
    "status": "rumor",
