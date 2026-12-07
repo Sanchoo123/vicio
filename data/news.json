@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "gallerydept",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "2d2d88d31f4e",
+   "image": null,
+   "published": "2026-12-07T12:50+00:00",
+   "quiet": true,
+   "source": "stupidDOPE",
+   "title": "Gallery Dept. x OTW by Vans Authentic 44 Gives Each Sidewall Its Own Story",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNWWFrbmg4VkhrSmFlWHpEYkZUVTFNeG1nQm94QVRxcGJ1MTVjTXVNaktLQ0oyM21XbVpWMndHLUtONk8zbXkySFA0SHFJRzR1X1U2bjdTN2ZkNkhSenloX3J6MzVBbzBfRzgzbHZIS0R3WjZ6bS1GcDNWa1M1dERNUUl0eFZmRF9MT1htZ2JjdmhxbExwdVdLUUh5TDlXYThNbVpVRW5mRng?oc=5"
+  },
+  {
    "brand": "palace",
    "date_in_title": false,
    "droplist": true,
@@ -945,17 +957,6 @@
    "source": "Hypebeast",
    "title": "BAPE® Re-Imagines Its Icons for Winter 2026",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1Kc0dJaDJMOVduV0IteTdXYS11aEh5R3R0d0p6Z00tTXpqemZ0V1Ywd3VxZlJDTkd4UzhNYm8wc29FQnZ1REpJSWQwdmc5VGJEQUo0OGJ1NUg3S2tuZmtISmJaSkh4V0RNZ1h4ZzFON0RFTF9LWk5lajIwb3Q?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "e92f1d2ab519",
-   "image": null,
-   "published": "2026-11-24T06:37+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "BAPE® Re-Imagines Its Icons for Winter 2026",
-   "url": "https://hypebeast.com/2026/11/bape-re-imagines-its-icons-for-winter-2026"
   }
  ]
 }
