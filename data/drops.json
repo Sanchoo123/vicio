@@ -4612,7 +4612,6 @@
   {
    "brand": "supreme",
    "date": "2026-12-10",
-   "droplist": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5",
    "id": "supreme-2026-12-10",
    "image": null,
    "method": "FCFS",
@@ -4623,13 +4622,9 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
-    },
-    {
-     "name": "stupidDOPE",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   {
@@ -4673,7 +4668,7 @@
      "currency": "EUR",
      "image": "https://static.nike.com/a/images/w_1536,c_limit/5c3e5e31-775e-4c7d-b09f-86ecfe6fe18b/air%C2%A0zoom%C2%A0alphafly%C2%A0next-%C2%A04-x-gyakusou-sequoia-and-sail-iz1246-100-%E2%80%93-data-de-lan%C3%A7amento.png",
      "name": "Air Zoom Alphafly Next% 4 x Gyakusou “Sequoia and Sail”",
-     "price": 274.99,
+     "price": 279.99,
      "sku": "IZ1246-100",
      "url": "https://www.nike.com/pt/launch/t/air-zoom-alphafly-next-4-gyakusou-sequoia-and-sail"
     },
@@ -4834,7 +4829,7 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
+   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info",
    "id": "palace-2026-12-11",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpalace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
@@ -4853,10 +4848,6 @@
     {
      "name": "Hypebeast",
      "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
    "status": "rumor",
