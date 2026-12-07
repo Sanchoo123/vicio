@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "1d28519614da",
+   "image": null,
+   "published": "2026-12-07T21:29+00:00",
+   "quiet": true,
+   "source": "Howl.Link",
+   "title": "Supreme Drops (@dropsdotgg) on X",
+   "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9RMHNiZ3RydEhWVGQtNE5PQi1mU25oUDkwd1kzb05XMndkV3VXd1RhQ1o2RXh5MjJVM04w?oc=5"
+  },
+  {
+   "brand": "supreme",
    "date": "2026-12-10",
    "date_in_title": false,
    "droplist": false,
@@ -945,18 +957,6 @@
    "source": "Joe's Daily",
    "title": "Supreme and Dickies Turned Workwear Into a $598 Leather Jacket",
    "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGUnNEVGRya3ZaX3AwbE1fYnF3UC00X0FEX00yc0tjZ1BZdGpwTlJFejc1Wm9Pem03bTBxUDdnNlZiZldBU2VqdXlUNXZYVDdiVzZ0N05OMHhFWlVPc3VubFdyRGV1SVZMZERpcmlZdWFVc1U?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "d9d6b3a11f12",
-   "image": null,
-   "published": "2026-11-24T20:26+00:00",
-   "quiet": true,
-   "source": "Stanisland Magazine",
-   "title": "Supreme x The North Face Cannot Undo Their Latest Collaboration",
-   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91MlJzSG5DWHRpN1o4WW01OHpFaDBEM3c2MmNKeF9ORzJWRlQ4TmY2M2RvX2dUanJMZ18xaFduWmxQWnJKZVpNNUpGc1dNZ283RVl3NEdHbElsRS1tRS1ESkZCQkJJVmd0N013NlhHajM0UQ?oc=5"
   }
  ]
 }

@@ -22,6 +22,7 @@
   "196ec70c38c8",
   "1a409b276599",
   "1cebe634448d",
+  "1d28519614da",
   "1d3c187e469b",
   "1ed0d9c97319",
   "1ee7c6ccb730",
@@ -866,7 +867,7 @@
   },
   "supreme-2026-12-10": {
    "date": "2026-12-10",
-   "droplist": false,
+   "droplist": true,
    "img": true,
    "n": 0,
    "status": "rumor",
