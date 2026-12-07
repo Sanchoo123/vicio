@@ -673,7 +673,7 @@
    "date": "2026-12-12",
    "droplist": false,
    "img": true,
-   "n": 6,
+   "n": 7,
    "status": "confirmado",
    "time": "08:00"
   },
@@ -855,10 +855,10 @@
   },
   "supreme-2026-12-10": {
    "date": "2026-12-10",
-   "droplist": true,
+   "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   "supreme-2026-12-17": {

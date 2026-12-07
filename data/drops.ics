@@ -600,12 +600,9 @@ UID:supreme-2026-12-10@vicio
 DTSTAMP:20261210T000000Z
 DTSTART:20261210T160000Z
 DTEND:20261210T163000Z
-SUMMARY:Supreme · Drop semanal
+SUMMARY:Supreme · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- eu.supreme.com\nstupidDOPE: https://news.google.com/rss/articles/CBMioAFB
- VV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZ
- UVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QW
- JhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5
+ eu.supreme.com
 URL:https://eu.supreme.com
 END:VEVENT
 BEGIN:VEVENT
@@ -647,10 +644,7 @@ DESCRIPTION:Palace Skateboards and Carhartt WIP Reunite for Heavyweight Ho
  laceskateboards.com\nHypebeast Fashion: https://hypebeast.com/2026/12/pal
  ace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info\nHyp
  ebeast: https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-wee
- k-3-drop-release-info\nHypebeast: https://news.google.com/rss/articles/CB
- MijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2I
- wNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3
- UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5
+ k-3-drop-release-info
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT
@@ -658,9 +652,9 @@ UID:nike-2026-12-12-snkrs-0800@vicio
 DTSTAMP:20261212T000000Z
 DTSTART:20261212T080000Z
 DTEND:20261212T083000Z
-SUMMARY:Nike · Air Jordan 10 “Black and Dark Concord” + 3 lançamento
+SUMMARY:Nike · Air Jordan 10 “Black and Dark Concord” + 4 lançamento
  s
-DESCRIPTION:Air Jordan 10 “Black and Dark Concord” + 3 lançamentos\nM
+DESCRIPTION:Air Jordan 10 “Black and Dark Concord” + 4 lançamentos\nM
  étodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launc
  h?s=upcoming
 URL:https://www.nike.com/pt/launch?s=upcoming

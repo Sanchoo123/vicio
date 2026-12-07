@@ -4612,7 +4612,6 @@
   {
    "brand": "supreme",
    "date": "2026-12-10",
-   "droplist": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5",
    "id": "supreme-2026-12-10",
    "image": null,
    "method": "FCFS",
@@ -4623,13 +4622,9 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
-    },
-    {
-     "name": "stupidDOPE",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   {
@@ -4834,7 +4829,7 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
+   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info",
    "id": "palace-2026-12-11",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpalace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
@@ -4853,10 +4848,6 @@
     {
      "name": "Hypebeast",
      "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
    "status": "rumor",
@@ -4868,7 +4859,7 @@
    "id": "nike-2026-12-12-snkrs-0800",
    "image": "https://static.nike.com/a/images/w_1536,c_limit/bb2866ab-611f-4107-b927-02fe696f5251/air-jordan-10-black-and-dark-concord-hj6779-002-%E2%80%93-data-de-lan%C3%A7amento.jpg",
    "method": "SNKRS · FCFS",
-   "name": "Air Jordan 10 “Black and Dark Concord” + 3 lançamentos",
+   "name": "Air Jordan 10 “Black and Dark Concord” + 4 lançamentos",
    "origin": "nike",
    "products": [
     {
@@ -4888,6 +4879,15 @@
      "price": 209.99,
      "sku": "CT8012-900",
      "url": "https://www.nike.com/pt/launch/t/behind-the-design-air-jordan-11-retro-og-space-jam"
+    },
+    {
+     "color": "Verde Apple/Vermelho Varsity/Azul Imperial/Bright Cactus",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/41ee047f-4ea7-4aa3-9ae5-ad2be00bc264/nike%C2%A0sb%C2%A0paul%C2%A0rodriguez%C2%A0zoom%C2%A0air%C2%A0low-x-paisaboys-imperial-blue-and-varsity-red-iu7852-300-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Nike SB Paul Rodriguez Zoom Air Low x Paisaboys “Imperial Blue and Varsity Red”",
+     "price": 109.99,
+     "sku": "IU7852-300",
+     "url": "https://www.nike.com/pt/launch/t/nike-sb-paul-rodriguez-zoom-air-low-paisaboys-imperial-blue-and-varsity-red-1"
     },
     {
      "color": "Preto/Stealth",
