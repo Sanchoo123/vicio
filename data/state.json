@@ -11,6 +11,7 @@
   "0c705e858223",
   "0e2005631b40",
   "10028699bd83",
+  "13b1edaba65f",
   "15b316a4f942",
   "16c93cd8ccbb",
   "1764ac748981",
@@ -157,6 +158,7 @@
   "b38556aea66a",
   "b3cb141ac80d",
   "b490c97af242",
+  "b4dd8734db18",
   "b56530ac9739",
   "b6e8e6cc8ab1",
   "b892e62a0b73",
@@ -864,10 +866,10 @@
   },
   "supreme-2026-12-10": {
    "date": "2026-12-10",
-   "droplist": false,
-   "img": false,
+   "droplist": true,
+   "img": true,
    "n": 0,
-   "status": "previsto",
+   "status": "rumor",
    "time": "16:00"
   },
   "supreme-2026-12-17": {

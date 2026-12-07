@@ -1,6 +1,30 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date": "2026-12-10",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "13b1edaba65f",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fsupreme-winter-2026-tees-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-07T17:00+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "Supreme Winter 2026 Tees Release Info",
+   "url": "https://hypebeast.com/2026/12/supreme-winter-2026-tees-release-info"
+  },
+  {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "b4dd8734db18",
+   "image": null,
+   "published": "2026-12-07T17:00+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Supreme Winter 2026 Tees Release Info",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIdUU3SzYzU0NZcmctenl1RG9ESjNnQ0MxQkRLX2lNakRVc19BS3h3dy1MMGlvX2dvYUI4Y2ctUHZZS3F3Y19fUWQxemVJNzZ5SmpjS2JMM3I2UzkwNlVGd3pWdjJzY0JvSVFMSEEzM0FyNG9jN1E?oc=5"
+  },
+  {
    "brand": "gallerydept",
    "date_in_title": false,
    "droplist": false,
@@ -933,30 +957,6 @@
    "source": "Stanisland Magazine",
    "title": "Supreme x The North Face Cannot Undo Their Latest Collaboration",
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE91MlJzSG5DWHRpN1o4WW01OHpFaDBEM3c2MmNKeF9ORzJWRlQ4TmY2M2RvX2dUanJMZ18xaFduWmxQWnJKZVpNNUpGc1dNZ283RVl3NEdHbElsRS1tRS1ESkZCQkJJVmd0N013NlhHajM0UQ?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "38f84b3481dd",
-   "image": null,
-   "published": "2026-11-24T18:13+00:00",
-   "quiet": true,
-   "source": "House of Heat°",
-   "title": "BAPE US Launches Exclusive Snakeskin Collection on Nov. 27",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4zT0puNnRmTXhIUE5GYlI4WUZmWTkwRGg4QktyLXFoR3p4T2VRVG90ZkN3bTR2ME5CT1kxUUVNRGY2ZFNoWWwyQTZ2d3VScjFreGY0d3VOUHd3Vk1WQkZ4ZDVjZkRXU0swQjZiMzZ2MGVWMHc?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "a28b962f5671",
-   "image": null,
-   "published": "2026-11-24T10:15+00:00",
-   "quiet": true,
-   "source": "Culted",
-   "title": "Palace Skateboards is getting playful with its Holiday 2026 collection",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUpYU0pWb0tnTzRaVFhaZVVQV2xDVUdzN01WQnotTk1zSUV4elN0eFNsdGFpNEx5b3hlam5UVll2VWgzTzRuQlpkZ2FsWmtfMXJkRTlyWWptVUFvT3BVYjd6bXpRSGtadDV0MHJCSFhqLVg4RDZ3RzhlREs3bUhHYUhJWFJRMHY5YUJWeTRYSmpMUWg1SDRHSVFKX2t3c0U?oc=5"
   }
  ]
 }
