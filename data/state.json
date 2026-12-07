@@ -21,6 +21,7 @@
   "196ec70c38c8",
   "1a409b276599",
   "1cebe634448d",
+  "1d3c187e469b",
   "1ed0d9c97319",
   "1ee7c6ccb730",
   "20635b827ca4",
@@ -852,10 +853,10 @@
   },
   "supreme-2026-12-10": {
    "date": "2026-12-10",
-   "droplist": true,
+   "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   "supreme-2026-12-17": {
