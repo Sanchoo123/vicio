@@ -4612,7 +4612,6 @@
   {
    "brand": "supreme",
    "date": "2026-12-10",
-   "droplist": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5",
    "id": "supreme-2026-12-10",
    "image": null,
    "method": "FCFS",
@@ -4623,13 +4622,9 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://eu.supreme.com"
-    },
-    {
-     "name": "stupidDOPE",
-     "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "16:00"
   },
   {
