@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "0eb4832ed8ae",
+   "image": null,
+   "published": "2026-12-08T09:00+00:00",
+   "quiet": true,
+   "source": "Creative Review",
+   "title": "Wayne Rooney recites Shakespeare in Nike x Palace World Cup ad",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdUxPS1BpTGgzeW1xWGJyUl85QUpwdTdOcnpWMHNGYjhCNk00OGs3c0NScDFUeWlsLV9VMDNIbXdvQTBvVzkxa3lRdHpnZ2lWSDFYTlFadnRYTnlmaTdscmZKeEc5Zk4zTnNTZjhKdUxaR0djdTI4clJ4dFFScFVzUEE3djg2Q2NjMDVMemY2cTNrOWU5ZnJxV1BKaDNZakZkLS1JMlpRNkZpMHdYOU9EZjhUOGtTT0E1XzVZTk1TLVRPaXpYQjNZaG13?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-08",
    "date_in_title": false,
@@ -945,18 +957,6 @@
    "source": "El-Balad.com",
    "title": "Boardmasters 2027 adds four-day Main Stage with Chris Stussy",
    "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE12Y3RkM19QYnNfMXBzZHJYYzFubS13eGxGSjNzb1ROSEtMc044cHphTXlBV3Nrb09iYWVfVkFqUURub2tLUlBQSA?oc=5"
-  },
-  {
-   "brand": "gallerydept",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "cec7dbb6751b",
-   "image": null,
-   "published": "2026-11-26T08:00+00:00",
-   "quiet": true,
-   "source": "House of Heat°",
-   "title": "Gallery Dept. & Vans OTW Reunite for an Authentic 44 Dropping in December",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWtVeDdydG5GSi1qZkFmUGo5V2NwY19sWF9aSlZQeTY5VldZXy1UMjMxd2dzR2J1TUQ5NWtWUjVXTnMyX2FjZ1NMMFRlbUk4SlROZmdRbmhVeEhwOEdhNzgtaW15d1VqVFVMSGtLLWV5VHNIZC1oYk5TSHNla21jdUtxSmQwVEU?oc=5"
   }
  ]
 }
