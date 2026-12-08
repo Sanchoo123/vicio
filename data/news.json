@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-20",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "401aafeb14aa",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fextremely-limited-virgil-abloh-archive-nike-air-force-1-low-desert-sand-drops-via-ticket-holder-raffle-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-08T01:37+00:00",
+   "source": "Hypebeast",
+   "title": "Extremely Limited Virgil Abloh Archive x Nike Air Force 1 Low \"Desert Sand\" Drops via Ticket-Holder Raffle",
+   "url": "https://hypebeast.com/2026/12/extremely-limited-virgil-abloh-archive-nike-air-force-1-low-desert-sand-drops-via-ticket-holder-raffle"
+  },
+  {
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
@@ -945,18 +957,6 @@
    "source": "Electronic Groove",
    "title": "Chris Stussy and KETTAMA collab on ‘Don’t Play Around’",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLW1Da2l3ZF9FM3FUXy1EY3VQTzFLZlo5NXNTMW05Tnk2WlpudUFkbE12VUxfNC01NzVKRDNONXVjY2Y5S1Bsbk80MlBKVWNtbDZQNjRDTWhWNFN2R0JFbnJMVWRxbzRoemtnTzdTSGx6OVA0ZDFGSU04bUFZNXN6aXFGNlFySzlZ?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "fcdf3bd5ab60",
-   "image": null,
-   "published": "2026-11-25T15:55+00:00",
-   "quiet": true,
-   "source": "Joe's Daily",
-   "title": "Supreme and Dickies Turned Workwear Into a $598 Leather Jacket",
-   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBGUnNEVGRya3ZaX3AwbE1fYnF3UC00X0FEX00yc0tjZ1BZdGpwTlJFejc1Wm9Pem03bTBxUDdnNlZiZldBU2VqdXlUNXZYVDdiVzZ0N05OMHhFWlVPc3VubFdyRGV1SVZMZERpcmlZdWFVc1U?oc=5"
   }
  ]
 }
