@@ -4821,6 +4821,113 @@
    "time": "17:07"
   },
   {
+   "brand": "bape",
+   "date": "2026-12-08",
+   "id": "bape-2026-12-08",
+   "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001UWM701002_BLK_A_4.jpg?v=1796729786",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001UWM701002_BLK_A_4.jpg?v=1796729786",
+     "name": "BAPE STA TRUNKS",
+     "price": 69.0,
+     "url": "https://eu.bape.com/products/0zxuwm002831r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002TEM301001_BLK_A_8.jpg?v=1796729696",
+     "name": "BABY MILO TEE",
+     "price": 85.0,
+     "url": "https://eu.bape.com/products/0zxtemx00110q"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001TEM303004_BK9_A_5.jpg?v=1796729565",
+     "name": "ABC CAMO COLLEGE TEE KIDS",
+     "price": 45.0,
+     "url": "https://eu.bape.com/products/0zxtek004103q"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001SOM701002_BLK_A_7.jpg?v=1796729371",
+     "name": "BAPE GRAPHIC PATTERN SOCKS",
+     "price": 25.0,
+     "url": "https://eu.bape.com/products/0zxsomx00284r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001HOM701005_BRW_A_5.jpg?v=1796728952",
+     "name": "APE HEAD RUG (L)",
+     "price": 115.0,
+     "url": "https://eu.bape.com/products/0zxbcm005921r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/0MXSFW4580XXRBWX-01.jpg?v=1796728817",
+     "name": "ALL BABY MILO SCARF",
+     "price": 105.0,
+     "url": "https://eu.bape.com/products/0mxsfw4580xxr"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/0MXBGW4552XXRBWX-01.jpg?v=1796728610",
+     "name": "ALL BABY MILO PLUSH DOLL MOBILE PHONE BAG",
+     "price": 59.0,
+     "url": "https://eu.bape.com/products/0mxbgw4552xxr"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/0MXBGW4548XXRBWX-01.jpg?v=1796728521",
+     "name": "MILO ALL FRIENDS SMALL CROSS BAG #3",
+     "price": 99.0,
+     "url": "https://eu.bape.com/products/0mxbgw4548xxr"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/0MXBGW4542XXRBWX-01.jpg?v=1796728375",
+     "name": "BABY MILO FAUX FUR CROSS TOTE BAG",
+     "price": 105.0,
+     "url": "https://eu.bape.com/products/0mxbgw4542xxr"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/0MXACW4774XXRBWX-01_2.jpg?v=1796728210",
+     "name": "BABY LISA PLUSH DOLL KEYCHAIN 10CM",
+     "price": 29.0,
+     "url": "https://eu.bape.com/products/0mxacw4774xxr"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/0MXBGW4522XXRBWX-01.jpg?v=1796728071",
+     "name": "BABY MILO LARGE DAYPACK #4",
+     "price": 99.0,
+     "url": "https://eu.bape.com/products/0mxbgw4522xxr"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja BAPE",
+     "url": "https://eu.bape.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "12:07"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-10",
    "id": "supreme-2026-12-10",
@@ -5044,7 +5151,7 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
+   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info",
    "id": "palace-2026-12-11",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpalace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
@@ -5063,10 +5170,6 @@
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
    "status": "rumor",
