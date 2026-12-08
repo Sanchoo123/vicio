@@ -867,7 +867,7 @@
   },
   "supreme-2026-12-10": {
    "date": "2026-12-10",
-   "droplist": true,
+   "droplist": false,
    "img": true,
    "n": 0,
    "status": "rumor",
