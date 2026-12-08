@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "nike",
+   "date": "2026-12-08",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "a0d32be44fb3",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F08%2Fcactus-plant-flea-market-nike-officially-launch-air-flea-1-three-colorways-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-08T07:05+00:00",
+   "source": "Hypebeast",
+   "title": "Cactus Plant Flea Market and Nike Officially Launch the Air Flea 1 in Three Colorways",
+   "url": "https://hypebeast.com/2026/12/cactus-plant-flea-market-nike-officially-launch-air-flea-1-three-colorways"
+  },
+  {
+   "brand": "nike",
    "date": "2026-12-20",
    "date_in_title": false,
    "droplist": false,
@@ -945,18 +957,6 @@
    "source": "House of Heat°",
    "title": "Gallery Dept. & Vans OTW Reunite for an Authentic 44 Dropping in December",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNeWtVeDdydG5GSi1qZkFmUGo5V2NwY19sWF9aSlZQeTY5VldZXy1UMjMxd2dzR2J1TUQ5NWtWUjVXTnMyX2FjZ1NMMFRlbUk4SlROZmdRbmhVeEhwOEdhNzgtaW15d1VqVFVMSGtLLWV5VHNIZC1oYk5TSHNla21jdUtxSmQwVEU?oc=5"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "37ea281f841c",
-   "image": null,
-   "published": "2026-11-25T19:31+00:00",
-   "quiet": true,
-   "source": "VERSUS - The Future of Football",
-   "title": "Clint Teases Corteiz is Coming to EA Sports FC 27",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeUNLSWRkWDVudHpQZ2E1YTluMUVSc2VYQnBaS002Tk5WUzZNaGE0dFRlempZV0VaTXZKRkJoQjNzZXNneVhsMzU0WEpmQU1jNU9uTDlZWUtuRnNLOEFoeVBEWGNqNHpGdTJZSVdpY1BaYlVRLWF1c0ttc2N6STF2cDhXTnN0NUhiUmNRRzd3?oc=5"
   }
  ]
 }
