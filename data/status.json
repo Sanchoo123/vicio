@@ -35,7 +35,8 @@
    "ok": true
   },
   "Nice Kicks": {
-   "ok": true
+   "msg": "erro: TimeoutError",
+   "ok": false
   },
   "Nike SNKRS Portugal": {
    "ok": true
