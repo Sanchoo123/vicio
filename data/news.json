@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "corteiz",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "8f25591e818d",
+   "image": null,
+   "published": "2026-12-09T15:20+00:00",
+   "quiet": true,
+   "source": "stupidDOPE",
+   "title": "Corteiz’s Nike Shox R419 “Black Widow” Makes 4:19 Part of the Design",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVl2SHdVN2UyNDZRTzdIaUZXYlkyRG5nd2x1UmhTME1hNHdYX1hJeVNVX0lrbW93ckR1NW9HQWdyN1RWZC1FQ29yX05qVnMtZmdXdTI2TzJyb290Tm1xQmtPeUVuZ0RDd0pqMW1VMGtXLWljVWdST3czRHVFOUNseWZFNWN4Nmd4RzZvNDRqaVYzOG5lMnNKLWhqTFI?oc=5"
+  },
+  {
    "brand": "palace",
    "date": "2026-12-11",
    "date_in_title": true,
@@ -948,18 +960,6 @@
    "source": "Hypebeast",
    "title": "The Nike Dunk Low \"Christmas\" Wraps Up in Glossy Pine Green Patent",
    "url": "https://hypebeast.com/2026/11/nike-dunk-low-christmas-2026-jf8010-302-release-info"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-03",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "fb1c2ef3273a",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F27%2Fnike-undercover-gyakusou-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-11-28T06:00+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Jun Takahashi’s UNDERCOVER and Nike Return With a Minimalist GYAKUSOU Capsule",
-   "url": "https://hypebeast.com/2026/11/nike-undercover-gyakusou-collab-release-info"
   }
  ]
 }
