@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-19",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "ee724a43abb0",
+   "image": "https://sneakernews.com/wp-content/uploads/2026/12/nike-air-zoom-flight-98-the-glove-royal-blue-7.jpg",
+   "published": "2026-12-09T20:00+00:00",
+   "source": "Sneaker News",
+   "title": "Where To Buy The Nike Air Zoom Flight ’98 The Glove “Royal Blue”",
+   "url": "https://sneakernews.com/2026/12/09/nike-air-zoom-flight-98-the-glove-royal-blue/"
+  },
+  {
    "brand": "gallerydept",
    "date": "2026-12-10",
    "date_in_title": true,
@@ -949,18 +961,6 @@
    "source": "Sneaker News",
    "title": "Cactus Plant Flea Market’s Nike CPFM Air Flea 1 Pack Releasing At Noon",
    "url": "https://sneakernews.com/2026/11/30/cactus-plant-flea-market-nike-cpfm-flea-1-black-iu5238-001/"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "781a4b3e9ba8",
-   "image": null,
-   "published": "2026-11-30T16:30+00:00",
-   "quiet": true,
-   "source": "Sneaker Bar Detroit",
-   "title": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie Releases December 3rd",
-   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
   }
  ]
 }
