@@ -5027,6 +5027,265 @@
    "time": "18:07"
   },
   {
+   "brand": "represent",
+   "date": "2026-12-09",
+   "id": "represent-2026-12-09",
+   "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Court-Leather-Vintage-White_MLM3544-27_Packshot_01.jpg?v=1796831699",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Court-Leather-Vintage-White_MLM3544-27_Packshot_01.jpg?v=1796831699",
+     "name": "Court Leather - Vintage White",
+     "price": 330.0,
+     "url": "https://representclo.com/products/court-leather-vintage-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Ollie-Car-Coat-Brown_MLM4294-16_Packshot_01.jpg?v=1796831654",
+     "name": "Ollie Car Coat - Brown",
+     "price": 590.0,
+     "url": "https://representclo.com/products/ollie-car-coat-brown"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Cocoon-Skater-Shorts-Jet-Black_MLM4218-01_Packshot_01.jpg?v=1796831605",
+     "name": "Cocoon Skater Short - Jet Black",
+     "price": 220.0,
+     "url": "https://representclo.com/products/cocoon-skater-short-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Logo-Tape-Zip-Through-Hoodie-Stained-Black_MLM101160-04_Packshot_01.jpg?v=1796831512",
+     "name": "Logo Tape Zip Through Hoodie - Stained Black",
+     "price": 205.0,
+     "url": "https://representclo.com/products/logo-tape-zip-through-hoodie-stained-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Grind-Cord-Shirt-Navy_MLM3176-11_Packshot_01.jpg?v=1796831559",
+     "name": "Grind Cord Shirt - Navy",
+     "price": 260.0,
+     "url": "https://representclo.com/products/grind-cord-shirt-navy"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Represent-Hardwear-Cap-Vintage-Navy_XZ-RHRDW48GWP-VN_Packshot_01.jpg?v=1796831498",
+     "name": "Represent Hardwear Cap - Vintage Navy",
+     "price": 130.0,
+     "url": "https://representclo.com/products/represent-hardwear-cap-vintage-navy"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/West-Coast-Sweater-Jet-Black_MLM4283-01_Packshot_01.jpg?v=1796831417",
+     "name": "West Coast Sweater - Jet Black",
+     "price": 290.0,
+     "url": "https://representclo.com/products/west-coast-sweater-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Cocoon-Skater-Short-Grey-Marl_MLM4218-46_Packshot_01.jpg?v=1796831403",
+     "name": "Cocoon Skater Short - Grey Marl",
+     "price": 220.0,
+     "url": "https://representclo.com/products/cocoon-skater-short-grey-marl"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Hustle-Rugby-T-Shirt-Midnight-Navy_MLM3704-11_Packshot_01.jpg?v=1796831299",
+     "name": "Hustle Rugby T-Shirt - Midnight Navy",
+     "price": 245.0,
+     "url": "https://representclo.com/products/hustle-rugby-t-shirt-midnight-navy"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Graffiti-T-Shirt-Forest-Green_MLM3760-39_Packshot_01.jpg?v=1796831349",
+     "name": "Graffiti T-Shirt - Forest Green",
+     "price": 165.0,
+     "url": "https://representclo.com/products/graffiti-t-shirt-forest-green"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Albarn-Shirt-Blue_MLM3866-07_Packshot_01.jpg?v=1796831234",
+     "name": "Albarn Shirt - Blue",
+     "price": 275.0,
+     "url": "https://representclo.com/products/albarn-shirt-blue"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/West-Coast-Sweater-Ecru_MLM4283-26_Packshot_01.jpg?v=1796831180",
+     "name": "West Coast Sweater - Ecru",
+     "price": 290.0,
+     "url": "https://representclo.com/products/west-coast-sweater-ecru"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Polished-Calf-Leather-Loafer-Black_MLM3543-01_Packshot_01.jpg?v=1796831178",
+     "name": "Polished Calf Leather Loafer - Black",
+     "price": 335.0,
+     "url": "https://representclo.com/products/polished-calf-leather-loafer-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Hustle-Rugby-T-Shirt-Washed-Grey_MLM3704-45_Packshot_01.jpg?v=1796831071",
+     "name": "Hustle Rugby T-Shirt - Washed Grey",
+     "price": 245.0,
+     "url": "https://representclo.com/products/hustle-rugby-t-shirt-washed-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Haze-Long-Sleeve-T-Shirt-Brown-Blue-Stripe_MLM3681-10_Packshot_01.jpg?v=1796831118",
+     "name": "Haze Long Sleeve T-Shirt - Brown Blue Stripe",
+     "price": 180.0,
+     "url": "https://representclo.com/products/haze-long-sleeve-t-shirt-brown-blue-stripe"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Hardware-Double-Sleeve-T-Shirt-Vintage-Black_MLM4220-06_Packshot_01.jpg?v=1796831021",
+     "name": "Hardware Double Sleeve T-Shirt - Vintage Black",
+     "price": 190.0,
+     "url": "https://representclo.com/products/hardware-double-sleeve-t-shirt-vintage-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/The-Perfect-Puffer-Black_MLM4264-01_Packshot_01.jpg?v=1796830959",
+     "name": "The Perfect Puffer - Black",
+     "price": 440.0,
+     "url": "https://representclo.com/products/the-perfect-puffer-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Cocoon-Skater-Short-Brown-Marle_MLM4218-16_Packshot_01.jpg?v=1796830869",
+     "name": "Cocoon Skater Short - Brown Marle",
+     "price": 220.0,
+     "url": "https://representclo.com/products/cocoon-skater-short-brown-marle"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Hardware-Hoodie-Vintage-Black_MLM4060-06_Packshot_01.jpg?v=1796830817",
+     "name": "Hardware Hoodie - Vintage Black",
+     "price": 335.0,
+     "url": "https://representclo.com/products/hardware-hoodie-vintage-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Logo-Tape-T-Shirt-Stained-Black_MLM101159-04_Packshot_01.jpg?v=1796830762",
+     "name": "Logo Tape T-Shirt - Stained Black",
+     "price": 110.0,
+     "url": "https://representclo.com/products/logo-tape-t-shirt-stained-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Curve-Cord-Pant-Khaki-Brown_MLM3170-17_Packshot_01.jpg?v=1796830692",
+     "name": "Curve Cord Pant - Khaki Brown",
+     "price": 260.0,
+     "url": "https://representclo.com/products/curve-cord-pant-khaki-brown"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Air-Tech-Pant-Black_MLM3751-01_Packshot_01.jpg?v=1796830740",
+     "name": "Air Tech Pant - Black",
+     "price": 270.0,
+     "url": "https://representclo.com/products/air-tech-pant-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Cali-Black-Brown_MLM114717-0116_Packshot_01.jpg?v=1796841444",
+     "name": "Rep-Cali - Black Brown",
+     "price": 330.0,
+     "url": "https://representclo.com/products/rep-cali-black-brown"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Air-Tech-Jacket-Black_MLM3548-01_Packshot_01.jpg?v=1796830631",
+     "name": "Air Tech Jacket - Black",
+     "price": 440.0,
+     "url": "https://representclo.com/products/air-tech-jacket-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Shred-Sweater-Black_MLM4210-01_Packshot_01.jpg?v=1796830579",
+     "name": "Shred Sweater - Black",
+     "price": 290.0,
+     "url": "https://representclo.com/products/shred-sweater-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Graffiti-Long-Sleeve-T-Shirt-Flat-White_MLM4215-72_Packshot_01.jpg?v=1796830527",
+     "name": "Graffiti Long Sleeve T-Shirt - Flat White",
+     "price": 180.0,
+     "url": "https://representclo.com/products/graffiti-long-sleeve-t-shirt-flat-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Session-Track-Jacket-Navy_MLM3745-1128_Packshot_01.jpg?v=1796830474",
+     "name": "Session Track Jacket - Navy",
+     "price": 275.0,
+     "url": "https://representclo.com/products/session-track-jacket-navy"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Logo-Tape-Hoodie-Stained-Black_MLM101158-04_Packshot_01.jpg?v=1796830419",
+     "name": "Logo Tape Hoodie - Stained Black",
+     "price": 195.0,
+     "url": "https://representclo.com/products/logo-tape-hoodie-stained-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Deck-Polo-Washed-Black_MLM4224-02_Packshot_01.jpg?v=1796830331",
+     "name": "Deck Polo - Washed Black",
+     "price": 180.0,
+     "url": "https://representclo.com/products/deck-polo-washed-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Graffiti-Hoodie-Washed-Blue_MLM3759-07_Packshot_01.jpg?v=1796830268",
+     "name": "Graffiti Hoodie - Washed Blue",
+     "price": 290.0,
+     "url": "https://representclo.com/products/graffiti-hoodie-washed-blue"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Represent",
+     "url": "https://representclo.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "19:07"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-09",
    "id": "supreme-2026-12-09",
@@ -5295,28 +5554,19 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
    "id": "palace-2026-12-11",
    "image": null,
    "method": "FCFS",
-   "name": "Palace x Carhartt WIP Fall/Winter 2026 Collection",
-   "origin": "rss",
+   "name": "Drop semanal",
+   "origin": "pattern",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUzhvVTJJWFdGYnllT0podVE?oc=5"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {
