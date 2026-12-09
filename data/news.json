@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-09",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "09c4891b2775",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F08%2Fdrake-nike-nocta-holiday-2026-marquis-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-09T04:22+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "Nike and Drake’s NOCTA Unveil the Holiday 2026 \"Marquis\" Collection",
+   "url": "https://hypebeast.com/2026/12/drake-nike-nocta-holiday-2026-marquis-collection-release-info"
+  },
+  {
    "brand": "corteiz",
    "date": "2026-12-25",
    "date_in_title": false,
@@ -945,18 +957,6 @@
    "source": "House of Heat°",
    "title": "LISA & BAPE Tease a Pink BABY LISA Collection for Holiday 2026",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBST1pUUEFMT3NJTFhNR1EyV3MtcGVuRUVFa21GOGZMalNDNFMzWWNJOFpJbzRxNlQydGg0RWRqUTYydzhGS184WV8xRUVWaFFydy1wZmpIeXdyUWlHRTRURFlMSF9NS0J0?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date": "2026-11-28",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "46c12d6a1351",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F11%2F26%2Fa-bathing-ape-bape-sta-25th-anniversary-china-exclusives-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-11-27T05:55+00:00",
-   "source": "Hypebeast",
-   "title": "BAPE STA's 25th Anniversary China Exclusive Goes Black With Crackled Silver",
-   "url": "https://hypebeast.com/2026/11/a-bathing-ape-bape-sta-25th-anniversary-china-exclusives-release-info"
   }
  ]
 }
