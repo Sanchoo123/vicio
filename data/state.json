@@ -62,6 +62,7 @@
   "401aafeb14aa",
   "4095223d609c",
   "40a7285462e1",
+  "40e9b2382c3f",
   "4296a51119df",
   "44de463acf17",
   "4514ec291d5c",
@@ -786,10 +787,10 @@
   },
   "palace-2026-12-11": {
    "date": "2026-12-11",
-   "droplist": false,
+   "droplist": true,
    "img": false,
    "n": 0,
-   "status": "previsto",
+   "status": "confirmado",
    "time": "11:00"
   },
   "palace-2026-12-14": {
