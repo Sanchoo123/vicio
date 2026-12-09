@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "gallerydept",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "f5bdc6fd8d16",
+   "image": null,
+   "published": "2026-12-09T21:45+00:00",
+   "quiet": true,
+   "source": "Sole Retriever",
+   "title": "True Hollywood Story: Gallery Department Spills Paint on a Checkered Vans Authentic",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOME1YaThuUnh3QVE3YjdGV1EyTmQ5VWlIcmVSTl9fVU9pODBZYmh5Zm80RTZlVk9UTTlia0tGMGZzSDJxVHl0YnhNdFRJYnB5M002ZUoyQVMxcWpLNFNBcE8yTDBpQk1HWnE3MHI5Y3F3UU56WXB5X1dPTXNLXzVzckZZbEcySng3NTN4dlhzLTl1VDhndm4tUUlxaUktYnZMRml4OC0wb3NPNDg3UklUN2lRWks?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-19",
    "date_in_title": false,
@@ -949,18 +961,6 @@
    "source": "Baker Botts",
    "title": "A Crack in the Door that Cox Communications Slammed Shut: Stussy v. Shein and Platforms Hosting User Content",
    "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ1FQb0hqd2h5a2pBNFZTTktRWUhUdklOMFFZdTBRdW5MT3NiUW5aNTdTai1MZHJhU3VFZjJFYlRWbU41X3k1M0Y2WUZPWVc0V2V1YzBybEhZeWkyZUozRXBFYzBPYktSZTJhTW52Zk5wYkRkUHI2TUl3TkdEVEVNQ3hTX2NJcGRNZUcyN3BhS1BmbnU3MVprMGN6c3RGWGF2X1ZZWUhrNDlkN05KWDg1SnRDQ0hsRjUwWmM3QlhGaGc?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-08",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "fc31e953f1bc",
-   "image": "https://sneakernews.com/wp-content/uploads/2026/11/cactus-plant-flea-market-nike-cpfm-flea-1-black-iu5238-001-officials-6.jpg",
-   "published": "2026-11-30T17:30+00:00",
-   "source": "Sneaker News",
-   "title": "Cactus Plant Flea Market’s Nike CPFM Air Flea 1 Pack Releasing At Noon",
-   "url": "https://sneakernews.com/2026/11/30/cactus-plant-flea-market-nike-cpfm-flea-1-black-iu5238-001/"
   }
  ]
 }
