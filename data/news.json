@@ -181,6 +181,18 @@
   },
   {
    "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "0122f05226dc",
+   "image": null,
+   "published": "2026-12-07T12:19+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Palace Skateboards and Carhartt WIP Reunite for Heavyweight Holiday '26 Capsule",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVJNRFAzUlAtRnBfVmxwR2pBOGZwQmtGaE45UGFXakFNSWlYanVDSl9SLVRtLVNSZF9fTkpNak1mYk1LM3kzb0diRmpEX3BLdzFCN3hPRkZ3UGJpUFhnd1lhUXJoTUdxb1RSUUtSQjV2cS1aSjk2X2FRRmxkem9obkd6a0dVVTdacTVvNV9nU0Q0OEMxNG1HZEVXNkxhZWZNVWI4?oc=5"
+  },
+  {
+   "brand": "palace",
    "date": "2026-12-11",
    "date_in_title": false,
    "droplist": false,
@@ -190,18 +202,6 @@
    "source": "Hypebeast Fashion",
    "title": "Palace Skateboards and Carhartt WIP Reunite for Heavyweight Holiday '26 Capsule",
    "url": "https://hypebeast.com/2026/12/palace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "0122f05226dc",
-   "image": null,
-   "published": "2026-12-07T12:15+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Palace Skateboards and Carhartt WIP Reunite for Heavyweight Holiday '26 Capsule",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVJNRFAzUlAtRnBfVmxwR2pBOGZwQmtGaE45UGFXakFNSWlYanVDSl9SLVRtLVNSZF9fTkpNak1mYk1LM3kzb0diRmpEX3BLdzFCN3hPRkZ3UGJpUFhnd1lhUXJoTUdxb1RSUUtSQjV2cS1aSjk2X2FRRmxkem9obkd6a0dVVTdacTVvNV9nU0Q0OEMxNG1HZEVXNkxhZWZNVWI4?oc=5"
   },
   {
    "brand": "bape",
