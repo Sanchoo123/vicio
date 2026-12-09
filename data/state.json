@@ -14,6 +14,7 @@
   "0eb4832ed8ae",
   "0ecb9ff1a626",
   "10028699bd83",
+  "136aca120e9e",
   "13b1edaba65f",
   "15b316a4f942",
   "16c93cd8ccbb",
@@ -236,6 +237,7 @@
   "fc8ddbc972e7",
   "fcdf3bd5ab60",
   "fd85574edf2a",
+  "fe31556f2544",
   "ff28ff208d9c",
   "ff9117f864e8"
  ],
@@ -766,6 +768,14 @@
    "n": 0,
    "status": "confirmado",
    "time": "11:00"
+  },
+  "palace-2026-12-14": {
+   "date": "2026-12-14",
+   "droplist": false,
+   "img": false,
+   "n": 0,
+   "status": "confirmado",
+   "time": null
   },
   "palace-2026-12-18": {
    "date": "2026-12-18",

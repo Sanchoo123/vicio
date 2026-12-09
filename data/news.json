@@ -1,6 +1,31 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "fe31556f2544",
+   "image": null,
+   "published": "2026-12-09T13:30+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "8 Drops You Don't Want to Miss This Week Supreme",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVEzQmlxSXByMjktb0ZxeVNLcHBZZnFtUlZybTFJTVNqXzZmU1JWai1nZXRqMm5ZU1h3a2FWQW1ManprQmUxVXVmREVka3RrbkpHdkUxd0QzZW5raTNzNk1JT25HRDNRLVpKTk1TQ1dxLWkxMnQxYVp2bUpCVlV1N2I4NDRfT3dwdFZYLTJJbVBWaUdkM1I5dkFtVXc?oc=5"
+  },
+  {
+   "brand": "palace",
+   "date": "2026-12-14",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "136aca120e9e",
+   "image": null,
+   "published": "2026-12-09T13:07+00:00",
+   "quiet": true,
+   "source": "House of Heat°",
+   "title": "Shoe Palace x Disney Present Mickey & Friends Varsity Jacket on Dec. 14",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkMzQXBXV3FjOWZSSnBPcFVqYi15OUE1Y2RJSThzZ0ZXdnBQWjdWV2NYVF90OTNYVzFJSDVZcWVGMTRlTHYwNXNtdF94UlNVVTZBRHVuZGFjNmFMVW5PX0Q3MVNWb3VXVXZZMlozNEFSa0t6VnhPcVE3bGt6QkdaSg?oc=5"
+  },
+  {
    "brand": "corteiz",
    "date": "2026-12-25",
    "date_in_title": true,
@@ -934,30 +959,6 @@
    "source": "The Hype Magazine",
    "title": "palace-bape",
    "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPeHNKYmd4a3NkcVRoVzdON2ZfNnJwZ0phdHRCajNUdW9FLU9UU2YwSkdIU2E1VXJUd1d6ZkgxUVdkRkczM3V1M2VFTmN6VHlYdlpzX1NvSEdaeHh1RDY0MXFtNV9mSHltM3hsNXRwQ3EwTjZheExhbUhzMEZ5Slh1aFVWWjFubUVLWE5BRDNWcE5LTHQ2ZDdwOFJaRkdLMS1UWnJYb3QwbV8yUlF5?oc=5"
-  },
-  {
-   "brand": "gallerydept",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "b6e8e6cc8ab1",
-   "image": null,
-   "published": "2026-11-27T16:35+00:00",
-   "quiet": true,
-   "source": "selecta bisso",
-   "title": "Gallery Dept. x Vans Authentic 44 “Checkerboard”: a release expected in December 2026",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMGt6dUFQRF9kNE5vdW5zMFQ0ZkVoUlJzaTZ0NkVJaTBkMU54eGJ6OUdfUVJ0YXppZUpuNDFEZl9OdUNNYi1IVmhiS0tFaWJ0OVZEU2hGbzlud21mMU1XS3NONjJibW5yS0VXWjhTTW53X21MbWY1XzFuWFhSUTZvRmUxTUVZTDhMZTJ3NWo0ZUNoTGlVYmdwNjEyTG0tVy1SMzJIQ0RaeW9jdjVhYkdwNFFpZkg?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "997c65c5700d",
-   "image": null,
-   "published": "2026-11-27T15:09+00:00",
-   "quiet": true,
-   "source": "The Sole Supplier",
-   "title": "Upcoming Releases from New Balance, Palace x Burberry, Skepta’s New Album and More on Our Radar",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQM01fZXNUT2JFSGZMZVRqSzFQZGwxTXllcHdzaHFuYklydWpGZFZFUXhTU0VtMHlfcl90T2RGN2N1aldrLU5xMllxU2gxeWZJTVRhOTdIbVk1UlJDNDdNcVUyajZNdndCd0Z5X3llbndDcy03a3dfSk5jRG9YMzFlU1B0aU5HMXBfWVRkTHlCT1lUYXUxQmsxeUlNUjdVVTNjLUpUd3RNbw?oc=5"
   }
  ]
 }

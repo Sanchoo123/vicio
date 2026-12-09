@@ -5151,7 +5151,7 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info",
+   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
    "id": "palace-2026-12-11",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpalace-skateboards-holiday-2026-week-3-drop-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
@@ -5166,6 +5166,10 @@
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info"
+    },
+    {
+     "name": "Hypebeast",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
    "status": "confirmado",
@@ -5266,6 +5270,24 @@
     {
      "name": "House of Heat°",
      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdFRpZi1CcHlicFRMUDJ2dENsV2hOT1pOdXZ4LVVRMmxyMmJndGxaeHliSGtIb2stN0xHaEROTmFYZUxkMVU1c0dkc0kxdU1DOElZMGF5dUp5SnJjcVlTSVU5TFlGWGZpNnNGNDNNSWZOR0N4Y0xLVGpQeThfLWc?oc=5"
+    }
+   ],
+   "status": "confirmado",
+   "time": null
+  },
+  {
+   "brand": "palace",
+   "date": "2026-12-14",
+   "id": "palace-2026-12-14",
+   "image": null,
+   "method": "FCFS",
+   "name": "Shoe Palace x Disney Present Mickey & Friends Varsity Jacket on Dec. 14",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "House of Heat°",
+     "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkMzQXBXV3FjOWZSSnBPcFVqYi15OUE1Y2RJSThzZ0ZXdnBQWjdWV2NYVF90OTNYVzFJSDVZcWVGMTRlTHYwNXNtdF94UlNVVTZBRHVuZGFjNmFMVW5PX0Q3MVNWb3VXVXZZMlozNEFSa0t6VnhPcVE3bGt6QkdaSg?oc=5"
     }
    ],
    "status": "confirmado",

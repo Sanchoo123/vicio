@@ -661,7 +661,11 @@ DTEND:20261211T113000Z
 SUMMARY:Palace · Drop semanal
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
  www.palaceskateboards.com\nHypebeast Fashion: https://hypebeast.com/2026/
- 12/palace-skateboards-holiday-2026-week-3-drop-release-info
+ 12/palace-skateboards-holiday-2026-week-3-drop-release-info\nHypebeast: h
+ ttps://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4a
+ HJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXz
+ JVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJ
+ od2pOT1NMcmFqOA?oc=5
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT
@@ -691,6 +695,23 @@ URL:https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdFRpZi1CcHlicFRMU
  DJ2dENsV2hOT1pOdXZ4LVVRMmxyMmJndGxaeHliSGtIb2stN0xHaEROTmFYZUxkMVU1c0dkc0
  kxdU1DOElZMGF5dUp5SnJjcVlTSVU5TFlGWGZpNnNGNDNNSWZOR0N4Y0xLVGpQeThfLWc?oc=
  5
+END:VEVENT
+BEGIN:VEVENT
+UID:palace-2026-12-14@vicio
+DTSTAMP:20261214T000000Z
+DTSTART;VALUE=DATE:20261214
+DTEND;VALUE=DATE:20261215
+SUMMARY:Palace · Shoe Palace x Disney Present Mickey & Friends Varsity Ja
+ cket on Dec. 14
+DESCRIPTION:Shoe Palace x Disney Present Mickey & Friends Varsity Jacket o
+ n Dec. 14\nMétodo: FCFS\nHouse of Heat°: https://news.google.com/rss/ar
+ ticles/CBMigAFBVV95cUxPZkMzQXBXV3FjOWZSSnBPcFVqYi15OUE1Y2RJSThzZ0ZXdnBQWj
+ dWV2NYVF90OTNYVzFJSDVZcWVGMTRlTHYwNXNtdF94UlNVVTZBRHVuZGFjNmFMVW5PX0Q3MVN
+ Wb3VXVXZZMlozNEFSa0t6VnhPcVE3bGt6QkdaSg?oc=5
+URL:https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkMzQXBXV3FjOWZSS
+ nBPcFVqYi15OUE1Y2RJSThzZ0ZXdnBQWjdWV2NYVF90OTNYVzFJSDVZcWVGMTRlTHYwNXNtdF
+ 94UlNVVTZBRHVuZGFjNmFMVW5PX0Q3MVNWb3VXVXZZMlozNEFSa0t6VnhPcVE3bGt6QkdaSg?
+ oc=5
 END:VEVENT
 BEGIN:VEVENT
 UID:nike-2026-12-15-snkrs-0800@vicio
