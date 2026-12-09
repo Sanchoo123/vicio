@@ -42,6 +42,7 @@
   "2c4ad9d04ae9",
   "2cee894df4ed",
   "2d2d88d31f4e",
+  "310c615055da",
   "3277bf99f498",
   "32b253486d5d",
   "32cfaddbc359",
@@ -228,6 +229,7 @@
   "f5c16710fe60",
   "f6957d93f34a",
   "f729ba1138bf",
+  "f7aec1d5e4eb",
   "fa2a5a78c702",
   "fb1c2ef3273a",
   "fc31e953f1bc",
@@ -408,9 +410,9 @@
   "corteiz-2026-12-25": {
    "date": "2026-12-25",
    "droplist": false,
-   "img": true,
+   "img": false,
    "n": 0,
-   "status": "rumor",
+   "status": "confirmado",
    "time": null
   },
   "ementa-2026-11-23": {

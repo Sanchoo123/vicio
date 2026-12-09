@@ -5151,7 +5151,7 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info",
+   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
    "id": "palace-2026-12-11",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpalace-skateboards-holiday-2026-week-3-drop-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
@@ -5166,6 +5166,10 @@
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info"
+    },
+    {
+     "name": "Hypebeast",
+     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
    "status": "confirmado",
@@ -5339,18 +5343,18 @@
    "brand": "corteiz",
    "date": "2026-12-25",
    "id": "corteiz-2026-12-25",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F08%2Fcorteiz-nike-confirm-christmas-day-release-shox-r419-black-widow-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "image": null,
    "method": "FCFS",
-   "name": "Corteiz and Nike Confirm Christmas Day",
+   "name": "Nike and Corteiz to",
    "origin": "rss",
    "products": [],
    "sources": [
     {
-     "name": "Hypebeast",
-     "url": "https://hypebeast.com/2026/12/corteiz-nike-confirm-christmas-day-release-shox-r419-black-widow-release-info"
+     "name": "Wisevoter",
+     "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM2xWVHF2MzcwaFRkeWx0bXpWTEdJaDF4ZHpqcTExODhtMTNYVFBzNDFUVnRuaF9Pam1PcXRMbXJHemhCVDdzaEtVV2FiMzlZSmp0N3V5NnNsS2w5YzJWZ0cyeEFORDFGT05Rd1VBZDhRWF9DamRXZ21IbWhmSERJeG1raGhwbzg?oc=5"
     }
    ],
-   "status": "rumor",
+   "status": "confirmado",
    "time": null
   }
  ]
