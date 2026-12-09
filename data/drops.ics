@@ -665,7 +665,10 @@ DESCRIPTION:Palace Skateboards and Carhartt WIP Reunite for Heavyweight Ho
  laceskateboards.com\nHypebeast Fashion: https://hypebeast.com/2026/12/pal
  ace-skateboards-carhartt-wip-reunite-holiday-26-capsule-release-info\nHyp
  ebeast Fashion: https://hypebeast.com/2026/12/palace-skateboards-holiday-
- 2026-week-3-drop-release-info
+ 2026-week-3-drop-release-info\nHypebeast: https://news.google.com/rss/art
+ icles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDd
+ zb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1
+ VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT
@@ -727,5 +730,17 @@ SUMMARY:Palace · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
  www.palaceskateboards.com
 URL:https://www.palaceskateboards.com
+END:VEVENT
+BEGIN:VEVENT
+UID:corteiz-2026-12-25@vicio
+DTSTAMP:20261225T000000Z
+DTSTART;VALUE=DATE:20261225
+DTEND;VALUE=DATE:20261226
+SUMMARY:Corteiz · Corteiz and Nike Confirm Christmas Day (rumor)
+DESCRIPTION:Corteiz and Nike Confirm Christmas Day\nMétodo: FCFS\nHypebea
+ st: https://hypebeast.com/2026/12/corteiz-nike-confirm-christmas-day-rele
+ ase-shox-r419-black-widow-release-info
+URL:https://hypebeast.com/2026/12/corteiz-nike-confirm-christmas-day-relea
+ se-shox-r419-black-widow-release-info
 END:VEVENT
 END:VCALENDAR

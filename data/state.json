@@ -133,6 +133,7 @@
   "90ee64e7991c",
   "9219817e59be",
   "93646a5dcc1d",
+  "93fb1efd7a4b",
   "9846ff113861",
   "996b5b4a07e0",
   "997c65c5700d",
@@ -161,6 +162,7 @@
   "aea91406233b",
   "afb6595b86b8",
   "b0d7bb9fc03b",
+  "b36f9e815e48",
   "b38556aea66a",
   "b3cb141ac80d",
   "b490c97af242",
@@ -207,6 +209,7 @@
   "df19c7103584",
   "e0aa7ae249ee",
   "e1c01916001f",
+  "e29f2b8f85b5",
   "e392fc5e8f2a",
   "e5188639b556",
   "e92f1d2ab519",
@@ -398,6 +401,14 @@
    "n": 30,
    "status": "confirmado",
    "time": "20:07"
+  },
+  "corteiz-2026-12-25": {
+   "date": "2026-12-25",
+   "droplist": false,
+   "img": true,
+   "n": 0,
+   "status": "rumor",
+   "time": null
   },
   "ementa-2026-11-23": {
    "date": "2026-11-23",

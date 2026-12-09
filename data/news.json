@@ -1,6 +1,30 @@
 {
  "news": [
   {
+   "brand": "corteiz",
+   "date": "2026-12-25",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "b36f9e815e48",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F08%2Fcorteiz-nike-confirm-christmas-day-release-shox-r419-black-widow-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-09T03:00+00:00",
+   "source": "Hypebeast",
+   "title": "Corteiz and Nike Confirm Christmas Day Release for the Shox R419 \"Black Widow\"",
+   "url": "https://hypebeast.com/2026/12/corteiz-nike-confirm-christmas-day-release-shox-r419-black-widow-release-info"
+  },
+  {
+   "brand": "corteiz",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "93fb1efd7a4b",
+   "image": null,
+   "published": "2026-12-09T03:00+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Corteiz and Nike Confirm Christmas Day Release for the Shox R419 \"Black Widow\"",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUU02WHpwd0F6dmMzaFdyLUdCVER4UlJPa3M4bkdlMnNadEZ6YVpxOWFXWVp0c045VDRpVEE0aXFFRlBkTXVhWkFOSmJyVlF6VWlqVnFaSTgteVd3elIxUjVQQ21vMjVOYWpmaEc5ZHBkYzdpczZnVzRWT3NsRUxTelJ3cEtZdU5wMEU2UGJld2Y0bzhwYW9rTHBEa01sWC0xZTBfcHFxY2dDZzA?oc=5"
+  },
+  {
    "brand": "palace",
    "date_in_title": false,
    "droplist": false,
@@ -83,6 +107,18 @@
    "source": "Hypebeast Fashion",
    "title": "Supreme Winter 2026 Tees Release Info",
    "url": "https://hypebeast.com/2026/12/supreme-winter-2026-tees-release-info"
+  },
+  {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "e29f2b8f85b5",
+   "image": null,
+   "published": "2026-12-07T16:15+00:00",
+   "quiet": true,
+   "source": "stupidDOPE",
+   "title": "Palace x Carhartt WIP Holiday ’26 Reinforces Denim and Canvas With Cordura",
+   "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOV1dzZVIzdWRIUWdFSHB3VW03dVQ5SkZHdmRTdERWdTJ0M2hhNldPNzdnMzR4U3cxMDVCdVRtNkNId3FpNUYxYmxwWWRSbjkxYXJZaFlkeU9XSUlnUTE0X3ZITFd0U01YWTV2SzZEQllzQnZVMDRyRHZ5SjJSdVFBeXQxY1JKY3Ric09TcDBOWXFKU1MxNlpBMWpmaURZel82dzVMVkFhUjE?oc=5"
   },
   {
    "brand": "gallerydept",
@@ -921,42 +957,6 @@
    "source": "Hypebeast",
    "title": "BAPE STA's 25th Anniversary China Exclusive Goes Black With Crackled Silver",
    "url": "https://hypebeast.com/2026/11/a-bathing-ape-bape-sta-25th-anniversary-china-exclusives-release-info"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "fd85574edf2a",
-   "image": null,
-   "published": "2026-11-27T05:51+00:00",
-   "quiet": true,
-   "source": "KicksOnFire",
-   "title": "Bape Sta #3 WMNS Beige / Black",
-   "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zY1NhaFdreVlCOE9yNGxGM3ZCemFfR0V0YUNwU1luaERfS0NNU0d2NzFGUWhJSEd2ZlNhRng5VFl1SU4teGRSUGt3cW1WTjBuejRlanhqSnZUdF9YTjZFZ3d1QzZ1Zw?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "dda31b221106",
-   "image": null,
-   "published": "2026-11-26T16:23+00:00",
-   "quiet": true,
-   "source": "Artsy",
-   "title": "Readymade x BAPE 1000% (2018) by BE@RBRICK - For Sale",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5aS3dzal92YmI4MXJHNjBBRGZjdVc4Vks3WVRQTFhJX0E4WmNqMFhBY2xSYkFVRTFSTGJXSWh1MGNlMXJQUUc1aEQzYVZmXzNsVTZ6bDlYQTUyWG5uaDZjbWVGaG1ibWdvYy10MWpnUTlOeFd3WUEzRzA1NXhtODg?oc=5"
-  },
-  {
-   "brand": "stussy",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "67e09eb9070e",
-   "image": null,
-   "published": "2026-11-26T10:36+00:00",
-   "quiet": true,
-   "source": "شبكة تواصل الإخبارية",
-   "title": "Boardmasters 2027 adds four-day Main Stage with Chris Stussy",
-   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KY2k4Q3gyaHItTkR5MzFYRXlqVmRjQURMbWJvQ1NtdE9fdm5uZ3RJcTZDb2JrM3U0WWh3ZDlBMnBDSWQwZm5STzM3YkxZdmVzZ2Q4?oc=5"
   }
  ]
 }
