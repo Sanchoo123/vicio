@@ -4928,6 +4928,105 @@
    "time": "12:07"
   },
   {
+   "brand": "gallerydept",
+   "date": "2026-12-09",
+   "id": "gallerydept-2026-12-09",
+   "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/GD_VENTURA_HOODIE_SWS0038_GREY_FRONT.jpg?v=1796244951",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/GD_VENTURA_HOODIE_SWS0038_GREY_FRONT.jpg?v=1796244951",
+     "name": "GD ISSUED HOODIE",
+     "price": 650.0,
+     "url": "https://gallerydept.com/products/gd-issued-hoodie-grey"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/G_PATCH_SWEATPANT_FLARE_SWT0010_VARIOUS_FRONT.jpg?v=1796232494",
+     "name": "G PATCH SWEATPANT FLARE",
+     "price": 1295.0,
+     "url": "https://gallerydept.com/products/g-patch-sweatpant-flare-various"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/READYDENIMFLARE_DNM0034_BLACK_DETAIL_FRONT.jpg?v=1796086441",
+     "name": "READY DENIM FLARE",
+     "price": 1250.0,
+     "url": "https://gallerydept.com/products/ready-denim-flare-black"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/LONGKENZIESHORT_SHT0016_WOODLANDCAMO_FRONT.jpg?v=1796081881",
+     "name": "LONG KENZIE SHORTS",
+     "price": 1150.0,
+     "url": "https://gallerydept.com/products/long-kenzie-shorts-woodland-camo"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/VENTURA_CARPENTER_PANT_PNT0018_WHITE_FRONT.jpg?v=1796076292",
+     "name": "VENTURA CARPENTER PANT",
+     "price": 1250.0,
+     "url": "https://gallerydept.com/products/ventura-carpenter-pant-white"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/products/07_Front_7166dd27-f3c5-4432-8368-c96e0d71e524.jpg?v=1628380772",
+     "name": "TOXIC LA FLARE",
+     "price": 895.0,
+     "url": "https://gallerydept.com/products/toxic-la-flare-neon-yellow"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/RETOUCHECANVASVEST_OUT0118_OLIVE_FRONT.jpg?v=1796061688",
+     "name": "OUTDOOR VEST",
+     "price": 1450.0,
+     "url": "https://gallerydept.com/products/outdoor-vest-olive"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/REWORKED_ARMY_JACKET_OUT0113_MIXED_CAMO_FRONT2.jpg?v=1796060470",
+     "name": "REVOLT JACKET",
+     "price": 1550.0,
+     "url": "https://gallerydept.com/products/revolt-jacket-mixed-camo"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/DENIMRETOUCHEDENZEL_DNM0021_MULTIINDIGO_FRONT.jpg?v=1796056212",
+     "name": "DENIM RETOUCHE DENZEL",
+     "price": 1650.0,
+     "url": "https://gallerydept.com/products/denim-retouche-denzel-multi-indigo"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/RECONSTRUCTED_TOTE_BAG0009_MULTI_FRONT.jpg?v=1796051027",
+     "name": "BEACHWOOD TOTE",
+     "price": 1395.0,
+     "url": "https://gallerydept.com/products/beachwood-tote-multi"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Gallery Dept.",
+     "url": "https://gallerydept.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "18:07"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-09",
    "id": "supreme-2026-12-09",
@@ -5196,28 +5295,19 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
    "id": "palace-2026-12-11",
    "image": null,
    "method": "FCFS",
-   "name": "Palace x Carhartt WIP Fall/Winter 2026 Collection",
-   "origin": "rss",
+   "name": "Drop semanal",
+   "origin": "pattern",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUzhvVTJJWFdGYnllT0podVE?oc=5"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {
