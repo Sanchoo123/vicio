@@ -1,6 +1,31 @@
 {
  "news": [
   {
+   "brand": "gallerydept",
+   "date": "2026-12-10",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "c4c293e8d2c1",
+   "image": null,
+   "published": "2026-12-09T17:21+00:00",
+   "quiet": true,
+   "source": "House of Heat°",
+   "title": "Gallery Dept.'s \"Checkerboard\" OTW by Vans Authentic 44 Lands Dec. 10",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JX2REZm9VTS1SUVRva1U3WWVnTmpaZFJ5SHpFSmlxQklsc0hrWFpnaVN1T1duVUpzMFVIYWs5dEhYalYyU0w3RVB1VTJreDdEcDdvV1d5Y0xtWGtqYjFZNE9jYW9PSE1XWk1ZWGxLWnBqdHh2ckplWDh3?oc=5"
+  },
+  {
+   "brand": "supreme",
+   "date": "2026-12-09",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "687065892754",
+   "image": null,
+   "published": "2026-12-09T17:02+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "Virgil Abloh’s Pan-African Flag Supreme Box Logo Drops at ‘The Codes’ in NYC",
+   "url": "https://hypebeast.com/2026/12/virgil-abloh-pan-african-flag-supreme-box-logo-the-codes-nyc"
+  },
+  {
    "brand": "corteiz",
    "date_in_title": false,
    "droplist": false,
@@ -936,30 +961,6 @@
    "source": "Sneaker Bar Detroit",
    "title": "Supreme x Virgil Abloh Foundation Pan-African Flag Box Logo Hoodie Releases December 3rd",
    "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxObTVPdVR0Q0Rua21RdFlSRTA1bHltSS1XQWJZY1JtOHhuNmhQbEVMM3FuemZDUzIwVzM3TVhFRS1DRkxoUzBxaGdUWGpqUDNkNnNNbWcybmUwLWt1d2M1cmt1OFZ0SEYxN2JZRVQzVjUwdXctVzRjUkUydDExcDJJVTdmZUJYUQ?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "f729ba1138bf",
-   "image": null,
-   "published": "2026-11-30T08:00+00:00",
-   "quiet": true,
-   "source": "nss magazine",
-   "title": "The new Supreme x The North Face collab",
-   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPc0h0SVBZWjZNV0NoMmNqVnZsb29ZaFN3aXRMM044a2g0akhvLWRtZlNVSm1kejgwMTFvQ0FwXzNCT0xCSHExZElXNFlpUzJyelJkaklsTE55dWFxM043eGpaZVpIXzd6Y0ZpaTZKVXBKVC1GZnZzTEJWa0FNQnE2UUlzWE1qWlgydGc?oc=5"
-  },
-  {
-   "brand": "represent",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "b38556aea66a",
-   "image": null,
-   "published": "2026-11-29T19:21+00:00",
-   "quiet": true,
-   "source": "finally offline",
-   "title": "Wrangler x Represent Collection With J.B. Mauney",
-   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOODhNWlFoQVpuM1pTUWVPczBsa0E5aGN0SWNKOGc2aWJoanZOWTdtZzQwZ0NyMHVFZWhXSWFkcFNOMEVwZTlqYl9QS1g3LWJXM1ltdkZlYTJURFQwVDllcVJDSHVJbTlvYU13VkwxU3BWZFVUdm1ZRDFxZkYwalpCdE01Y2ZrUFhlS29QejVBNXRyTTRGVEh4ZDgtZnR1aDlRZDdkU3NsYlBXcnE1?oc=5"
   }
  ]
 }

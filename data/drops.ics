@@ -616,6 +616,19 @@ DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja BAPE: https://eu.bap
 URL:https://eu.bape.com
 END:VEVENT
 BEGIN:VEVENT
+UID:supreme-2026-12-09@vicio
+DTSTAMP:20261209T000000Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:Supreme · Virgil Abloh’s Pan-African Flag Supreme Box Logo (rum
+ or)
+DESCRIPTION:Virgil Abloh’s Pan-African Flag Supreme Box Logo\nMétodo: F
+ CFS\nHypebeast Fashion: https://hypebeast.com/2026/12/virgil-abloh-pan-af
+ rican-flag-supreme-box-logo-the-codes-nyc
+URL:https://hypebeast.com/2026/12/virgil-abloh-pan-african-flag-supreme-bo
+ x-logo-the-codes-nyc
+END:VEVENT
+BEGIN:VEVENT
 UID:supreme-2026-12-10@vicio
 DTSTAMP:20261210T000000Z
 DTSTART:20261210T160000Z
@@ -631,15 +644,16 @@ UID:gallerydept-2026-12-10@vicio
 DTSTAMP:20261210T000000Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
-SUMMARY:Gallery Dept. · Gallery Dept. x Vans “Checkerboard”
-DESCRIPTION:Gallery Dept. x Vans “Checkerboard”\nMétodo: FCFS\nJustFr
- eshKicks: https://news.google.com/rss/articles/CBMie0FVX3lxTE9yLWhIZTZmcU
- E2cUNfOE80UGhURFlvWTVwTmU5LUhkYWs2SU4zTllwblptUjFXbkJndTV4VWdidm1fZnlmX1J
- 6ckp1LUJ6SWI0Zl9Dczh1NS1CQW1iUVQxTGhIdThrYkREc21Wc0sxaEh5QXVjWW1Ca0t6WQ?o
- c=5
-URL:https://news.google.com/rss/articles/CBMie0FVX3lxTE9yLWhIZTZmcUE2cUNfO
- E80UGhURFlvWTVwTmU5LUhkYWs2SU4zTllwblptUjFXbkJndTV4VWdidm1fZnlmX1J6ckp1LU
- J6SWI0Zl9Dczh1NS1CQW1iUVQxTGhIdThrYkREc21Wc0sxaEh5QXVjWW1Ca0t6WQ?oc=5
+SUMMARY:Gallery Dept. · Gallery Dept.'s "Checkerboard" OTW by Vans Authen
+ tic 44 Lands Dec. 10
+DESCRIPTION:Gallery Dept.'s "Checkerboard" OTW by Vans Authentic 44 Lands 
+ Dec. 10\nMétodo: FCFS\nHouse of Heat°: https://news.google.com/rss/arti
+ cles/CBMiekFVX3lxTE1JX2REZm9VTS1SUVRva1U3WWVnTmpaZFJ5SHpFSmlxQklsc0hrWFpn
+ aVN1T1duVUpzMFVIYWs5dEhYalYyU0w3RVB1VTJreDdEcDdvV1d5Y0xtWGtqYjFZNE9jYW9PS
+ E1XWk1ZWGxLWnBqdHh2ckplWDh3?oc=5
+URL:https://news.google.com/rss/articles/CBMiekFVX3lxTE1JX2REZm9VTS1SUVRva
+ 1U3WWVnTmpaZFJ5SHpFSmlxQklsc0hrWFpnaVN1T1duVUpzMFVIYWs5dEhYalYyU0w3RVB1VT
+ JreDdEcDdvV1d5Y0xtWGtqYjFZNE9jYW9PSE1XWk1ZWGxLWnBqdHh2ckplWDh3?oc=5
 END:VEVENT
 BEGIN:VEVENT
 UID:nike-2026-12-11-snkrs-0800@vicio
@@ -658,9 +672,16 @@ UID:palace-2026-12-11@vicio
 DTSTAMP:20261211T000000Z
 DTSTART:20261211T110000Z
 DTEND:20261211T113000Z
-SUMMARY:Palace · Drop semanal (previsto)
-DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- www.palaceskateboards.com
+SUMMARY:Palace · Palace x Carhartt WIP Fall/Winter 2026 Collection
+DESCRIPTION:Palace x Carhartt WIP Fall/Winter 2026 Collection\nMétodo: FC
+ FS\nRitmo habitual da marca: https://www.palaceskateboards.com\nSneaker B
+ ar Detroit: https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1
+ WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM
+ 3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUz
+ hvVTJJWFdGYnllT0podVE?oc=5\nHypebeast: https://news.google.com/rss/articl
+ es/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1
+ FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1Vjd
+ vZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT

@@ -97,6 +97,7 @@
   "67e09eb9070e",
   "68048930d8fb",
   "68349ebf9e7c",
+  "687065892754",
   "698af0b5d9f1",
   "6a17cd6b93c1",
   "6a8423f13273",
@@ -185,6 +186,7 @@
   "c08b43ac7660",
   "c3d52c311001",
   "c42cf902e5f7",
+  "c4c293e8d2c1",
   "c5589b79a967",
   "c7636d459370",
   "c8605939a2dc",
@@ -774,10 +776,10 @@
   },
   "palace-2026-12-11": {
    "date": "2026-12-11",
-   "droplist": false,
+   "droplist": true,
    "img": false,
    "n": 0,
-   "status": "previsto",
+   "status": "confirmado",
    "time": "11:00"
   },
   "palace-2026-12-14": {
@@ -914,6 +916,14 @@
    "img": false,
    "n": 0,
    "status": "confirmado",
+   "time": null
+  },
+  "supreme-2026-12-09": {
+   "date": "2026-12-09",
+   "droplist": false,
+   "img": false,
+   "n": 0,
+   "status": "rumor",
    "time": null
   },
   "supreme-2026-12-10": {
