@@ -923,18 +923,6 @@
    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5zY1NhaFdreVlCOE9yNGxGM3ZCemFfR0V0YUNwU1luaERfS0NNU0d2NzFGUWhJSEd2ZlNhRng5VFl1SU4teGRSUGt3cW1WTjBuejRlanhqSnZUdF9YTjZFZ3d1QzZ1Zw?oc=5"
   },
   {
-   "brand": "gallerydept",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "3dc3476313fa",
-   "image": null,
-   "published": "2026-11-27T01:34+00:00",
-   "quiet": true,
-   "source": "Sneaker Bar Detroit",
-   "title": "Gallery Dept. x Vans Authentic 44 “Checkerboard” Releases December 2026",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tOXFCYkk5blhjZzJSMW1VZ0tIRC1xSmpYRFc0ZDBDNE8tZ2ZlQ2hrOVBoUEQ3N0xOUnRRYjFPWklyY3prYlVGcmRHX1NzVWp4S2l4dGw5NWJSaWFTWXE1Zk1CTkRxNm42MTVGTWpwUzRJRWlPVl9ReHZpM3JJMTA?oc=5"
-  },
-  {
    "brand": "bape",
    "date_in_title": false,
    "droplist": false,
@@ -957,6 +945,18 @@
    "source": "شبكة تواصل الإخبارية",
    "title": "Boardmasters 2027 adds four-day Main Stage with Chris Stussy",
    "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5KY2k4Q3gyaHItTkR5MzFYRXlqVmRjQURMbWJvQ1NtdE9fdm5uZ3RJcTZDb2JrM3U0WWh3ZDlBMnBDSWQwZm5STzM3YkxZdmVzZ2Q4?oc=5"
+  },
+  {
+   "brand": "gallerydept",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "3dc3476313fa",
+   "image": null,
+   "published": "2026-11-26T08:00+00:00",
+   "quiet": true,
+   "source": "Sneaker Bar Detroit",
+   "title": "Gallery Dept. x Vans Authentic 44 “Checkerboard” Releases December 2026",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE8tOXFCYkk5blhjZzJSMW1VZ0tIRC1xSmpYRFc0ZDBDNE8tZ2ZlQ2hrOVBoUEQ3N0xOUnRRYjFPWklyY3prYlVGcmRHX1NzVWp4S2l4dGw5NWJSaWFTWXE1Zk1CTkRxNm42MTVGTWpwUzRJRWlPVl9ReHZpM3JJMTA?oc=5"
   }
  ]
 }
