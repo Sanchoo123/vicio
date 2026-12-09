@@ -646,11 +646,11 @@ UID:nike-2026-12-11-snkrs-0800@vicio
 DTSTAMP:20261211T000000Z
 DTSTART:20261211T080000Z
 DTEND:20261211T083000Z
-SUMMARY:Nike · Vomero Plus SP x Gyakusou “Black and Natural” + 2 lan
- çamentos
-DESCRIPTION:Vomero Plus SP x Gyakusou “Black and Natural” + 2 lançame
- ntos\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/p
- t/launch?s=upcoming
+SUMMARY:Nike · Jordan x Levi's® “Coleção de vestuário” + 4 lança
+ mentos
+DESCRIPTION:Jordan x Levi's® “Coleção de vestuário” + 4 lançament
+ os\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/
+ launch?s=upcoming
 URL:https://www.nike.com/pt/launch?s=upcoming
 END:VEVENT
 BEGIN:VEVENT
@@ -658,14 +658,9 @@ UID:palace-2026-12-11@vicio
 DTSTAMP:20261211T000000Z
 DTSTART:20261211T110000Z
 DTEND:20261211T113000Z
-SUMMARY:Palace · Drop semanal
+SUMMARY:Palace · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- www.palaceskateboards.com\nHypebeast Fashion: https://hypebeast.com/2026/
- 12/palace-skateboards-holiday-2026-week-3-drop-release-info\nHypebeast: h
- ttps://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4a
- HJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXz
- JVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJ
- od2pOT1NMcmFqOA?oc=5
+ www.palaceskateboards.com
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT
@@ -744,6 +739,19 @@ SUMMARY:Palace · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
  www.palaceskateboards.com
 URL:https://www.palaceskateboards.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nike-2026-12-19-snkrs-0800@vicio
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T080000Z
+DTEND:20261219T083000Z
+SUMMARY:Nike · Nike SB Air Max 95 "Kyle Wilson" “Black and Dutch Green
+ ”
+DESCRIPTION:Nike SB Air Max 95 "Kyle Wilson" “Black and Dutch Green”\n
+ Método: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/laun
+ ch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green
+URL:https://www.nike.com/pt/launch/t/nike-sb-air-max-95-kyle-wilson-black-
+ and-dutch-green
 END:VEVENT
 BEGIN:VEVENT
 UID:corteiz-2026-12-25@vicio

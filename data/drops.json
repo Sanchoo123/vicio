@@ -4971,11 +4971,38 @@
    "brand": "nike",
    "date": "2026-12-11",
    "id": "nike-2026-12-11-snkrs-0800",
-   "image": "https://static.nike.com/a/images/w_1536,c_limit/62cce4cd-c148-42b1-ab09-7f4c1e3b0bae/vomero-plus-sp-x-gyakusou-black-and-natural-ir0121-001-%E2%80%93-data-de-lan%C3%A7amento.png",
+   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/53453368-79f1-41d0-ba68-ebe46761e9b8/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan-x-levi-s%C2%AE-%E2%80%93-data-de-lan%C3%A7amento.jpg",
    "method": "SNKRS · FCFS",
-   "name": "Vomero Plus SP x Gyakusou “Black and Natural” + 2 lançamentos",
+   "name": "Jordan x Levi's® “Coleção de vestuário” + 4 lançamentos",
    "origin": "nike",
    "products": [
+    {
+     "color": "Vermelho Gym/Preto/Pale Ivory/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/53453368-79f1-41d0-ba68-ebe46761e9b8/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan-x-levi-s%C2%AE-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Camisola Jordan x Levi's® para homem",
+     "price": 139.99,
+     "sku": "IM6732-657",
+     "url": "https://www.nike.com/pt/launch/t/jordan-levis-apparel-collection-snkrs"
+    },
+    {
+     "color": "Preto/Preto/Vermelho Gym",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/53453368-79f1-41d0-ba68-ebe46761e9b8/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan-x-levi-s%C2%AE-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Casaco universitário Jordan x Levi's®",
+     "price": 649.99,
+     "sku": "IM6739-010",
+     "url": "https://www.nike.com/pt/launch/t/jordan-levis-apparel-collection-snkrs"
+    },
+    {
+     "color": "Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/23c349de-3e0e-4748-9700-f4ad492b94b9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan-x-levi-s%C2%AE-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "T-shirt de manga curta Jordan x Levi's®",
+     "price": 49.99,
+     "sku": "IM6728-010",
+     "url": "https://www.nike.com/pt/launch/t/jordan-levis-apparel-collection-2-static"
+    },
     {
      "color": "Preto/Caqui Cargo/Light Bone",
      "currency": "EUR",
@@ -5151,9 +5178,8 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
    "id": "palace-2026-12-11",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fpalace-skateboards-holiday-2026-week-3-drop-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "image": null,
    "method": "FCFS",
    "name": "Drop semanal",
    "origin": "pattern",
@@ -5162,17 +5188,9 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Hypebeast Fashion",
-     "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-3-drop-release-info"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {
@@ -5356,6 +5374,34 @@
    ],
    "status": "previsto",
    "time": "11:00"
+  },
+  {
+   "brand": "nike",
+   "date": "2026-12-19",
+   "id": "nike-2026-12-19-snkrs-0800",
+   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/1582a6c3-66ea-43f9-8df0-74115c060bc1/nike%C2%A0sb%C2%A0air%C2%A0max%C2%A095-kyle-wilson-black-and-dutch-green-hf7545-003-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+   "method": "SNKRS · FCFS",
+   "name": "Nike SB Air Max 95 \"Kyle Wilson\" “Black and Dutch Green”",
+   "origin": "nike",
+   "products": [
+    {
+     "color": "Preto/Verde Stadium/Light Lemon Twist/Varsity Maize",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/1582a6c3-66ea-43f9-8df0-74115c060bc1/nike%C2%A0sb%C2%A0air%C2%A0max%C2%A095-kyle-wilson-black-and-dutch-green-hf7545-003-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Nike SB Air Max 95 \"Kyle Wilson\" “Black and Dutch Green”",
+     "price": 199.99,
+     "sku": "HF7545-003",
+     "url": "https://www.nike.com/pt/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nike SNKRS Portugal",
+     "url": "https://www.nike.com/pt/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green"
+    }
+   ],
+   "status": "confirmado",
+   "time": "08:00"
   },
   {
    "brand": "corteiz",

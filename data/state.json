@@ -709,7 +709,7 @@
    "date": "2026-12-11",
    "droplist": false,
    "img": true,
-   "n": 18,
+   "n": 21,
    "status": "confirmado",
    "time": "08:00"
   },
@@ -723,6 +723,14 @@
   },
   "nike-2026-12-15-snkrs-0800": {
    "date": "2026-12-15",
+   "droplist": false,
+   "img": true,
+   "n": 1,
+   "status": "confirmado",
+   "time": "08:00"
+  },
+  "nike-2026-12-19-snkrs-0800": {
+   "date": "2026-12-19",
    "droplist": false,
    "img": true,
    "n": 1,
@@ -763,10 +771,10 @@
   },
   "palace-2026-12-11": {
    "date": "2026-12-11",
-   "droplist": true,
-   "img": true,
+   "droplist": false,
+   "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   "palace-2026-12-14": {
