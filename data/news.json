@@ -62,6 +62,18 @@
   },
   {
    "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "b4dd8734db18",
+   "image": null,
+   "published": "2026-12-07T17:03+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Supreme Winter 2026 Tees Release Info",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIdUU3SzYzU0NZcmctenl1RG9ESjNnQ0MxQkRLX2lNakRVc19BS3h3dy1MMGlvX2dvYUI4Y2ctUHZZS3F3Y19fUWQxemVJNzZ5SmpjS2JMM3I2UzkwNlVGd3pWdjJzY0JvSVFMSEEzM0FyNG9jN1E?oc=5"
+  },
+  {
+   "brand": "supreme",
    "date": "2026-12-10",
    "date_in_title": false,
    "droplist": false,
@@ -71,18 +83,6 @@
    "source": "Hypebeast Fashion",
    "title": "Supreme Winter 2026 Tees Release Info",
    "url": "https://hypebeast.com/2026/12/supreme-winter-2026-tees-release-info"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "b4dd8734db18",
-   "image": null,
-   "published": "2026-12-07T17:00+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Supreme Winter 2026 Tees Release Info",
-   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIdUU3SzYzU0NZcmctenl1RG9ESjNnQ0MxQkRLX2lNakRVc19BS3h3dy1MMGlvX2dvYUI4Y2ctUHZZS3F3Y19fUWQxemVJNzZ5SmpjS2JMM3I2UzkwNlVGd3pWdjJzY0JvSVFMSEEzM0FyNG9jN1E?oc=5"
   },
   {
    "brand": "gallerydept",
@@ -183,24 +183,24 @@
    "brand": "gallerydept",
    "date_in_title": false,
    "droplist": false,
+   "id": "d5bc9ef96d0c",
+   "image": null,
+   "published": "2026-12-07T06:43+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Paint Meets Print on the New GALLERY DEPT. x OTW by Vans Collaboration",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVZoLTJ5U1NrOFg2eWhFTDVrRjY4ZXR1a0ZuNHRRdmQyblZMaXNNQ3VYc09ZcGxDSWpGVmJpOHQ4Y29ZbTJQZ3ZHNFA3MHVJdnFndmNuRk40Z1QzQnYyazJfcTFMSUFUVXFZZVdJRkJPc002VmtVcFcyWWJwMHI2UWpCeXpOUU1INkZ4M0lVTEwwZzhmQmp2WGY4X1IyWXlrRFRFNmdOQ3Ywc3M?oc=5"
+  },
+  {
+   "brand": "gallerydept",
+   "date_in_title": false,
+   "droplist": false,
    "id": "c08b43ac7660",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fgallery-dept-x-otw-by-vans-authentic-44-collab-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "published": "2026-12-07T06:42+00:00",
    "source": "Hypebeast",
    "title": "Paint Meets Print on the New GALLERY DEPT. x OTW by Vans Collaboration",
    "url": "https://hypebeast.com/2026/12/gallery-dept-otw-by-vans-authentic-44-checkerboard-collaboration-release-info"
-  },
-  {
-   "brand": "gallerydept",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "d5bc9ef96d0c",
-   "image": null,
-   "published": "2026-12-07T06:42+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Paint Meets Print on the New GALLERY DEPT. x OTW by Vans Collaboration",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVZoLTJ5U1NrOFg2eWhFTDVrRjY4ZXR1a0ZuNHRRdmQyblZMaXNNQ3VYc09ZcGxDSWpGVmJpOHQ4Y29ZbTJQZ3ZHNFA3MHVJdnFndmNuRk40Z1QzQnYyazJfcTFMSUFUVXFZZVdJRkJPc002VmtVcFcyWWJwMHI2UWpCeXpOUU1INkZ4M0lVTEwwZzhmQmp2WGY4X1IyWXlrRFRFNmdOQ3Ywc3M?oc=5"
   },
   {
    "brand": "supreme",
