@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-19",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "ee724a43abb0",
+   "image": "https://sneakernews.com/wp-content/uploads/2026/12/nike-air-zoom-flight-98-the-glove-royal-blue-7.jpg",
+   "published": "2026-12-10T20:00+00:00",
+   "source": "Sneaker News",
+   "title": "Where To Buy The Nike Air Zoom Flight ’98 The Glove “Royal Blue”",
+   "url": "https://sneakernews.com/2026/12/10/nike-air-zoom-flight-98-the-glove-royal-blue/"
+  },
+  {
    "brand": "stussy",
    "date_in_title": false,
    "droplist": false,
@@ -81,18 +93,6 @@
    "source": "Sole Retriever",
    "title": "True Hollywood Story: Gallery Department Spills Paint on a Checkered Vans Authentic",
    "url": "https://www.soleretriever.com/sneaker-release-dates/vans/vans-authentic/vans-authentic-44-gallery-dept-vn000y30705"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-19",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "ee724a43abb0",
-   "image": "https://sneakernews.com/wp-content/uploads/2026/12/nike-air-zoom-flight-98-the-glove-royal-blue-7.jpg",
-   "published": "2026-12-09T20:00+00:00",
-   "source": "Sneaker News",
-   "title": "Where To Buy The Nike Air Zoom Flight ’98 The Glove “Royal Blue”",
-   "url": "https://sneakernews.com/2026/12/09/nike-air-zoom-flight-98-the-glove-royal-blue/"
   },
   {
    "brand": "gallerydept",
