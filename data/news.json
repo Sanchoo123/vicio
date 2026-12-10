@@ -197,6 +197,18 @@
    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1ZcS1EaGVUZ0lNbkpQMmczYnZZdHlWWVJORjBKUHdreXFXYkd1NGlLazc3ZjJrZjlaeDBwaXI1ZU5pMkZVR0diQ2FOODBROGNlU0JvQjRRa29wMlBjZGhOSUV6QWhhTUdZZGQwZ1hncy1kZw?oc=5"
   },
   {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "89616637daa7",
+   "image": null,
+   "published": "2026-12-09T04:54+00:00",
+   "quiet": true,
+   "source": "Univest",
+   "title": "Supreme Industries Ltd. 52 Week Low Streak and Valuation",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVkpzWnRvaGdFcFVseTVPYWVyLUR4Qk1tSTlNVl8zMTlITDlDRmZIWlUtNkJnX2dfMXVndUZiRzFhQ2dJNUk1VmFfWTA0ck5jS29hbkNyLWhPNG1PMjRLRGM1UTRCX1pZN3RXQk5ZN2k3eUpNNE1fWmNzeHpnT2hXM3dNQUNMcERCeW1RRHhteGpPQkZxX3c?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-09",
    "date_in_title": false,
@@ -210,6 +222,18 @@
   },
   {
    "brand": "corteiz",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "93fb1efd7a4b",
+   "image": null,
+   "published": "2026-12-09T03:04+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Corteiz and Nike Confirm Christmas Day Release for the Shox R419 \"Black Widow\"",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUU02WHpwd0F6dmMzaFdyLUdCVER4UlJPa3M4bkdlMnNadEZ6YVpxOWFXWVp0c045VDRpVEE0aXFFRlBkTXVhWkFOSmJyVlF6VWlqVnFaSTgteVd3elIxUjVQQ21vMjVOYWpmaEc5ZHBkYzdpczZnVzRWT3NsRUxTelJ3cEtZdU5wMEU2UGJld2Y0bzhwYW9rTHBEa01sWC0xZTBfcHFxY2dDZzA?oc=5"
+  },
+  {
+   "brand": "corteiz",
    "date": "2026-12-25",
    "date_in_title": false,
    "droplist": false,
@@ -219,18 +243,6 @@
    "source": "Hypebeast",
    "title": "Corteiz and Nike Confirm Christmas Day Release for the Shox R419 \"Black Widow\"",
    "url": "https://hypebeast.com/2026/12/corteiz-nike-confirm-christmas-day-release-shox-r419-black-widow-release-info"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "93fb1efd7a4b",
-   "image": null,
-   "published": "2026-12-09T03:00+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Corteiz and Nike Confirm Christmas Day Release for the Shox R419 \"Black Widow\"",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUU02WHpwd0F6dmMzaFdyLUdCVER4UlJPa3M4bkdlMnNadEZ6YVpxOWFXWVp0c045VDRpVEE0aXFFRlBkTXVhWkFOSmJyVlF6VWlqVnFaSTgteVd3elIxUjVQQ21vMjVOYWpmaEc5ZHBkYzdpczZnVzRWT3NsRUxTelJ3cEtZdU5wMEU2UGJld2Y0bzhwYW9rTHBEa01sWC0xZTBfcHFxY2dDZzA?oc=5"
   },
   {
    "brand": "palace",
@@ -949,18 +961,6 @@
    "source": "The Sole Supplier",
    "title": "Supreme & The Virgil Abloh Foundation Bring Back the Pan-African Flag Box Logo",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ3pRSHF0WDZ1MXh3TEpMV0NLM3RRa3BrNXR1TTdPbUpJUzFIalVNUmozbTBpMHkyS1JQdWo2Yk1SNHJxa09TYXRKeC1vQWREQlkxNFhNWlM3ODlybU1wMV9IMHdoeUxrQXAyZmFsbzhFTFR5bzR1TkxKTXB4U25DOHd4ZlJLTFZqUUZ5MXBNR3Zkb2NCbjVkUjZqR051Ynhob3JQS0xnRk8zdU9SazFBVA?oc=5"
-  },
-  {
-   "brand": "stussy",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "996b5b4a07e0",
-   "image": null,
-   "published": "2026-12-01T09:03+00:00",
-   "quiet": true,
-   "source": "SNKRDUNK",
-   "title": "Stussy Stock Honolulu Tee \"Pink\"",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBudzQ2MWFMYXV3Q3AwdjdKaDdleTlUMU5ZdDNCUExoS3VJbVNtQ3BwbkFWMHhVQTRTTng3bFlCRTYxQmZoWUQxSnR3T050Mi01eWVxcQ?oc=5"
   }
  ]
 }
