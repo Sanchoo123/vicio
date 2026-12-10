@@ -756,6 +756,14 @@
    "status": "confirmado",
    "time": "08:00"
   },
+  "nike-2026-12-16-snkrs-0800": {
+   "date": "2026-12-16",
+   "droplist": false,
+   "img": true,
+   "n": 1,
+   "status": "confirmado",
+   "time": "08:00"
+  },
   "nike-2026-12-19-snkrs-0800": {
    "date": "2026-12-19",
    "droplist": false,
@@ -798,10 +806,10 @@
   },
   "palace-2026-12-11": {
    "date": "2026-12-11",
-   "droplist": true,
+   "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   "palace-2026-12-14": {
