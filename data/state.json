@@ -95,6 +95,7 @@
   "6205394dab54",
   "62138e137474",
   "62637712dd81",
+  "631a3ed7b130",
   "67e09eb9070e",
   "68048930d8fb",
   "68349ebf9e7c",
@@ -787,10 +788,10 @@
   },
   "palace-2026-12-11": {
    "date": "2026-12-11",
-   "droplist": true,
+   "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   "palace-2026-12-14": {
@@ -948,9 +949,9 @@
   "supreme-2026-12-10": {
    "date": "2026-12-10",
    "droplist": false,
-   "img": true,
+   "img": false,
    "n": 0,
-   "status": "rumor",
+   "status": "previsto",
    "time": "16:00"
   },
   "supreme-2026-12-17": {

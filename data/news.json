@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-10",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "631a3ed7b130",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F09%2Fnike-tekken-king-collection-apparel-footwear-campaign-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-10T02:45+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "Nike and TEKKEN Bring Their In-Game \"King\" Collection to Life",
+   "url": "https://hypebeast.com/2026/12/nike-tekken-king-collection-apparel-footwear-campaign-release-info"
+  },
+  {
    "brand": "gallerydept",
    "date_in_title": false,
    "droplist": false,
@@ -948,19 +960,6 @@
    "source": "Hypebeast",
    "title": "The BAPE STA 25th Anniversary Exhibition Arrives in Shanghai",
    "url": "https://hypebeast.com/2026/12/a-bathing-ape-bape-sta-25-years-of-street-culture-shanghai-exhibition-info"
-  },
-  {
-   "brand": "gallerydept",
-   "date": "2026-12-10",
-   "date_in_title": true,
-   "droplist": false,
-   "id": "16c93cd8ccbb",
-   "image": null,
-   "published": "2026-12-01T01:54+00:00",
-   "quiet": true,
-   "source": "JustFreshKicks",
-   "title": "Gallery Dept. x Vans “Checkerboard” Releases December 10",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9yLWhIZTZmcUE2cUNfOE80UGhURFlvWTVwTmU5LUhkYWs2SU4zTllwblptUjFXbkJndTV4VWdidm1fZnlmX1J6ckp1LUJ6SWI0Zl9Dczh1NS1CQW1iUVQxTGhIdThrYkREc21Wc0sxaEh5QXVjWW1Ca0t6WQ?oc=5"
   }
  ]
 }
