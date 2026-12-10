@@ -5339,6 +5339,257 @@
    "time": "10:07"
   },
   {
+   "brand": "ementa",
+   "date": "2026-12-10",
+   "id": "ementa-2026-12-10",
+   "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/EMENTA_261USS11006_HEARTSS_NAVY_BACK.webp?v=1785497550",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/EMENTA_261USS11006_HEARTSS_NAVY_BACK.webp?v=1785497550",
+     "name": "Heart T-shirt",
+     "price": 65.0,
+     "url": "https://ementasb.com/products/heart-t-shirt"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/EMENTA_243UHO0008100_MBF_HODDIE_BLACK_BACK_ea00fb15-a422-478d-af04-4c8721ae494f.webp?v=1785492570",
+     "name": "MBF Hoodie",
+     "price": 150.0,
+     "url": "https://ementasb.com/products/mbf-hoodie"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Ementa_261UPO02444_Batuca_Knit_Polo_Grey_Black_Front.webp?v=1785491012",
+     "name": "Batuca Knit Polo",
+     "price": 120.0,
+     "url": "https://ementasb.com/products/batuca-knit-polo"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/EMENTA_261USS20003_FRIENDSHIPFIRST_WASHED_SS_BURGUNYWASHED_BACK.webp?v=1785489630",
+     "name": "Friendship First Washed T-shirt",
+     "price": 85.0,
+     "url": "https://ementasb.com/products/friendship-first-washed-t-shirt"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/EMENTA_261USS1303_FRIENDSHIPFIRST_TSHIRT_OFFWHITE_BACK_dcaeb641-5b76-45c0-a9e3-9bc68a5604ef.webp?v=1785489495",
+     "name": "Friendship First T-shirt",
+     "price": 75.0,
+     "url": "https://ementasb.com/products/friendship-first-t-shirt-1"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/EMENTA_251USS0012100_Jobi_Jersey_kit_ss_BLACK_Front_a5e7e2e3-e96d-4eac-8db1-e6ddeb2e014b.webp?v=1785429244",
+     "name": "Jobi Jersey T-shirt",
+     "price": 55.0,
+     "url": "https://ementasb.com/products/jobi-jersey-t-shirt"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/EMENTA_243UHO0003114_IKONSTAMPEMBOSSED_HOODIE_BLACKGREEN_BACK_1b5f2d00-7ed2-412e-940e-448174e07de9.webp?v=1785420947",
+     "name": "Ikon Stamp Embossed Hoodie",
+     "price": 110.0,
+     "url": "https://ementasb.com/products/ikon-stamp-embossed-hoodie-1"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Canudo_Calcoes20_9d1c79aa-2ce4-4543-bf63-c167c01a44de.webp?v=1784796575",
+     "name": "Bebucho Corduroy Shorts",
+     "price": 85.0,
+     "url": "https://ementasb.com/products/bonga-bebucho-cord-shorts"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/EMENTA_243USS0001001_THINKER_TSHIRT_WHITE_BACK.webp?v=1785411857",
+     "name": "Thinker T-shirt",
+     "price": 55.0,
+     "url": "https://ementasb.com/products/thinker-t-shirt"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Pro-CaptureOne39091copy_1b06e145-0b5f-4f7f-a010-c994278882a7.webp?v=1784824063",
+     "name": "Bonga Twill Shorts",
+     "price": 95.0,
+     "url": "https://ementasb.com/products/bonga-twill-shorts"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/meiocorpo_calca_10_d5946d61-c921-4303-870a-3c96b9ea7005.webp?v=1785325368",
+     "name": "Loofa Heart Pants",
+     "price": 150.0,
+     "url": "https://ementasb.com/products/loofa-heart-pants"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/CALCAS56_2e8a535f-0f30-4e45-b2b3-060f101b08f1.webp?v=1785401281",
+     "name": "Bonga Bebucho Jeans",
+     "price": 135.0,
+     "url": "https://ementasb.com/products/bonga-bebucho-jeans"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Ementa_261USS24380_Chunky_Washed_SS_TealWashed_Front.webp?v=1785411032",
+     "name": "Kápodi Washed T-shirt",
+     "price": 60.0,
+     "url": "https://ementasb.com/products/kapodi-washed-t-shirt"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Ementa_261USS06_Thinker_SS_Chocolate_Back.webp?v=1785412445",
+     "name": "Thinker T-shirt",
+     "price": 55.0,
+     "url": "https://ementasb.com/products/thinker-t-shirt-1"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Ementa_241UHO0001310_Ikon_Stamp_Fadeout_Hood_acai_BACK_ca69e082-537f-466d-9bc8-fbcbf69146e0.webp?v=1785410196",
+     "name": "Ikon Stamp Fade Out Hoodie",
+     "price": 130.0,
+     "url": "https://ementasb.com/products/ikon-stamp-fade-out-hoodie-1"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/ementa_ikon_vinci_white_cotton_t-shirt_back_ef83e5f2-1c8d-421e-b645-d6e9b54cb8e1.webp?v=1785403021",
+     "name": "Ikon Vinci T-shirt",
+     "price": 65.0,
+     "url": "https://ementasb.com/products/ikon-vinci-t-shirt"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/CALCAS51_bdfe0bdb-f860-4626-88a1-aff0f90672f2.webp?v=1785340898",
+     "name": "Bonga Patch Pants",
+     "price": 150.0,
+     "url": "https://ementasb.com/products/bonga-patch-pants"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Ementa_Purple_Rain_Washed_SS_AcaiWashed_Front_172b2b19-06f4-4de3-a5ad-3f41f844b78e.webp?v=1785343555",
+     "name": "Purple Rain Washed T-shirt",
+     "price": 65.0,
+     "url": "https://ementasb.com/products/purple-rain-washed-t-shirt"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Ementa_261USS10_Leaf_SS_White_Back_48997846-c608-4c5a-9dce-1eac2f004859.webp?v=1785342292",
+     "name": "Leaf T-shirt",
+     "price": 50.0,
+     "url": "https://ementasb.com/products/leaf-t-shirt"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Laura_Shoot_96.webp?v=1787138297",
+     "name": "Loofa Ikon Flower Jeans",
+     "price": 130.0,
+     "url": "https://ementasb.com/products/loofa-ikon-flower-jeans"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/ementa_ikon_stamp_green_cotton_t-shirt_back_36aad568-b1b2-441d-a3b5-5f3cdab5b22d.webp?v=1785320958",
+     "name": "Ikon Stamp T-shirt",
+     "price": 50.0,
+     "url": "https://ementasb.com/products/ikon-stamp-t-shirt"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Grey_cotton_knit_pants_with_tapered_leg_and_textured_fabric_ab0203c1-7a07-4e14-baec-e37b75a7e770.webp?v=1785248363",
+     "name": "Papoite Knit Pants",
+     "price": 120.0,
+     "url": "https://ementasb.com/products/papoite-knit-pants"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Ementa_Bebucho_Washed_DesertSageWashed_Front_1.webp?v=1785254484",
+     "name": "Bebucho Washed T-shirt",
+     "price": 55.0,
+     "url": "https://ementasb.com/products/bebucho-washed-t-shirt"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/CALCAS2.webp?v=1785157728",
+     "name": "Bonga Bebucho Corduroy Pants",
+     "price": 120.0,
+     "url": "https://ementasb.com/products/bonga-bebucho-cord-pants"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/ementa_bebucho_raw_natural_terracota_cotton_t-shirt_front_c2ddf041-666d-4956-a06c-1dfb11403e9e.webp?v=1785250249",
+     "name": "Bebucho T-shirt",
+     "price": 45.0,
+     "url": "https://ementasb.com/products/bebucho-t-shirt-1"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/ementa_ikon_t-shirt_black_cotton_front_e1042469-0098-4fda-a488-d7fb53848317.webp?v=1785246434",
+     "name": "Ikon T-shirt",
+     "price": 45.0,
+     "url": "https://ementasb.com/products/ikon-t-shirt"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/Laura_Shoot_138.webp?v=1787562916",
+     "name": "Mamoite Suit Pants",
+     "price": 120.0,
+     "url": "https://ementasb.com/products/mamoite-suit-pants"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/CALCAS45_6ee671b6-c621-4408-9ea9-0b6a07a09887.webp?v=1785236444",
+     "name": "Bonga Dots Jacquard Jeans",
+     "price": 160.0,
+     "url": "https://ementasb.com/products/bonga-dots-jackard-jeans"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/1628/6085/files/CALCAS134.webp?v=1776680375",
+     "name": "Bonga Dots Pattern Jeans",
+     "price": 150.0,
+     "url": "https://ementasb.com/products/bonga-dots-pattern-jeans-black-denim"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Ementa",
+     "url": "https://ementasb.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "13:07"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-10",
    "id": "supreme-2026-12-10",
@@ -5585,28 +5836,19 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
    "id": "palace-2026-12-11",
    "image": null,
    "method": "FCFS",
-   "name": "Palace x Carhartt WIP Fall/Winter 2026 Collection",
-   "origin": "rss",
+   "name": "Drop semanal",
+   "origin": "pattern",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUzhvVTJJWFdGYnllT0podVE?oc=5"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {

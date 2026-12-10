@@ -23,7 +23,8 @@
    "ok": true
   },
   "Loja FiveFourFive": {
-   "ok": true
+   "msg": "bloqueado (HTTP 401)",
+   "ok": false
   },
   "Loja Gallery Dept.": {
    "ok": true
