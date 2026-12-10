@@ -745,7 +745,7 @@
    "date": "2026-12-11",
    "droplist": false,
    "img": true,
-   "n": 21,
+   "n": 23,
    "status": "confirmado",
    "time": "08:00"
   },
@@ -815,10 +815,10 @@
   },
   "palace-2026-12-11": {
    "date": "2026-12-11",
-   "droplist": true,
+   "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   "palace-2026-12-14": {
