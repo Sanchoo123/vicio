@@ -5304,6 +5304,41 @@
    "time": null
   },
   {
+   "brand": "fivefourfive",
+   "date": "2026-12-10",
+   "id": "fivefourfive-2026-12-10",
+   "image": null,
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": null,
+     "name": "545 VINYL - PREMIUM EDITION",
+     "price": 250.0,
+     "url": "https://fivefourfive.it/products/545-vinyl-premium-edition"
+    },
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": null,
+     "name": "545 VINYL",
+     "price": 25.0,
+     "url": "https://fivefourfive.it/products/545-vinyl"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja FiveFourFive",
+     "url": "https://fivefourfive.it"
+    }
+   ],
+   "status": "confirmado",
+   "time": "10:07"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-10",
    "id": "supreme-2026-12-10",
@@ -5550,28 +5585,19 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
    "id": "palace-2026-12-11",
    "image": null,
    "method": "FCFS",
-   "name": "Palace x Carhartt WIP Fall/Winter 2026 Collection",
-   "origin": "rss",
+   "name": "Drop semanal",
+   "origin": "pattern",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUzhvVTJJWFdGYnllT0podVE?oc=5"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {

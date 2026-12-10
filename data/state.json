@@ -484,6 +484,14 @@
    "status": "confirmado",
    "time": "17:07"
   },
+  "fivefourfive-2026-12-10": {
+   "date": "2026-12-10",
+   "droplist": false,
+   "img": false,
+   "n": 2,
+   "status": "confirmado",
+   "time": "10:07"
+  },
   "gallerydept-2026-11-13": {
    "date": "2026-11-13",
    "droplist": false,
@@ -790,10 +798,10 @@
   },
   "palace-2026-12-11": {
    "date": "2026-12-11",
-   "droplist": true,
+   "droplist": false,
    "img": false,
    "n": 0,
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   "palace-2026-12-14": {
@@ -2585,6 +2593,8 @@
     10358519365960,
     10363055931720,
     10363055997256,
+    10407844512072,
+    10407845658952,
     10631486079304,
     10714497581384,
     10714560921928,
