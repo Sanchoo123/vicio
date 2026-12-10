@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "nike",
+   "date": "2026-12-19",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "e445e3f41b3c",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F09%2Fstreetsouk-nike-air-force-1-low-collaboration-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-10T07:33+00:00",
+   "source": "Hypebeast",
+   "title": "StreetSouk and Nike Unveil Debut Collaborative Air Force 1 Low",
+   "url": "https://hypebeast.com/2026/12/streetsouk-nike-air-force-1-low-collaboration-release-info"
+  },
+  {
+   "brand": "nike",
    "date": "2026-12-10",
    "date_in_title": false,
    "droplist": false,
@@ -949,18 +961,6 @@
    "source": "SNKRDUNK",
    "title": "Stussy Stock Honolulu Tee \"Pink\"",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBudzQ2MWFMYXV3Q3AwdjdKaDdleTlUMU5ZdDNCUExoS3VJbVNtQ3BwbkFWMHhVQTRTTng3bFlCRTYxQmZoWUQxSnR3T050Mi01eWVxcQ?oc=5"
-  },
-  {
-   "brand": "stussy",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "8199fc5d7b53",
-   "image": null,
-   "published": "2026-12-01T08:00+00:00",
-   "quiet": true,
-   "source": "Complex",
-   "title": "Stüssy and CDG's 12-Piece Capsule to Hit Stores Worldwide This Friday",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRWJ1MGtXZUdOM01Pc2VzU3dwcjlReGgxMXkxZGVnSXVTcXpranVaZW9iZG1CaHBPQzlROG5jcnl2RG9qakcxekJLXzA3dTR5ZlFYaTVRdVg1NUlLTTIzenFMLWZmRW5GYVdCQzkwbzNHNnE5WWNHR1ZlZXRaZG9HXzQ4blU3eHR2ZG91ZnYyUlRkMUVGNmo0R2lEd2o?oc=5"
   }
  ]
 }
