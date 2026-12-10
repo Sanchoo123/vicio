@@ -5585,28 +5585,19 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
    "id": "palace-2026-12-11",
    "image": null,
    "method": "FCFS",
-   "name": "Palace x Carhartt WIP Fall/Winter 2026 Collection",
-   "origin": "rss",
+   "name": "Drop semanal",
+   "origin": "pattern",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUzhvVTJJWFdGYnllT0podVE?oc=5"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {
@@ -5759,11 +5750,29 @@
    "brand": "nike",
    "date": "2026-12-16",
    "id": "nike-2026-12-16-snkrs-0800",
-   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/71ebe52e-83c3-4629-8a13-436e4701d9f7/lil%C2%A0yachty-x-nike%C2%A0us%C2%A0force%C2%A01%C2%A0mid-forever-i-love-atlanta-deep-royal-blue-and-team-scarlet-iw9834-600-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/3bfeef5b-71bd-463d-bc09-0e0568984de2/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike-tech-x-lil-yachty-fleece-%E2%80%93-data-de-lan%C3%A7amento.jpg",
    "method": "SNKRS · FCFS",
-   "name": "Lil Yachty x Nike Us Force 1 Mid \"Forever I Love Atlanta\" “Deep Royal Blue and Team Scarlet”",
+   "name": "Nike Tech x Lil Yachty “Coleção de vestuário de lã cardada” + 1 lançamento",
    "origin": "nike",
    "products": [
+    {
+     "color": "Azul Royal intenso/Vermelho University/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/3bfeef5b-71bd-463d-bc09-0e0568984de2/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike-tech-x-lil-yachty-fleece-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Casaco com fecho completo Nike Tech x Yachty para homem",
+     "price": 199.99,
+     "sku": "IV4375-455",
+     "url": "https://www.nike.com/pt/launch/t/nike-tech-lil-yachty-fleece-apparel-collection-emea"
+    },
+    {
+     "color": "Azul Royal intenso/Vermelho University/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/3bfeef5b-71bd-463d-bc09-0e0568984de2/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike-tech-x-lil-yachty-fleece-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Calções de lã cardada Nike Tech x Lil Yachty para homem",
+     "price": 149.99,
+     "sku": "IV4376-455",
+     "url": "https://www.nike.com/pt/launch/t/nike-tech-lil-yachty-fleece-apparel-collection-emea"
+    },
     {
      "color": "Escarlate Team/Branco/Clear/Azul Royal intenso",
      "currency": "EUR",
@@ -5777,7 +5786,7 @@
    "sources": [
     {
      "name": "Nike SNKRS Portugal",
-     "url": "https://www.nike.com/pt/launch/t/lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-deep-royal-blue-and-team-scarlet"
+     "url": "https://www.nike.com/pt/launch?s=upcoming"
     }
    ],
    "status": "confirmado",

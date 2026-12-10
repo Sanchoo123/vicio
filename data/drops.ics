@@ -701,16 +701,9 @@ UID:palace-2026-12-11@vicio
 DTSTAMP:20261211T000000Z
 DTSTART:20261211T110000Z
 DTEND:20261211T113000Z
-SUMMARY:Palace · Palace x Carhartt WIP Fall/Winter 2026 Collection
-DESCRIPTION:Palace x Carhartt WIP Fall/Winter 2026 Collection\nMétodo: FC
- FS\nRitmo habitual da marca: https://www.palaceskateboards.com\nSneaker B
- ar Detroit: https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1
- WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM
- 3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUz
- hvVTJJWFdGYnllT0podVE?oc=5\nHypebeast: https://news.google.com/rss/articl
- es/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1
- FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1Vjd
- vZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5
+SUMMARY:Palace · Drop semanal (previsto)
+DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
+ www.palaceskateboards.com
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT
@@ -775,14 +768,12 @@ UID:nike-2026-12-16-snkrs-0800@vicio
 DTSTAMP:20261216T000000Z
 DTSTART:20261216T080000Z
 DTEND:20261216T083000Z
-SUMMARY:Nike · Lil Yachty x Nike Us Force 1 Mid "Forever I Love Atlanta" 
- “Deep Royal Blue and Team Scarlet”
-DESCRIPTION:Lil Yachty x Nike Us Force 1 Mid "Forever I Love Atlanta" “D
- eep Royal Blue and Team Scarlet”\nMétodo: SNKRS · FCFS\nNike SNKRS Po
- rtugal: https://www.nike.com/pt/launch/t/lil-yachty-nike-us-force-1-mid-f
- orever-i-love-atlanta-deep-royal-blue-and-team-scarlet
-URL:https://www.nike.com/pt/launch/t/lil-yachty-nike-us-force-1-mid-foreve
- r-i-love-atlanta-deep-royal-blue-and-team-scarlet
+SUMMARY:Nike · Nike Tech x Lil Yachty “Coleção de vestuário de lã c
+ ardada” + 1 lançamento
+DESCRIPTION:Nike Tech x Lil Yachty “Coleção de vestuário de lã carda
+ da” + 1 lançamento\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https
+ ://www.nike.com/pt/launch?s=upcoming
+URL:https://www.nike.com/pt/launch?s=upcoming
 END:VEVENT
 BEGIN:VEVENT
 UID:supreme-2026-12-17@vicio
