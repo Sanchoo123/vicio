@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-12",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "dafeaf840856",
+   "image": "https://sneakernews.com/wp-content/uploads/2026/12/space-jam-jordan-11s-store-list-3.jpg",
+   "published": "2026-12-11T21:00+00:00",
+   "source": "Sneaker News",
+   "title": "Where To Buy The Air Jordan 11 “Space Jam”",
+   "url": "https://sneakernews.com/2026/12/11/space-jam-jordan-11s-store-list/"
+  },
+  {
    "brand": "bape",
    "date": "2026-12-17",
    "date_in_title": true,
@@ -948,18 +960,6 @@
    "source": "PAP Magazine",
    "title": "Stüssy and CDG Reunite",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUDk5VlE2RGxqa0FMUmpURS0xRVFwdzFmUzdJV1BfRkxTTC1HNDJSd09PN3d0RVlIYnZOTDZtYTRQSFdmQWlPZ01DazhCRnYwRlNKTmVfVkloeGxtdXBiVzRYcGNPdm5wVWlrWDBmSi1xT3pOaksydFg5UzZ4SjR3d1RR?oc=5"
-  },
-  {
-   "brand": "stussy",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "a87864f291f9",
-   "image": null,
-   "published": "2026-12-01T21:39+00:00",
-   "quiet": true,
-   "source": "Legal 500",
-   "title": "A Crack In The Door That Cox Communications Slammed Shut: Stussy V. Shein And Platforms Hosting User Content",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVTJFcmJUNmI4RlZuRWRxU3AtT3pyVWpUSlhHeVd1Nkc5d0ozVWJnaFhDUlctbjR0RHVPekF1RFR1N3NLd19Mem95QWlaT0dKanlfbW1DN0MydEhQWTI1WmxpMXVZT0xyTndJTDUxR2o1bWszUVJoQkdlSEJBLWdzZGVEZW5aNE94Ukx4OVdrQWlUQi1CM1BYSFZaekdZS195SE5kcW5vZXZTVEw2Z1Q4RGE3VnFEeFliMGdSeE5KWkdCUkVyWlZBRDcwc1RCWFJ1YTJmX0Zhc1BKM19zdGZJYi1fZ2xmLW1aRTRSaFlybUVtSUplU0pBbXFVeUVCaE12a05sTVBRcnRWSHBK?oc=5"
   }
  ]
 }
