@@ -5610,10 +5610,10 @@
   {
    "brand": "nike",
    "date": "2026-12-11",
-   "id": "nike-2026-12-11-snkrs-0800",
+   "id": "nike-2026-12-11-snkrs-0825",
    "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/53453368-79f1-41d0-ba68-ebe46761e9b8/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan-x-levi-s%C2%AE-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-   "method": "SNKRS · FCFS",
-   "name": "Jordan x Levi's® “Coleção de vestuário” + 5 lançamentos",
+   "method": "NIKE.COM",
+   "name": "Jordan x Levi's® “Coleção de vestuário” + 3 lançamentos",
    "origin": "nike",
    "products": [
     {
@@ -5633,15 +5633,6 @@
      "price": 649.99,
      "sku": "IM6739-010",
      "url": "https://www.nike.com/pt/launch/t/jordan-levis-apparel-collection-snkrs"
-    },
-    {
-     "color": "Preto",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/23c349de-3e0e-4748-9700-f4ad492b94b9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan-x-levi-s%C2%AE-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "T-shirt de manga curta Jordan x Levi's®",
-     "price": 49.99,
-     "sku": "IM6728-010",
-     "url": "https://www.nike.com/pt/launch/t/jordan-levis-apparel-collection-2-static"
     },
     {
      "color": "Preto/Caqui Cargo/Light Bone",
@@ -5804,24 +5795,6 @@
      "price": 129.99,
      "sku": "IO9477-030",
      "url": "https://www.nike.com/pt/launch/t/nike-gyakusou-apparel-collection-static"
-    },
-    {
-     "color": "Preto",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/53659746-0c4f-45eb-a66c-0f257f8262a8/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan-x-levi-s%C2%AE-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "Camisola de manga comprida Jordan x Levi's®",
-     "price": 59.99,
-     "sku": "IM6730-010",
-     "url": "https://www.nike.com/pt/launch/t/jordan-levis-apparel-collection-snkrs-emea"
-    },
-    {
-     "color": "Vermelho Gym",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/53659746-0c4f-45eb-a66c-0f257f8262a8/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-jordan-x-levi-s%C2%AE-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "Hoodie com fecho Jordan x Levi's®",
-     "price": 119.99,
-     "sku": "IM6734-687",
-     "url": "https://www.nike.com/pt/launch/t/jordan-levis-apparel-collection-snkrs-emea"
     }
    ],
    "sources": [
@@ -5831,33 +5804,24 @@
     }
    ],
    "status": "confirmado",
-   "time": "08:00"
+   "time": "08:25"
   },
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
    "id": "palace-2026-12-11",
    "image": null,
    "method": "FCFS",
-   "name": "Palace x Carhartt WIP Fall/Winter 2026 Collection",
-   "origin": "rss",
+   "name": "Drop semanal",
+   "origin": "pattern",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUzhvVTJJWFdGYnllT0podVE?oc=5"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {
@@ -6047,6 +6011,34 @@
     {
      "name": "Nike SNKRS Portugal",
      "url": "https://www.nike.com/pt/launch?s=upcoming"
+    }
+   ],
+   "status": "confirmado",
+   "time": "08:00"
+  },
+  {
+   "brand": "nike",
+   "date": "2026-12-17",
+   "id": "nike-2026-12-17-snkrs-0800",
+   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/f423f9d4-b52a-40a5-a5b7-0eb652e9ea25/air%C2%A0trainer%C2%A0sc%C2%A0low-x-homerun-black-and-white-iv5571-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+   "method": "SNKRS · FCFS",
+   "name": "Air Trainer SC Low x Homerun “Black and White”",
+   "origin": "nike",
+   "products": [
+    {
+     "color": "Preto/Cinzento Base/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/f423f9d4-b52a-40a5-a5b7-0eb652e9ea25/air%C2%A0trainer%C2%A0sc%C2%A0low-x-homerun-black-and-white-iv5571-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Air Trainer SC Low x Homerun “Black and White”",
+     "price": 119.99,
+     "sku": "IV5571-001",
+     "url": "https://www.nike.com/pt/launch/t/air-trainer-sc-low-homerun-black-and-white"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nike SNKRS Portugal",
+     "url": "https://www.nike.com/pt/launch/t/air-trainer-sc-low-homerun-black-and-white"
     }
    ],
    "status": "confirmado",

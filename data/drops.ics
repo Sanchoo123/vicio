@@ -685,15 +685,15 @@ URL:https://news.google.com/rss/articles/CBMiekFVX3lxTE1JX2REZm9VTS1SUVRva
  JreDdEcDdvV1d5Y0xtWGtqYjFZNE9jYW9PSE1XWk1ZWGxLWnBqdHh2ckplWDh3?oc=5
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-11-snkrs-0800@vicio
+UID:nike-2026-12-11-snkrs-0825@vicio
 DTSTAMP:20261211T000000Z
-DTSTART:20261211T080000Z
-DTEND:20261211T083000Z
-SUMMARY:Nike · Jordan x Levi's® “Coleção de vestuário” + 5 lança
+DTSTART:20261211T082500Z
+DTEND:20261211T085500Z
+SUMMARY:Nike · Jordan x Levi's® “Coleção de vestuário” + 3 lança
  mentos
-DESCRIPTION:Jordan x Levi's® “Coleção de vestuário” + 5 lançament
- os\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/
- launch?s=upcoming
+DESCRIPTION:Jordan x Levi's® “Coleção de vestuário” + 3 lançament
+ os\nMétodo: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/launc
+ h?s=upcoming
 URL:https://www.nike.com/pt/launch?s=upcoming
 END:VEVENT
 BEGIN:VEVENT
@@ -701,16 +701,9 @@ UID:palace-2026-12-11@vicio
 DTSTAMP:20261211T000000Z
 DTSTART:20261211T110000Z
 DTEND:20261211T113000Z
-SUMMARY:Palace · Palace x Carhartt WIP Fall/Winter 2026 Collection
-DESCRIPTION:Palace x Carhartt WIP Fall/Winter 2026 Collection\nMétodo: FC
- FS\nRitmo habitual da marca: https://www.palaceskateboards.com\nSneaker B
- ar Detroit: https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1
- WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM
- 3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUz
- hvVTJJWFdGYnllT0podVE?oc=5\nHypebeast: https://news.google.com/rss/articl
- es/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1
- FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1Vjd
- vZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5
+SUMMARY:Palace · Drop semanal (previsto)
+DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
+ www.palaceskateboards.com
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT
@@ -781,6 +774,18 @@ DESCRIPTION:Nike Tech x Lil Yachty “Coleção de vestuário de lã carda
  da” + 1 lançamento\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https
  ://www.nike.com/pt/launch?s=upcoming
 URL:https://www.nike.com/pt/launch?s=upcoming
+END:VEVENT
+BEGIN:VEVENT
+UID:nike-2026-12-17-snkrs-0800@vicio
+DTSTAMP:20261217T000000Z
+DTSTART:20261217T080000Z
+DTEND:20261217T083000Z
+SUMMARY:Nike · Air Trainer SC Low x Homerun “Black and White”
+DESCRIPTION:Air Trainer SC Low x Homerun “Black and White”\nMétodo: S
+ NKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/air-t
+ rainer-sc-low-homerun-black-and-white
+URL:https://www.nike.com/pt/launch/t/air-trainer-sc-low-homerun-black-and-
+ white
 END:VEVENT
 BEGIN:VEVENT
 UID:supreme-2026-12-17@vicio
