@@ -1,6 +1,19 @@
 {
  "news": [
   {
+   "brand": "bape",
+   "date": "2026-12-17",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "a8b6c9d8f16b",
+   "image": null,
+   "published": "2026-12-11T09:40+00:00",
+   "quiet": true,
+   "source": "Wisevoter",
+   "title": "AAPE BY A BATHING APE and emis Launch First Collaboration on December 17",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUliZGxFR1Q2b0hlZk9US2JaNmZMX1NvSXhmUGsyTGdYeDFCUGxNVjhKWmdvZ1o4bGl1S2tlUzlQc09fTWhHem85UUpvWHdjT1lxc0xuQ3RJMFc0b3dQV3VQYlplOEFraGRnRERXT0RRVzFmcURvbXZncmlFQnBHZg?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-19",
    "date_in_title": false,
@@ -529,6 +542,18 @@
    "url": "https://hypebeast.com/2026/12/gallery-dept-otw-by-vans-authentic-44-checkerboard-collaboration-release-info"
   },
   {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "96ae89a226d2",
+   "image": null,
+   "published": "2026-12-07T05:36+00:00",
+   "quiet": true,
+   "source": "ContentGrip",
+   "title": "BAPE unveils Doctor Doom streetwear collection",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYYUQ3eEZ3TjJTWm5TMENkTVM4bjRrT25QcFpINFR0eks0NGtWZ212TVZHck5aMnlNR2Q2ZWlxQnV5OUJrcHVPY1dPTWxrV2I1WEc0anBhanN4MFI4OFh2aVIyN0oweVE?oc=5"
+  },
+  {
    "brand": "supreme",
    "date_in_title": false,
    "droplist": true,
@@ -935,30 +960,6 @@
    "source": "Legal 500",
    "title": "A Crack In The Door That Cox Communications Slammed Shut: Stussy V. Shein And Platforms Hosting User Content",
    "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPVTJFcmJUNmI4RlZuRWRxU3AtT3pyVWpUSlhHeVd1Nkc5d0ozVWJnaFhDUlctbjR0RHVPekF1RFR1N3NLd19Mem95QWlaT0dKanlfbW1DN0MydEhQWTI1WmxpMXVZT0xyTndJTDUxR2o1bWszUVJoQkdlSEJBLWdzZGVEZW5aNE94Ukx4OVdrQWlUQi1CM1BYSFZaekdZS195SE5kcW5vZXZTVEw2Z1Q4RGE3VnFEeFliMGdSeE5KWkdCUkVyWlZBRDcwc1RCWFJ1YTJmX0Zhc1BKM19zdGZJYi1fZ2xmLW1aRTRSaFlybUVtSUplU0pBbXFVeUVCaE12a05sTVBRcnRWSHBK?oc=5"
-  },
-  {
-   "brand": "represent",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "5f6805934814",
-   "image": null,
-   "published": "2026-12-01T19:59+00:00",
-   "quiet": true,
-   "source": "WWD",
-   "title": "Represent x Wrangler",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNczh4UFNUU3dQRUlCbXJNWGxLQ1BYZWtHbnRGeUc4Zklra2RUSDNBUHlVZnhMcmlCN0ZjS2xhSDhIN2xKTnJ3dnpYakxCMHhtblhycUpzT3NnandCb2ZzajVIVXpoVkQ1aVNzbjI5TEhOT1gydmpEWTZrOWtuSUh4UHB6bHFBWGc?oc=5"
-  },
-  {
-   "brand": "gallerydept",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "0c705e858223",
-   "image": null,
-   "published": "2026-12-01T18:40+00:00",
-   "quiet": true,
-   "source": "finally offline",
-   "title": "Gallery Dept. Entanglement 2 Tees at Fashion Is Dead",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQdHlXdWp4VlNiY1hfR3pPMGZJeTNtR1llc1BWQi1ReHFwSGJXcjF1UjZxbU9RS3pzYWhORjl3Zlg3VDlXOHQzT1NIUHJuS2JNSnNOVzdWeXVtRUhYSVFtS1h3X2tSRVgtdDN3ODFqVG82UXdLWDdSbS1Td2NmVFpnYmV3ck96NmVSc2hoYkZUM0dyb1o2bWd5N3k5b1RXUQ?oc=5"
   }
  ]
 }

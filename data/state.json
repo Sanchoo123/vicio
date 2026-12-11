@@ -147,6 +147,7 @@
   "9219817e59be",
   "93646a5dcc1d",
   "93fb1efd7a4b",
+  "96ae89a226d2",
   "9846ff113861",
   "996b5b4a07e0",
   "997c65c5700d",
@@ -169,6 +170,7 @@
   "a599003caaae",
   "a7c0f3055943",
   "a87864f291f9",
+  "a8b6c9d8f16b",
   "aa30b551bdc7",
   "ab37ef9abc0e",
   "abe36c2d8688",
@@ -348,6 +350,14 @@
   },
   "bape-2026-12-12": {
    "date": "2026-12-12",
+   "droplist": false,
+   "img": false,
+   "n": 0,
+   "status": "confirmado",
+   "time": null
+  },
+  "bape-2026-12-17": {
+   "date": "2026-12-17",
    "droplist": false,
    "img": false,
    "n": 0,
@@ -844,10 +854,10 @@
   },
   "palace-2026-12-11": {
    "date": "2026-12-11",
-   "droplist": false,
+   "droplist": true,
    "img": false,
    "n": 0,
-   "status": "previsto",
+   "status": "confirmado",
    "time": "11:00"
   },
   "palace-2026-12-14": {
