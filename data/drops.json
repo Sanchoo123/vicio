@@ -5809,28 +5809,19 @@
   {
    "brand": "palace",
    "date": "2026-12-11",
-   "droplist": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5",
    "id": "palace-2026-12-11",
    "image": null,
    "method": "FCFS",
-   "name": "Palace x Carhartt WIP Fall/Winter 2026 Collection",
-   "origin": "rss",
+   "name": "Drop semanal",
+   "origin": "pattern",
    "products": [],
    "sources": [
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUzhvVTJJWFdGYnllT0podVE?oc=5"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNTlVVUltWTYtSW5ZS1h4aHJNT0NOYkNacV85NEhjWDEweWEwNDdzb1FCS2IwNHhmU3A1MWFFZG8yX0tiTFZnWERjX3VvXzJVRkZTYXdPUlMxSDBSaS1RQXRZTGw1VjdvZmp3UjE1UTktYmFGT29sUTR1cnFkX0s4Tkk3UXJod2pOT1NMcmFqOA?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {
@@ -5964,7 +5955,16 @@
      "color": "Preto/Multicolor",
      "currency": "EUR",
      "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/9c030692-b442-4354-840b-5e6f044ef22a/air%C2%A0force%C2%A01%C2%A0low%C2%A0protro-black-and-venom-green-iv4920-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "Air Force 1 Low Protro “Black and Venom Green”",
+     "name": "Sapatilhas Kobe Air Force 1 Low Júnior",
+     "price": 104.99,
+     "sku": "IW2226-001",
+     "url": "https://www.nike.com/pt/launch/t/air-force-1-low-protro-black-and-venom-green-snkrs"
+    },
+    {
+     "color": "Preto/Multicolor",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/9c030692-b442-4354-840b-5e6f044ef22a/air%C2%A0force%C2%A01%C2%A0low%C2%A0protro-black-and-venom-green-iv4920-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Sapatilhas Nike Air Force 1 Low Protro para homem",
      "price": 149.99,
      "sku": "IV4920-001",
      "url": "https://www.nike.com/pt/launch/t/air-force-1-low-protro-black-and-venom-green-snkrs"
