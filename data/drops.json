@@ -5915,19 +5915,100 @@
    "brand": "bape",
    "date": "2026-12-12",
    "id": "bape-2026-12-12",
-   "image": null,
+   "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001FWM732909_GRA_B.jpg?v=1796660554",
    "method": "FCFS",
-   "name": "BAPE x Avengers: Doomsday Collection",
-   "origin": "rss",
-   "products": [],
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001FWM732909_GRA_B.jpg?v=1796660554",
+     "name": "BAPE X AVENGERS: DOOMSDAY BAPE STA LADIES",
+     "price": 299.0,
+     "url": "https://eu.bape.com/products/0zxshw909912r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001FWM731919_GRA_B_3.jpg?v=1796660313",
+     "name": "BAPE X AVENGERS: DOOMSDAY BAPE STA MENS",
+     "price": 299.0,
+     "url": "https://eu.bape.com/products/0zxshm919911r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002TEM731921_BLK_A_4.jpg?v=1796660203",
+     "name": "BAPE X AVENGERS: DOOMSDAY DR.DOOM BABY MILO TEE #1",
+     "price": 95.0,
+     "url": "https://eu.bape.com/products/0zxtemx92110r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001TEM731924_BLK_A.jpg?v=1796660046",
+     "name": "BAPE X AVENGERS: DOOMSDAY COLLABORATION AVENGERS TEE",
+     "price": 95.0,
+     "url": "https://eu.bape.com/products/0zxtemx92410r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001TEM731919_BLK_A_3.jpg?v=1796659935",
+     "name": "BAPE X AVENGERS: DOOMSDAY DR.DOOM LOGO TEE",
+     "price": 95.0,
+     "url": "https://eu.bape.com/products/0zxtem919101r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001TEM731918_BLK_A_3.jpg?v=1796659794",
+     "name": "BAPE X AVENGERS: DOOMSDAY DR.DOOM COLLEGE TEE",
+     "price": 95.0,
+     "url": "https://eu.bape.com/products/0zxtem918101r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001LTM731905_WHT_A_3.jpg?v=1796659203",
+     "name": "BAPE X AVENGERS: DOOMSDAY DR.DOOM COLLEGE LS TEE",
+     "price": 125.0,
+     "url": "https://eu.bape.com/products/0zxltmx90511r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001WHM701301_BLK_A_2.jpg?v=1796751476",
+     "name": "TYPE 1 BAPEX",
+     "price": 639.0,
+     "url": "https://eu.bape.com/products/0zxwhm301871r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001FWM802325_BLK_B_e71975d4-e197-470d-88be-0dd66ce0a3ba.jpg?v=1796813503",
+     "name": "BAPE STA #8 LADIES",
+     "price": 299.0,
+     "url": "https://eu.bape.com/products/0zxshw325912r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001ZPM801325_GRA_A_2.jpg?v=1796658866",
+     "name": "HEAVY WASHED COLLEGE ZIP HOODIE",
+     "price": 339.0,
+     "url": "https://eu.bape.com/products/0zxswm325151r"
+    }
+   ],
    "sources": [
     {
-     "name": "House of Heat°",
-     "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdFRpZi1CcHlicFRMUDJ2dENsV2hOT1pOdXZ4LVVRMmxyMmJndGxaeHliSGtIb2stN0xHaEROTmFYZUxkMVU1c0dkc0kxdU1DOElZMGF5dUp5SnJjcVlTSVU5TFlGWGZpNnNGNDNNSWZOR0N4Y0xLVGpQeThfLWc?oc=5"
+     "name": "Loja BAPE",
+     "url": "https://eu.bape.com"
     }
    ],
    "status": "confirmado",
-   "time": null
+   "time": "08:07"
   },
   {
    "brand": "palace",

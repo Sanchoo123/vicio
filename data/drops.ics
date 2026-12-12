@@ -730,18 +730,12 @@ END:VEVENT
 BEGIN:VEVENT
 UID:bape-2026-12-12@vicio
 DTSTAMP:20261212T000000Z
-DTSTART;VALUE=DATE:20261212
-DTEND;VALUE=DATE:20261213
-SUMMARY:BAPE · BAPE x Avengers: Doomsday Collection
-DESCRIPTION:BAPE x Avengers: Doomsday Collection\nMétodo: FCFS\nHouse of 
- Heat°: https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdFRpZi1CcHli
- cFRMUDJ2dENsV2hOT1pOdXZ4LVVRMmxyMmJndGxaeHliSGtIb2stN0xHaEROTmFYZUxkMVU1c
- 0dkc0kxdU1DOElZMGF5dUp5SnJjcVlTSVU5TFlGWGZpNnNGNDNNSWZOR0N4Y0xLVGpQeThfLW
- c?oc=5
-URL:https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdFRpZi1CcHlicFRMU
- DJ2dENsV2hOT1pOdXZ4LVVRMmxyMmJndGxaeHliSGtIb2stN0xHaEROTmFYZUxkMVU1c0dkc0
- kxdU1DOElZMGF5dUp5SnJjcVlTSVU5TFlGWGZpNnNGNDNNSWZOR0N4Y0xLVGpQeThfLWc?oc=
- 5
+DTSTART:20261212T080700Z
+DTEND:20261212T083700Z
+SUMMARY:BAPE · Peças novas na loja
+DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja BAPE: https://eu.bap
+ e.com
+URL:https://eu.bape.com
 END:VEVENT
 BEGIN:VEVENT
 UID:palace-2026-12-14@vicio
