@@ -76,6 +76,18 @@
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
+   "id": "5af9ab59afa5",
+   "image": null,
+   "published": "2026-12-10T12:30+00:00",
+   "quiet": true,
+   "source": "The Economic Times",
+   "title": "Supreme Industries - Inox Wind among 6 stocks hitting 52-week low; slipped up to 24% in a month",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYXVoZGFxRi1aaHJ1RmFaY1pScDNSOUpOai1LUERDMmhHRmtqWXVpeVlsMnNsVWxLeE0wdUh6eXdhdDB5d2p2UTkxdmltekJiM2xiQ1E3UVpmekhNZkNkZC1oX3psZ0ozdHh1Zzl1YUh4ZnlsQ0Z4UFpXMndIZk5NNlNHMVNuVUZNVVYweV9UMmtEZ2JLNC10QUNNWkE3amV0Ync1M08xdmFuQnA4aVdlVzhoajBEQUV2WWFjV29mUmUzVHAtQ2dIRUh0SnBlTjlkRjB4UDBkRWVsT1NsTERkTERBUHZ2dEdZa3RCazBFbWlEajkycEE?oc=5"
+  },
+  {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
    "id": "10d6a7aa14bd",
    "image": null,
    "published": "2026-12-10T07:53+00:00",
@@ -947,19 +959,6 @@
    "source": "Hypebeast",
    "title": "Nike's .SWOOSH and Tekken Unveil the Air Max 1 Low Poly \"Combo\" Inspired by King",
    "url": "https://hypebeast.com/2026/12/tekken-nike-air-max-1-low-poly-combo-iw1290-001-official-look-release-info"
-  },
-  {
-   "brand": "stussy",
-   "date": "2026-12-04",
-   "date_in_title": true,
-   "droplist": false,
-   "id": "0485e77fb241",
-   "image": null,
-   "published": "2026-12-02T03:00+00:00",
-   "quiet": true,
-   "source": "finally offline",
-   "title": "Stüssy CDG World Tour Tee Releases December 4",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPZGNGYTl5V2xnSTJTWGtEd1U2eFlaS3k4RDI1M0RPeDRXZ3c1T29IN0t5YXZWMHl0NEVWa2tJQmJfVnBjQjNsWGxxeDduallwS1hHWW40ZEx0eF9Ydm9OVXVtNDNmTW5pUXh5LTFDYjI4UlNDajk2Y2VpR0FoWXNGVllCbWFLeVRwUHRtVg?oc=5"
   }
  ]
 }
