@@ -5818,10 +5818,6 @@
    "products": [],
    "sources": [
     {
-     "name": "Ritmo habitual da marca",
-     "url": "https://www.palaceskateboards.com"
-    },
-    {
      "name": "Sneaker Bar Detroit",
      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUzhvVTJJWFdGYnllT0podVE?oc=5"
     },
@@ -5831,7 +5827,7 @@
     }
    ],
    "status": "confirmado",
-   "time": "11:00"
+   "time": null
   },
   {
    "brand": "nike",
