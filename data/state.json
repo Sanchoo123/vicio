@@ -353,10 +353,10 @@
   "bape-2026-12-12": {
    "date": "2026-12-12",
    "droplist": false,
-   "img": true,
-   "n": 10,
+   "img": false,
+   "n": 0,
    "status": "confirmado",
-   "time": "08:07"
+   "time": null
   },
   "bape-2026-12-17": {
    "date": "2026-12-17",
