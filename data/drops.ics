@@ -716,16 +716,26 @@ URL:https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1WDdJRml3U
  GYnllT0podVE?oc=5
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-12-snkrs-0800@vicio
+UID:nike-2026-12-12-snkrs-0828@vicio
 DTSTAMP:20261212T000000Z
-DTSTART:20261212T080000Z
-DTEND:20261212T083000Z
-SUMMARY:Nike · Air Jordan 10 “Black and Dark Concord” + 4 lançamento
+DTSTART:20261212T082800Z
+DTEND:20261212T085800Z
+SUMMARY:Nike · Air Jordan 10 “Black and Dark Concord” + 3 lançamento
  s
-DESCRIPTION:Air Jordan 10 “Black and Dark Concord” + 4 lançamentos\nM
- étodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launc
- h?s=upcoming
+DESCRIPTION:Air Jordan 10 “Black and Dark Concord” + 3 lançamentos\nM
+ étodo: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/launch?s=u
+ pcoming
 URL:https://www.nike.com/pt/launch?s=upcoming
+END:VEVENT
+BEGIN:VEVENT
+UID:represent-2026-12-12@vicio
+DTSTAMP:20261212T000000Z
+DTSTART:20261212T090700Z
+DTEND:20261212T093700Z
+SUMMARY:Represent · Peças novas na loja
+DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja Represent: https://r
+ epresentclo.com
+URL:https://representclo.com
 END:VEVENT
 BEGIN:VEVENT
 UID:bape-2026-12-12@vicio
