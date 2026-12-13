@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-16",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "1ff04e7360d8",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Flil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-IW9834-600-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-13T06:18+00:00",
+   "source": "Hypebeast",
+   "title": "Lil Yachty and Nike Reunite for the Us Force 1 Mid \"Forever I Love Atlanta\"",
+   "url": "https://hypebeast.com/2026/12/lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-iw9834-600-release-info"
+  },
+  {
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
@@ -945,18 +957,6 @@
    "source": "PAUSE Online",
    "title": "Stüssy x CDG Reunite for Fresh Capsule Collection",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTVdlb0E0blkxQkx5dlNhSFpCS0tGUHRpTDBIR0o0NVpNeFZadHB6QXhVLXpLT1lQTmVSMVh2QWlibDVGQnFKNm5IS05NNVdRWjZKU0R0Z3J2N1hTSUpWLWFtc0RNUUpicXFxSGxvanZrcE1XT0JMbWg1WTdsLUdsYm5jWTdxUGZ2?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-18",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "84b3b73825ed",
-   "image": null,
-   "published": "2026-12-02T07:19+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Nike Re-Create King's Iconic 'Tekken 3' Look With New Apparel Collection",
-   "url": "https://hypebeast.com/2026/12/nike-kings-iconic-tekken-3-look-new-apparel-collection-release-info"
   }
  ]
 }
