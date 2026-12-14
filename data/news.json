@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-26",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "e8b1e0ec5673",
+   "image": "https://sneakernews.com/wp-content/uploads/2026/12/air-jordan-4-bin23-ja3588-200-release-date-6.jpg",
+   "published": "2026-12-14T17:45+00:00",
+   "source": "Sneaker News",
+   "title": "Official Images Of The Air Jordan 4 “Bin23”",
+   "url": "https://sneakernews.com/2026/12/14/air-jordan-4-bin23-release-date-ja3588-200/"
+  },
+  {
    "brand": "palace",
    "date_in_title": false,
    "droplist": false,
@@ -941,18 +953,6 @@
    "source": "Hypebeast Fashion",
    "title": "BAPE Bows Down to Doctor Doom for Its ‘Avengers: Doomsday’ Collection",
    "url": "https://hypebeast.com/2026/12/marvel-studios-avengers-doomsday-a-bathing-ape-bape-collaboration-collection-release-info"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-25",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "18ca3692d23e",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F03%2Fnike-kobe-6-protro-coals-io6261-001-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-04T09:00+00:00",
-   "source": "Hypebeast",
-   "title": "Nike Channels Holiday Coal Traditions on the Kobe 6 Protro \"Coals\"",
-   "url": "https://hypebeast.com/2026/12/nike-kobe-6-protro-coals-io6261-001-release-info"
   }
  ]
 }

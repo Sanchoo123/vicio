@@ -254,6 +254,7 @@
   "e445e3f41b3c",
   "e5188639b556",
   "e5a1451b3600",
+  "e8b1e0ec5673",
   "e92f1d2ab519",
   "e9344b20b569",
   "eaf8c71c0ba9",
@@ -874,6 +875,14 @@
    "status": "confirmado",
    "time": "08:00"
   },
+  "nike-2026-12-29-snkrs-0800": {
+   "date": "2026-12-29",
+   "droplist": false,
+   "img": true,
+   "n": 2,
+   "status": "confirmado",
+   "time": "08:00"
+  },
   "palace-2026-11-13": {
    "date": "2026-11-13",
    "droplist": true,
@@ -924,10 +933,10 @@
   },
   "palace-2026-12-18": {
    "date": "2026-12-18",
-   "droplist": false,
-   "img": false,
+   "droplist": true,
+   "img": true,
    "n": 0,
-   "status": "previsto",
+   "status": "confirmado",
    "time": "11:00"
   },
   "palace-2026-12-19": {

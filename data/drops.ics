@@ -776,18 +776,6 @@ URL:https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkMzQXBXV3FjOWZSS
  oc=5
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-15-snkrs-0800@vicio
-DTSTAMP:20261215T000000Z
-DTSTART:20261215T080000Z
-DTEND:20261215T083000Z
-SUMMARY:Nike · Air Force 1 Low Protro “Black and Venom Green”
-DESCRIPTION:Air Force 1 Low Protro “Black and Venom Green”\nMétodo: S
- NKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/air-f
- orce-1-low-protro-black-and-venom-green-snkrs
-URL:https://www.nike.com/pt/launch/t/air-force-1-low-protro-black-and-veno
- m-green-snkrs
-END:VEVENT
-BEGIN:VEVENT
 UID:nike-2026-12-16-snkrs-0800@vicio
 DTSTAMP:20261216T000000Z
 DTSTART:20261216T080000Z
@@ -852,9 +840,10 @@ UID:palace-2026-12-18@vicio
 DTSTAMP:20261218T000000Z
 DTSTART:20261218T110000Z
 DTEND:20261218T113000Z
-SUMMARY:Palace · Drop semanal (previsto)
+SUMMARY:Palace · Drop semanal
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- www.palaceskateboards.com
+ www.palaceskateboards.com\nHypebeast: https://hypebeast.com/2026/12/palac
+ e-skateboards-holiday-2026-week-4-release-info
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT
@@ -937,6 +926,18 @@ URL:https://news.google.com/rss/articles/CBMihwFBVV95cUxOM2xWVHF2MzcwaFRke
  Wx0bXpWTEdJaDF4ZHpqcTExODhtMTNYVFBzNDFUVnRuaF9Pam1PcXRMbXJHemhCVDdzaEtVV2
  FiMzlZSmp0N3V5NnNsS2w5YzJWZ0cyeEFORDFGT05Rd1VBZDhRWF9DamRXZ21IbWhmSERJeG1
  raGhwbzg?oc=5
+END:VEVENT
+BEGIN:VEVENT
+UID:nike-2026-12-29-snkrs-0800@vicio
+DTSTAMP:20261229T000000Z
+DTSTART:20261229T080000Z
+DTEND:20261229T083000Z
+SUMMARY:Nike · Air Force 1 Low Protro “Black and Venom Green”
+DESCRIPTION:Air Force 1 Low Protro “Black and Venom Green”\nMétodo: S
+ NKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/air-f
+ orce-1-low-protro-black-and-venom-green-snkrs
+URL:https://www.nike.com/pt/launch/t/air-force-1-low-protro-black-and-veno
+ m-green-snkrs
 END:VEVENT
 BEGIN:VEVENT
 UID:supreme-2027-01-18@vicio
