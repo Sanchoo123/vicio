@@ -6286,7 +6286,7 @@
    "id": "nike-2026-12-17-snkrs-0800",
    "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/f423f9d4-b52a-40a5-a5b7-0eb652e9ea25/air%C2%A0trainer%C2%A0sc%C2%A0low-x-homerun-black-and-white-iv5571-001-%E2%80%93-data-de-lan%C3%A7amento.jpg",
    "method": "SNKRS · FCFS",
-   "name": "Air Trainer SC Low x Homerun “Black and White”",
+   "name": "Air Trainer SC Low x Homerun “Black and White” + 1 lançamento",
    "origin": "nike",
    "products": [
     {
@@ -6297,12 +6297,30 @@
      "price": 119.99,
      "sku": "IV5571-001",
      "url": "https://www.nike.com/pt/launch/t/air-trainer-sc-low-homerun-black-and-white"
+    },
+    {
+     "color": "Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/0bd08411-291e-4ce1-a473-e82df98df5a6/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0x%C2%A0homerun-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Calças desportivas de lã cardada Nike x Homerun para homem",
+     "price": 119.99,
+     "sku": "JA0233-010",
+     "url": "https://www.nike.com/pt/launch/t/nike-homerun-apparel-collection-static-emea"
+    },
+    {
+     "color": "Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/0bd08411-291e-4ce1-a473-e82df98df5a6/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0x%C2%A0homerun-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Hoodie de lã cardada Nike x Homerun para homem",
+     "price": 139.99,
+     "sku": "JA0232-010",
+     "url": "https://www.nike.com/pt/launch/t/nike-homerun-apparel-collection-static-emea"
     }
    ],
    "sources": [
     {
      "name": "Nike SNKRS Portugal",
-     "url": "https://www.nike.com/pt/launch/t/air-trainer-sc-low-homerun-black-and-white"
+     "url": "https://www.nike.com/pt/launch?s=upcoming"
     }
    ],
    "status": "confirmado",
@@ -6343,6 +6361,70 @@
    ],
    "status": "confirmado",
    "time": null
+  },
+  {
+   "brand": "nike",
+   "date": "2026-12-18",
+   "id": "nike-2026-12-18-snkrs-0800",
+   "image": "https://static.nike.com/a/images/w_1536,c_limit/99d249a5-d6f1-4f6d-bc52-471e169d6211/nike-x-tekken-king-collection-%E2%80%93-data-de-lan%C3%A7amento.png",
+   "method": "SNKRS · FCFS",
+   "name": "Nike x Tekken “King Collection”",
+   "origin": "nike",
+   "products": [
+    {
+     "color": "Mystic Navy/Preto/Vermelho Chile",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/99d249a5-d6f1-4f6d-bc52-471e169d6211/nike-x-tekken-king-collection-%E2%80%93-data-de-lan%C3%A7amento.png",
+     "name": "Calças entrançadas Nike x Tekken para homem",
+     "price": 159.99,
+     "sku": "IZ9267-461",
+     "url": "https://www.nike.com/pt/launch/t/nike-tekken-king-collection"
+    },
+    {
+     "color": "Multicolor/Cinzento Fog/Vermelho Chile",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/99d249a5-d6f1-4f6d-bc52-471e169d6211/nike-x-tekken-king-collection-%E2%80%93-data-de-lan%C3%A7amento.png",
+     "name": "Balaclava Nike Pro HyperWarm x Tekken",
+     "price": 59.99,
+     "sku": "JJ5402-939",
+     "url": "https://www.nike.com/pt/launch/t/nike-tekken-king-collection"
+    },
+    {
+     "color": "Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/99d249a5-d6f1-4f6d-bc52-471e169d6211/nike-x-tekken-king-collection-%E2%80%93-data-de-lan%C3%A7amento.png",
+     "name": "T-shirt Nike x Tekken 3 para homem",
+     "price": 54.99,
+     "sku": "IZ9972-010",
+     "url": "https://www.nike.com/pt/launch/t/nike-tekken-king-collection"
+    },
+    {
+     "color": "Anthracite",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/99d249a5-d6f1-4f6d-bc52-471e169d6211/nike-x-tekken-king-collection-%E2%80%93-data-de-lan%C3%A7amento.png",
+     "name": "T-shirt Nike x Tekken 8 para homem",
+     "price": 54.99,
+     "sku": "IZ9973-060",
+     "url": "https://www.nike.com/pt/launch/t/nike-tekken-king-collection"
+    },
+    {
+     "color": "Mystic Navy/Preto/Vermelho Chile",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/w_1536,c_limit/99d249a5-d6f1-4f6d-bc52-471e169d6211/nike-x-tekken-king-collection-%E2%80%93-data-de-lan%C3%A7amento.png",
+     "name": "Casaco entrançado com fecho completo Nike x Tekken para homem",
+     "price": 174.99,
+     "sku": "IZ9268-461",
+     "url": "https://www.nike.com/pt/launch/t/nike-tekken-king-collection"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nike SNKRS Portugal",
+     "url": "https://www.nike.com/pt/launch/t/nike-tekken-king-collection"
+    }
+   ],
+   "status": "confirmado",
+   "time": "08:00"
   },
   {
    "brand": "palace",

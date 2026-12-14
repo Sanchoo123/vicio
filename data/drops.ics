@@ -799,12 +799,12 @@ UID:nike-2026-12-17-snkrs-0800@vicio
 DTSTAMP:20261217T000000Z
 DTSTART:20261217T080000Z
 DTEND:20261217T083000Z
-SUMMARY:Nike · Air Trainer SC Low x Homerun “Black and White”
-DESCRIPTION:Air Trainer SC Low x Homerun “Black and White”\nMétodo: S
- NKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/air-t
- rainer-sc-low-homerun-black-and-white
-URL:https://www.nike.com/pt/launch/t/air-trainer-sc-low-homerun-black-and-
- white
+SUMMARY:Nike · Air Trainer SC Low x Homerun “Black and White” + 1 lan
+ çamento
+DESCRIPTION:Air Trainer SC Low x Homerun “Black and White” + 1 lançam
+ ento\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/p
+ t/launch?s=upcoming
+URL:https://www.nike.com/pt/launch?s=upcoming
 END:VEVENT
 BEGIN:VEVENT
 UID:supreme-2026-12-17@vicio
@@ -830,6 +830,17 @@ URL:https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUliZGxFR1Q2b0hlZ
  k9US2JaNmZMX1NvSXhmUGsyTGdYeDFCUGxNVjhKWmdvZ1o4bGl1S2tlUzlQc09fTWhHem85UU
  pvWHdjT1lxc0xuQ3RJMFc0b3dQV3VQYlplOEFraGRnRERXT0RRVzFmcURvbXZncmlFQnBHZg?
  oc=5
+END:VEVENT
+BEGIN:VEVENT
+UID:nike-2026-12-18-snkrs-0800@vicio
+DTSTAMP:20261218T000000Z
+DTSTART:20261218T080000Z
+DTEND:20261218T083000Z
+SUMMARY:Nike · Nike x Tekken “King Collection”
+DESCRIPTION:Nike x Tekken “King Collection”\nMétodo: SNKRS · FCFS\nN
+ ike SNKRS Portugal: https://www.nike.com/pt/launch/t/nike-tekken-king-col
+ lection
+URL:https://www.nike.com/pt/launch/t/nike-tekken-king-collection
 END:VEVENT
 BEGIN:VEVENT
 UID:palace-2026-12-18@vicio
