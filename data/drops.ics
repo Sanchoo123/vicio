@@ -880,6 +880,19 @@ URL:https://news.google.com/rss/articles/CBMiaEFVX3lxTFBST1pUUEFMT3NJTFhNR
  VWaFFydy1wZmpIeXdyUWlHRTRURFlMSF9NS0J0?oc=5
 END:VEVENT
 BEGIN:VEVENT
+UID:nike-2026-12-21-snkrs-0800@vicio
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T080000Z
+DTEND:20261221T083000Z
+SUMMARY:Nike · Air Force 1 x Street Souk "Slime Greens" “Rage Green and
+  White”
+DESCRIPTION:Air Force 1 x Street Souk "Slime Greens" “Rage Green and Whi
+ te”\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/
+ pt/launch/t/air-force-1-street-souk-slime-greens-rage-green-and-white
+URL:https://www.nike.com/pt/launch/t/air-force-1-street-souk-slime-greens-
+ rage-green-and-white
+END:VEVENT
+BEGIN:VEVENT
 UID:nike-2026-12-25-snkrs-0800@vicio
 DTSTAMP:20261225T000000Z
 DTSTART:20261225T080000Z
