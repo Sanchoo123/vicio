@@ -2,6 +2,30 @@
  "news": [
   {
    "brand": "palace",
+   "date_in_title": false,
+   "droplist": true,
+   "id": "1f2165ba92c5",
+   "image": null,
+   "published": "2026-12-14T12:30+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Everything Dropping at Palace This Week",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
+  },
+  {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "82a57da8c8d1",
+   "image": null,
+   "published": "2026-12-14T11:37+00:00",
+   "quiet": true,
+   "source": "The Tribune",
+   "title": "Faridabad’s Okhla Enclave: Supreme court panel gives occupants one week to submit ownership documents",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTNUTkZaUFdEanNqdFZJZ3ZmaEtacmpNT3Job2t6eFdHWHZmdUdobDFqaWY3azczQllsNVpmYXZqN2ZfcDNockFzb0RpTmhtcERLY0pwMDA3NE1tN2xla2dzeFp6N1JNOVkxbGw5Nk1aa0lISlUzbGRLdUl3MmtkTURTOWhaNklDNjdYVnpVWGdnRlYyc2pzdUNUdkVLYzktQlhiVVdnMy11OGs4RmZvUHFsNW0yRW9aTVVtd2lMUU5RaWhuMlM1dzN1R2hOa1h4MjVPSndMeHlpd9IB3gFBVV95cUxQZHZMWlpRTlUzdktqRUlzelZOYnBlRUhyaDhRMV9rbW9oQllpNFVmSkEzNUlJZnR2ODUzNzJibzY1bkVnRm1Oa1FYMWtpeEZaN1oteHRWdHUtcmlubldlYXlCU0FVUkFqYmc3V2hWSTliRnR6X2t1eF9MMF96VVhFak83c3RyRGJRY0pnUC1BVllTck43WExWQjVCTVZ0NjBIOWg0UUppdkxQanl5ZGM5R3dKeHlGUzZ0bC1uRnF0NldsY19yZ0otclhRbFFtdEtNSXVEelFmWXNURXh3TUE?oc=5"
+  },
+  {
+   "brand": "palace",
    "date": "2026-12-19",
    "date_in_title": false,
    "droplist": false,
@@ -930,30 +954,6 @@
    "source": "House of Heat°",
    "title": "Disney's Mickey & Friends Closes Out 2026 With a BAPE Collection",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUzdyYVZNTkZEMm4ydXVUNko4cENZaUNGTTlpWDRPX2dPeG1wWllBek5ZajViSloxNlhVMVRELTBiVzVUU2xvS0V1bVZFX0hXMW0wb254c0Z5d2IwVlI1UGt4a1JNMndlQmtwTkxIVldaU3l6dGxtV3VNV005SG11QzNmUUNYR3RM?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "87ed00004ebe",
-   "image": null,
-   "published": "2026-12-03T18:24+00:00",
-   "quiet": true,
-   "source": "Complex",
-   "title": "Best Item Supreme Has Released Every Year, 1994 to 2026",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZTJyTHZRWG1qZTF2bmprcDJXcU5qS2RVVDVSN0tzclZfOG42cTV3WDBMMmxzVTJnVkxGdUhVTWE1Z2pGNVEwOGF0TVJhd3lOd1hhbFNRSmVhZmp5N2dvSnNQQzFlVE9Ba09hdjMzSFRmT1J5QjVsd1NERUFNQXZ0enZJQ09NR3RfZlR0ZTZqVmtIeW5iLU1UNk1aQ1VLSm43RWFMSXhwZ19tQQ?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "9a36596098c7",
-   "image": null,
-   "published": "2026-12-03T15:20+00:00",
-   "quiet": true,
-   "source": "Shredder News",
-   "title": "Palace Skateboards Joins Apple for New iPhone 18 Pro Campaign Skate Edit",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FNDNNNDdRVk9VaEdTZTU4cUphczJLeHJFeV9KcFVtV3BDWUt6dUNOcVktei12MHVZaDNIWl80ME9ERmdidG9ycG9INWZ4UU9wd0k5dERZOVVXX2pXMVE?oc=5"
   }
  ]
 }
