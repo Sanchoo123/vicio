@@ -6391,6 +6391,24 @@
    "time": "08:00"
   },
   {
+   "brand": "bape",
+   "date": "2026-12-19",
+   "id": "bape-2026-12-19",
+   "image": null,
+   "method": "FCFS",
+   "name": "LISA x A BATHING APE® BABY LISA Collection",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "House of Heat°",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBST1pUUEFMT3NJTFhNR1EyV3MtcGVuRUVFa21GOGZMalNDNFMzWWNJOFpJbzRxNlQydGg0RWRqUTYydzhGS184WV8xRUVWaFFydy1wZmpIeXdyUWlHRTRURFlMSF9NS0J0?oc=5"
+    }
+   ],
+   "status": "confirmado",
+   "time": null
+  },
+  {
    "brand": "nike",
    "date": "2026-12-25",
    "id": "nike-2026-12-25-snkrs-0800",
