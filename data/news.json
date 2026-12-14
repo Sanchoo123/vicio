@@ -1,6 +1,30 @@
 {
  "news": [
   {
+   "brand": "palace",
+   "date": "2026-12-19",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "7354ca588865",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-14T10:05+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "Palace Skateboards and THE NORTH FACE Purple Label Reunite for Japan-Exclusive FW26 Collection",
+   "url": "https://hypebeast.com/2026/12/palace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info"
+  },
+  {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "c8caa4276818",
+   "image": null,
+   "published": "2026-12-14T10:05+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Palace Skateboards and THE NORTH FACE Purple Label Reunite for Japan-Exclusive FW26 Collection",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZ0RTLTMxLXhINjBWcGJJX3ZKcGV0TXJqV21VWDEzSzRjMGxrRkRXYjZEMWVQVHQyLXFXNUtkTVJRT21TbG96aHpxVnBES256X3JNazBib2VuOEZHcGx0V1g5SmV3c0NGRnlwdkM2aWdERU11bXpscXpna1dUNDJTcXc5d1laUDBLQ2E5QTd2VDM4TzJyNFNYWkxncTdydVZTUlJZQjBjc2x0YzEtT1pUQ0RKZENQNHJZbExFV01B?oc=5"
+  },
+  {
    "brand": "bape",
    "date_in_title": false,
    "droplist": false,
@@ -930,30 +954,6 @@
    "source": "Shredder News",
    "title": "Palace Skateboards Joins Apple for New iPhone 18 Pro Campaign Skate Edit",
    "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5FNDNNNDdRVk9VaEdTZTU4cUphczJLeHJFeV9KcFVtV3BDWUt6dUNOcVktei12MHVZaDNIWl80ME9ERmdidG9ycG9INWZ4UU9wd0k5dERZOVVXX2pXMVE?oc=5"
-  },
-  {
-   "brand": "stussy",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "6205394dab54",
-   "image": null,
-   "published": "2026-12-03T14:00+00:00",
-   "quiet": true,
-   "source": "Sneaker Bar Detroit",
-   "title": "Stüssy x CDG FW26 Collection Drops December 4th",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GRExjbUVlZHZIbWtiZ2J5bUIxR3lsLU0wTl9OdFBnUDU5OGwwNS10b2NuX2tQUFdaNGl5V0N6VUt0cTVUUVI4ekhkOVhHSXpsVTJlWFVMUmdaek5vYkRHTGpSYXlmYVNOcTRwV2xfVmxhSWI0OEU3MHZR?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "50ccf1e2fe33",
-   "image": null,
-   "published": "2026-12-03T08:00+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Supreme and the Virgil Abloh Foundation to Release Rare Pan-African Box Logo Sweatshirt",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMWpQYXY2OTFhci1kSnk4Wi1KTHplanN2Q2lBck55UTBvM0d2WVo0akJYM3dtdWpJZkdBbHVZWktjZWpNZkxNT1ZuRDR2U1BUWlNVM3phRmY0WHJBajI2WWJBdnBMWUdybnR5RmUxRG1tMlFFM1RwMGhwOGpWbkx2bFhqX2tMRGRmWjhnVGhRM2xJZXVMQk9ubXlzbnJFaV96aUd1S2RmdDhqVmNBRkVieQ?oc=5"
   }
  ]
 }
