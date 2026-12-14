@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "0810398ec413",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2FftBAPE-a-bathing-ape-LISA-Alter-Ego-Collaboration-collection-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-14T06:29+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "LISA Turns BAPE’s Iconic Camo Pink for Her ‘Alter Ego’ Persona Kiki",
+   "url": "https://hypebeast.com/2026/12/bape-a-bathing-ape-lisa-alter-ego-collaboration-collection-release-info"
+  },
+  {
    "brand": "palace",
    "date_in_title": false,
    "droplist": false,
@@ -943,18 +954,6 @@
    "source": "Hypebeast",
    "title": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQYlhaWUUwMEI5MDNWMnBLOXNqdDlsTXlwTk5aU3o5WHBkblA1S0dTcldFejM1N0N4bmlaXzVSaW5YTmNiLUx6dHQxM0FTN2RreUROWTl3RXJqQ2MycTlwcllvaUR4N2hNWXZWamtfcFRFenRkZ0NtY1dfVk1FeXdiVGJ4M0JpTmNL?oc=5"
-  },
-  {
-   "brand": "stussy",
-   "date": "2026-12-04",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "abe36c2d8688",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F02%2Fstssy-x-comme-des-garons-cdg-capsule-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-03T06:36+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Stüssy and COMME des GARÇONS’ CDG Reunite With a 12-Piece Capsule",
-   "url": "https://hypebeast.com/2026/12/stussy-x-comme-des-garcons-cdg-capsule-release-info"
   }
  ]
 }
