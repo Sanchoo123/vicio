@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "c8bf216a7d53",
+   "image": null,
+   "published": "2026-12-14T05:33+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Palace Skateboards and Winmau Debut Collaborative Holiday 2026 Collection",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOOUdXc3RTUWtZTzhxdmJtdjZCaF9QRVk5UWpwZ2hTTnUxRElYVmtKZ3BqZUJ0RUxFM1VXa3hORGcwU2lkVHotM3lkb3ZOWkV5UHpXT1lLYlVfcFNyQWpVbThDY2dsZHB1LU45RTVjTnEtRE5PUTlJLTNYZEtkTjRFanh1eTVEM3FVZE1qNUFyRzBtNlNsOVBTNDhBbFBsc2pfT1NIU1hpWC1OUU44Z2x0SjdEMUFMZDNkLUE?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-16",
    "date_in_title": false,
@@ -944,18 +956,6 @@
    "source": "More About Advertising",
    "title": "MAA Ad of the Week: Nike x Palace ‘This England’",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNOThWNk9MTkU3RUtlVXZCQVFmZGhWdmdfTW1rNmdWRjdFWDE0ZlNfdDFpUzdsRVpIQ1lGQmRQWWlLOHg5WUFtX19rVklhYjFibFJ2VHRlU29VdUMwaGNaazMyOTdPYTZtM1RZN0JSWlMyTi1yNzJfWHdkUlIyZDBwSURuNWtFeWl4RTRxczRkcEpaUQ?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "47ecc08d0b6b",
-   "image": null,
-   "published": "2026-12-02T13:25+00:00",
-   "quiet": true,
-   "source": "Complex",
-   "title": "A possible BAPE x LISA collaboration is drawing interest after a “coming soon” tease. : LISA",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBaUjJVVXlxUkFqM0pPVTBXT05MaG16SHBNOU1nLW4yTzNmQlowVjh4SDYzWXg1bGFZOWpaZ2JoR0JYeER3d1RHekJZVUhRMUxJYWU0QUFOQ3c5UlJhQTNPM181b0V5MXBs?oc=5"
   }
  ]
 }
