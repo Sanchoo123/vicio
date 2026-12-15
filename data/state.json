@@ -941,10 +941,10 @@
   },
   "palace-2026-12-18": {
    "date": "2026-12-18",
-   "droplist": false,
-   "img": false,
+   "droplist": true,
+   "img": true,
    "n": 0,
-   "status": "previsto",
+   "status": "confirmado",
    "time": "11:00"
   },
   "palace-2026-12-19": {
