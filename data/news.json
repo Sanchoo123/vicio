@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "nike",
+   "date": "2027-01-15",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "48c187a0441d",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2FNike-Vaporposite-Pro-Mummy-Duck-JF3430-001-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-15T08:39+00:00",
+   "source": "Hypebeast",
+   "title": "Nike Wraps the Vaporposite Pro \"Mummy Duck\" in Torn Bandages and Glowing Swooshes",
+   "url": "https://hypebeast.com/2026/12/nike-vaporposite-pro-mummy-duck-jf3430-001-release-info"
+  },
+  {
+   "brand": "nike",
    "date": "2027-03-12",
    "date_in_title": false,
    "droplist": false,
@@ -943,18 +955,6 @@
    "source": "Sneaker Bar Detroit",
    "title": "Kyle Wilson x Nike SB Air Max 95 Releases December 19th",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUkFEVDE0dWJGSGxYdFJxY0tYSS1MNTNsS2I4V2gyZGhFRmJSSjgzUWxoQk9BQlhMLTRKWmtXSl9yaVc2T2NZam1JZlR4RmpfQ2REdHlRQ1BOTy1nQUtBczJEaEZ0VnJFRjFWN3VDSmJkOFpuWFJFZEIwbERmNGFjOUg2UTQ4OFhmSVZhVXN2eVBRME5LazJv?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "a152c92e0889",
-   "image": null,
-   "published": "2026-12-05T11:33+00:00",
-   "quiet": true,
-   "source": "Traders Union",
-   "title": "The Supreme Industries Limited Stock Price Prediction: Today, Tomorrow, Next Week (SUPREMEIND/INR)",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNYWJIYk1FbC01aXFtaEl3STZnSGEta0Y3Tml5a1MwZW5IZWNNcU52LVBJM1p0R2VkUW81ZkVEMFBfR3lvZnI1M0xlZVRGd1hRekFNQk9PQXJVaGNfb0lqSkpPc0xjbmFaR21NWXRsTWxDTEtjVy1sc0ZhV1locU9xYTMxUQ?oc=5"
   }
  ]
 }
