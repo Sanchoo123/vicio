@@ -6401,9 +6401,8 @@
   {
    "brand": "palace",
    "date": "2026-12-18",
-   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info",
    "id": "palace-2026-12-18",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-holiday-2026-week-4-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "image": null,
    "method": "FCFS",
    "name": "Drop semanal",
    "origin": "pattern",
@@ -6412,13 +6411,9 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Hypebeast Fashion",
-     "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {
@@ -6455,13 +6450,13 @@
    "id": "bape-2026-12-19",
    "image": null,
    "method": "FCFS",
-   "name": "LISA A BATHING APE \"BABY LISA\" Collection",
+   "name": "BAPE unveils LISA’s pink BAPE® × LISA collection, inspired by Kiki from LISA’s 'Alter Ego'",
    "origin": "rss",
    "products": [],
    "sources": [
     {
-     "name": "Sneaker Bar Detroit",
-     "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83QXhMTWloRUQtYXZUX0l3LUY0RF9Hd0xJUTB5cWIzbXE2cXYzMmROdDhmSWRPeTdsYTg1bUJaM08tODgtdUdEUjRlMF96dHctUldMRWk0T043eDkyU2hPSUZKSEtfb254VDZxbkpyTktDUjVNaXhVOERB?oc=5"
+     "name": "Complex",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91WS1CSlpDekpSRzNwRkpnRDNPRXFaS212Y3hfMXl4cTlxbFVmbTRUOXNqRlhYOVE4YXEta25PM0dqMVp3bjFoYWVUQXlfamxjUGNNbEVKVWtQR3lrQklHUTd4dEJ1NFZV?oc=5"
     }
    ],
    "status": "confirmado",
