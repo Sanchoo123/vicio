@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "stussy",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "3f254bdd9d73",
+   "image": null,
+   "published": "2026-12-15T09:27+00:00",
+   "quiet": true,
+   "source": "PAUSE Online",
+   "title": "Stüssy x Dr. Martens Bring Back a 90s Steel-Toe Boot",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQc2RSaXQwYS1HbUJQNDVlbm5fVkU5NUZTZ0JtRV9DbUd5X1VEY2N2ZXREUW03X1RhQmZIeXc2MFFEdWx6RFU2ZFBVV1VDYVRrR2lqTFU0LUtReENSLW5UZF95aldhb1otTjY4SXBqOFN3MWxjdEZjT1pCMW1yTzlpaURDMllTMlhWV3VJ?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2027-01-15",
    "date_in_title": false,
@@ -942,19 +954,6 @@
    "source": "Men's Journal",
    "title": "BAPE x Marvel Doctor Doom BAPE STA Release Date and Where to Buy",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOTEtDWVFJTlo5amh1UmZpN1ZYMmtDYUg5SHVJVE56aEFsX3Z4bDRTYXpNRnhweHpuOG85c0wwWUZNdVQwUjAxUkFfbXhWNTh5akhFbURDcThMTkY0bFJCaUV3VnpuS0h1T2Q2WWtLODREcnlaWlc0TGlwREVtd2dQSlFaeThrcTByMWNKWHRGV1I1SURzVDNJ?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-19",
-   "date_in_title": true,
-   "droplist": false,
-   "id": "5f90e945f905",
-   "image": null,
-   "published": "2026-12-05T15:43+00:00",
-   "quiet": true,
-   "source": "Sneaker Bar Detroit",
-   "title": "Kyle Wilson x Nike SB Air Max 95 Releases December 19th",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQUkFEVDE0dWJGSGxYdFJxY0tYSS1MNTNsS2I4V2gyZGhFRmJSSjgzUWxoQk9BQlhMLTRKWmtXSl9yaVc2T2NZam1JZlR4RmpfQ2REdHlRQ1BOTy1nQUtBczJEaEZ0VnJFRjFWN3VDSmJkOFpuWFJFZEIwbERmNGFjOUg2UTQ4OFhmSVZhVXN2eVBRME5LazJv?oc=5"
   }
  ]
 }
