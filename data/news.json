@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "nike",
+   "date": "2027-03-12",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "9803fed87d87",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fair-jordan-15-retro-hyper-blue-iv7643-400-first-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-15T07:11+00:00",
+   "source": "Hypebeast",
+   "title": "First Look at the Air Jordan 15 \"Hyper Blue\" in Multi-Color Tweed",
+   "url": "https://hypebeast.com/2026/12/air-jordan-15-retro-hyper-blue-iv7643-400-first-look-release-info"
+  },
+  {
+   "brand": "nike",
    "date": "2026-12-14",
    "date_in_title": false,
    "droplist": false,
@@ -943,18 +955,6 @@
    "source": "Hypebeast",
    "title": "Free the Youth Reimagines the Air Jordan 3 Retro in Glossy Patent Leather and Iridescent Panels",
    "url": "https://hypebeast.com/2026/12/free-the-youth-air-jordan-3-retro-iu0737-001-collaboration-release-info"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "b0d7bb9fc03b",
-   "image": null,
-   "published": "2026-12-04T22:16+00:00",
-   "quiet": true,
-   "source": "House of Heat°",
-   "title": "BAPE x Avengers: Doomsday Collection Releasing Dec. 12",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5pdFRpZi1CcHlicFRMUDJ2dENsV2hOT1pOdXZ4LVVRMmxyMmJndGxaeHliSGtIb2stN0xHaEROTmFYZUxkMVU1c0dkc0kxdU1DOElZMGF5dUp5SnJjcVlTSVU5TFlGWGZpNnNGNDNNSWZOR0N4Y0xLVGpQeThfLWc?oc=5"
   }
  ]
 }
