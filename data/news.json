@@ -1,6 +1,19 @@
 {
  "news": [
   {
+   "brand": "bape",
+   "date": "2026-12-19",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "3ce8f2c8746a",
+   "image": null,
+   "published": "2026-12-15T14:00+00:00",
+   "quiet": true,
+   "source": "Sneaker Bar Detroit",
+   "title": "LISA A BATHING APE \"BABY LISA\" Collection Releases December 19th",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE83QXhMTWloRUQtYXZUX0l3LUY0RF9Hd0xJUTB5cWIzbXE2cXYzMmROdDhmSWRPeTdsYTg1bUJaM08tODgtdUdEUjRlMF96dHctUldMRWk0T043eDkyU2hPSUZKSEtfb254VDZxbkpyTktDUjVNaXhVOERB?oc=5"
+  },
+  {
    "brand": "stussy",
    "date_in_title": false,
    "droplist": false,
@@ -943,18 +956,6 @@
    "source": "ContentGrip",
    "title": "BAPE unveils Doctor Doom streetwear collection",
    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBYYUQ3eEZ3TjJTWm5TMENkTVM4bjRrT25QcFpINFR0eks0NGtWZ212TVZHck5aMnlNR2Q2ZWlxQnV5OUJrcHVPY1dPTWxrV2I1WEc0anBhanN4MFI4OFh2aVIyN0oweVE?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": true,
-   "id": "3c12bb7fab12",
-   "image": null,
-   "published": "2026-12-06T23:55+00:00",
-   "quiet": true,
-   "source": "stupidDOPE",
-   "title": "Supreme x Lambretta X300: Mirror Chrome Scooter Anchors FW26 Week 16",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQcVR5NWw2MVB0VVkxX3N2QzFYSnp5SlExRmZsblJzSDBrUXFOSjBhQTVWUFJfcFQyZUVBNlVRUDJlcGJ3NEt4TXVDanN4Tl9ybW94RWprNkIwMUZhemE2TDhHbm8yN09naHNwRUF2QWJhNWZPNjBVOWZnVUVwYVNsZXYxeHpmLV9LbFRFblNmUnNRX2ZmdGFVRzVXTTJHOVZX?oc=5"
   }
  ]
 }

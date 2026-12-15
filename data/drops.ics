@@ -840,10 +840,9 @@ UID:palace-2026-12-18@vicio
 DTSTAMP:20261218T000000Z
 DTSTART:20261218T110000Z
 DTEND:20261218T113000Z
-SUMMARY:Palace · Drop semanal
+SUMMARY:Palace · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- www.palaceskateboards.com\nHypebeast Fashion: https://hypebeast.com/2026/
- 12/palace-skateboards-holiday-2026-week-4-release-info
+ www.palaceskateboards.com
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT
@@ -864,16 +863,15 @@ UID:bape-2026-12-19@vicio
 DTSTAMP:20261219T000000Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-SUMMARY:BAPE · BAPE unveils LISA’s pink BAPE® × LISA collection\, ins
- pired by Kiki from LISA’s 'Alter Ego'
-DESCRIPTION:BAPE unveils LISA’s pink BAPE® × LISA collection\, inspire
- d by Kiki from LISA’s 'Alter Ego'\nMétodo: FCFS\nComplex: https://news
- .google.com/rss/articles/CBMiaEFVX3lxTE91WS1CSlpDekpSRzNwRkpnRDNPRXFaS212
- Y3hfMXl4cTlxbFVmbTRUOXNqRlhYOVE4YXEta25PM0dqMVp3bjFoYWVUQXlfamxjUGNNbEVKV
- WtQR3lrQklHUTd4dEJ1NFZV?oc=5
-URL:https://news.google.com/rss/articles/CBMiaEFVX3lxTE91WS1CSlpDekpSRzNwR
- kpnRDNPRXFaS212Y3hfMXl4cTlxbFVmbTRUOXNqRlhYOVE4YXEta25PM0dqMVp3bjFoYWVUQX
- lfamxjUGNNbEVKVWtQR3lrQklHUTd4dEJ1NFZV?oc=5
+SUMMARY:BAPE · LISA A BATHING APE "BABY LISA" Collection
+DESCRIPTION:LISA A BATHING APE "BABY LISA" Collection\nMétodo: FCFS\nSnea
+ ker Bar Detroit: https://news.google.com/rss/articles/CBMiekFVX3lxTE83QXh
+ MTWloRUQtYXZUX0l3LUY0RF9Hd0xJUTB5cWIzbXE2cXYzMmROdDhmSWRPeTdsYTg1bUJaM08t
+ ODgtdUdEUjRlMF96dHctUldMRWk0T043eDkyU2hPSUZKSEtfb254VDZxbkpyTktDUjVNaXhVO
+ ERB?oc=5
+URL:https://news.google.com/rss/articles/CBMiekFVX3lxTE83QXhMTWloRUQtYXZUX
+ 0l3LUY0RF9Hd0xJUTB5cWIzbXE2cXYzMmROdDhmSWRPeTdsYTg1bUJaM08tODgtdUdEUjRlMF
+ 96dHctUldMRWk0T043eDkyU2hPSUZKSEtfb254VDZxbkpyTktDUjVNaXhVOERB?oc=5
 END:VEVENT
 BEGIN:VEVENT
 UID:palace-2026-12-19@vicio
