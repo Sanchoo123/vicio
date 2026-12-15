@@ -6195,7 +6195,7 @@
      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkMzQXBXV3FjOWZSSnBPcFVqYi15OUE1Y2RJSThzZ0ZXdnBQWjdWV2NYVF90OTNYVzFJSDVZcWVGMTRlTHYwNXNtdF94UlNVVTZBRHVuZGFjNmFMVW5PX0Q3MVNWb3VXVXZZMlozNEFSa0t6VnhPcVE3bGt6QkdaSg?oc=5"
     },
     {
-     "name": "Hypebeast",
+     "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
     },
     {
@@ -6401,9 +6401,8 @@
   {
    "brand": "palace",
    "date": "2026-12-18",
-   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info",
    "id": "palace-2026-12-18",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-holiday-2026-week-4-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "image": null,
    "method": "FCFS",
    "name": "Drop semanal",
    "origin": "pattern",
@@ -6412,13 +6411,9 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Hypebeast Fashion",
-     "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {
