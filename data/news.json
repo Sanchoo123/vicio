@@ -1,12 +1,24 @@
 {
  "news": [
   {
+   "brand": "corteiz",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "091e09122d9d",
+   "image": null,
+   "published": "2026-12-16T19:30+00:00",
+   "quiet": true,
+   "source": "Sole Retriever",
+   "title": "Corteiz and Nike are Dropping the Black Shox R419 on Christmas",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVd2U2NiTWtVSEt6bHBMN1ZvdXYwMFVyYUltVkgtS2lFN1ROTVZBSWJMTXVoYUdyNDhmUHJ2ZUFZV3hRLURWNHB6aFlOMXE2bDNyUjhENEtnNGJjWWhoMTN6Z3NtVkNlUnZlM1ZzZWNmWTVac2dvUjA5X1B4V0hya3YycklKODRWZ0Nvb0NQQ3JmNmhvSGlKSFJzbnZpYWp1cWJv?oc=5"
+  },
+  {
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
    "id": "a75b4ca5fba7",
    "image": null,
-   "published": "2026-12-16T17:40+00:00",
+   "published": "2026-12-16T17:37+00:00",
    "quiet": true,
    "source": "Haute Living",
    "title": "Supreme Luxury Collaborations: Louis Vuitton to Gucci",
@@ -943,18 +955,6 @@
    "source": "stupidDOPE",
    "title": "Palace x Carhartt WIP Holiday '26 Capsule: Chore Coat, Milter Jacket, Double Knee Pant",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQV29NX3lqUnFNbG9oS0t2TEJNNzVra2R4c0ZwQU9FbGF5V1psejNCMHVleDl5cUd0NTdxblAtY1pSQzA0SzhfMXIxNUxIWXZJc1JlZTRPZFl0SU5tbllwNThmU3hOakk4VHkwY2FyRWd3NjBySlZlSlYwVnlvWHNRSURSN19EcW9mNDhnTzF3bjMyVlh4RXZmYUZPNlltNnNBZUJVM05peDM0b3pwSVdDTnF5R2V5NGlaQUtSbnAwWEt5S01T?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date": "2026-12-10",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "13b1edaba65f",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fsupreme-winter-2026-tees-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-07T17:00+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Supreme Winter 2026 Tees Release Info",
-   "url": "https://hypebeast.com/2026/12/supreme-winter-2026-tees-release-info"
   }
  ]
 }
