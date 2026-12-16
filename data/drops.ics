@@ -789,6 +789,16 @@ URL:https://www.nike.com/pt/launch/t/nike-tech-lil-yachty-fleece-apparel-c
  ollection-emea
 END:VEVENT
 BEGIN:VEVENT
+UID:represent-2026-12-16@vicio
+DTSTAMP:20261216T000000Z
+DTSTART:20261216T170700Z
+DTEND:20261216T173700Z
+SUMMARY:Represent · Peças novas na loja
+DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja Represent: https://r
+ epresentclo.com
+URL:https://representclo.com
+END:VEVENT
+BEGIN:VEVENT
 UID:nike-2026-12-17-snkrs-0800@vicio
 DTSTAMP:20261217T000000Z
 DTSTART:20261217T080000Z
@@ -844,11 +854,7 @@ DTEND:20261218T113000Z
 SUMMARY:Palace · Drop semanal
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
  www.palaceskateboards.com\nHypebeast Fashion: https://hypebeast.com/2026/
- 12/palace-skateboards-holiday-2026-week-4-release-info\nHypebeast: https:
- //news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUX
- NFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFh
- tTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM
- ?oc=5
+ 12/palace-skateboards-holiday-2026-week-4-release-info
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT

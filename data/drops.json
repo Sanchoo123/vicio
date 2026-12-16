@@ -6244,6 +6244,161 @@
    "time": "08:11"
   },
   {
+   "brand": "represent",
+   "date": "2026-12-16",
+   "id": "represent-2026-12-16",
+   "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/R-Logo-Sweatpant-Jet-Black_MLM114375-01_Packshot_01.jpg?v=1797433814",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/R-Logo-Sweatpant-Jet-Black_MLM114375-01_Packshot_01.jpg?v=1797433814",
+     "name": "R Logo Sweatpant - Jet Black",
+     "price": 150.0,
+     "url": "https://representclo.com/products/r-logo-sweatpant-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/R-Logo-Oversize-Sweater-Jet-Black_MLM114372-01_Packshot_01.jpg?v=1797433797",
+     "name": "R Logo Oversize Sweater - Jet Black",
+     "price": 150.0,
+     "url": "https://representclo.com/products/r-logo-oversize-sweater-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/R-Logo-Oversize-Hoodie-Jet-Black_MLM114371-01_Packshot_01.jpg?v=1797433781",
+     "name": "R Logo Oversize Hoodie - Jet Black",
+     "price": 175.0,
+     "url": "https://representclo.com/products/r-logo-oversize-hoodie-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/R-Logo-Oversize-Zip-Through-Hoodie-Jet-Black_MLM114374-01_Packshot_01.jpg?v=1797433707",
+     "name": "R Logo Oversize Zip Through Hoodie - Jet Black",
+     "price": 190.0,
+     "url": "https://representclo.com/products/r-logo-oversize-zip-through-hoodie-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Registered-Hoodie-Midnight-Navy_MLM4105-11_Packshot_01.jpg?v=1797433758",
+     "name": "Registered Hoodie - Midnight Navy",
+     "price": 165.0,
+     "url": "https://representclo.com/products/registered-hoodie-midnight-navy"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/R-Logo-Oversize-Hoodie-Ice-Grey-Marl_MLM114371-50_Packshot_01.jpg?v=1797433732",
+     "name": "R Logo Oversize Hoodie - Ice Grey Marl",
+     "price": 175.0,
+     "url": "https://representclo.com/products/r-logo-oversize-hoodie-ice-grey-marl"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Registered-Sweater-Vintage-Black_MLM4106-06_Packshot_01.jpg?v=1797433675",
+     "name": "Registered Sweater - Vintage Black",
+     "price": 140.0,
+     "url": "https://representclo.com/products/registered-sweater-vintage-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Registered-T-Shirt-Vintage-Black_MLM4110-06_Packshot_01.jpg?v=1797433652",
+     "name": "Registered T-Shirt - Vintage Black",
+     "price": 90.0,
+     "url": "https://representclo.com/products/registered-t-shirt-vintage-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Registered-Hoodie-Vintage-Black_MLM4105-06_Packshot_01.jpg?v=1797433630",
+     "name": "Registered Hoodie - Vintage Black",
+     "price": 165.0,
+     "url": "https://representclo.com/products/registered-hoodie-vintage-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Registered-Long-Sleeve-T-Shirt-Vintage-Black_MLM4125-06_Packshot_01.jpg?v=1797433598",
+     "name": "Registered Long Sleeve T-Shirt - Vintage Black",
+     "price": 110.0,
+     "url": "https://representclo.com/products/registered-long-sleeve-t-shirt-vintage-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/R-Logo-Oversize-T-Shirt-Flat-White_MLM114373-72_Packshot_01.jpg?v=1797433521",
+     "name": "R Logo Oversize T-Shirt - Flat White",
+     "price": 100.0,
+     "url": "https://representclo.com/products/r-logo-oversize-t-shirt-flat-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Registered-Long-Sleeve-T-Shirt-Flat-White_MLM4125-72_Packshot_01.jpg?v=1797433502",
+     "name": "Registered Long Sleeve T-Shirt - Flat White",
+     "price": 110.0,
+     "url": "https://representclo.com/products/registered-long-sleeve-t-shirt-flat-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/R-Logo-Oversize-T-Shirt-Jet-Black_MLM114373-01_Packshot_01.jpg?v=1797433469",
+     "name": "R Logo Oversize T-Shirt - Jet Black",
+     "price": 100.0,
+     "url": "https://representclo.com/products/r-logo-oversize-t-shirt-jet-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Registered-Sweater-Midnight-Navy_MLM4106-11_Packshot_01.jpg?v=1797433485",
+     "name": "Registered Sweater - Midnight Navy",
+     "price": 140.0,
+     "url": "https://representclo.com/products/registered-sweater-midnight-navy"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/R-Logo-Oversize-Zip-Through-Hoodie-Indigo_MLM114374-10_Packshot_01.jpg?v=1797433438",
+     "name": "R Logo Oversize Zip Through Hoodie - Indigo",
+     "price": 190.0,
+     "url": "https://representclo.com/products/r-logo-oversize-zip-through-hoodie-indigo"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/Registered-T-Shirt-Flat-White_MLM4110-72_Packshot_01.jpg?v=1797433413",
+     "name": "Registered T-Shirt - Flat White",
+     "price": 90.0,
+     "url": "https://representclo.com/products/registered-t-shirt-flat-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0587/5816/8785/files/R-Logo-Sweatpant-Ice-Grey-Marl_MLM114375-50_Packshot_01.jpg?v=1797433390",
+     "name": "R Logo Sweatpant - Ice Grey Marl",
+     "price": 150.0,
+     "url": "https://representclo.com/products/r-logo-sweatpant-ice-grey-marl"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Represent",
+     "url": "https://representclo.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "17:07"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-17",
    "id": "nike-2026-12-17-snkrs-0800",
@@ -6401,7 +6556,7 @@
   {
    "brand": "palace",
    "date": "2026-12-18",
-   "droplist": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5",
+   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info",
    "id": "palace-2026-12-18",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-holiday-2026-week-4-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
@@ -6416,10 +6571,6 @@
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
     }
    ],
    "status": "confirmado",
