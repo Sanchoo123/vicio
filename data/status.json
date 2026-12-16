@@ -20,7 +20,8 @@
    "ok": true
   },
   "Loja Ementa": {
-   "ok": true
+   "msg": "erro: URLError",
+   "ok": false
   },
   "Loja FiveFourFive": {
    "ok": true
