@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "b1273f2cb249",
+   "image": null,
+   "published": "2026-12-16T11:44+00:00",
+   "quiet": true,
+   "source": "Hypebae",
+   "title": "Is Supreme Dropping a Collab With Gucci?",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc3g4OFdMX3h2UU4xVk9vQkZRd2ZHUDZaNHIydzNoeGU5OGtON19laVRCakUtZy1ZdExxdGZJTkFYa0pnU3FRY1N1bVpSUGtCRnBWdE1wNTJ3VXlMeEV5WER5YjY3YzhNdm9VMDRYeEFzX3kyNkpGRnJMem1RY0hzOERxdUw?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-15",
    "date_in_title": false,
@@ -934,24 +946,12 @@
    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIdUU3SzYzU0NZcmctenl1RG9ESjNnQ0MxQkRLX2lNakRVc19BS3h3dy1MMGlvX2dvYUI4Y2ctUHZZS3F3Y19fUWQxemVJNzZ5SmpjS2JMM3I2UzkwNlVGd3pWdjJzY0JvSVFMSEEzM0FyNG9jN1E?oc=5"
   },
   {
-   "brand": "nike",
-   "date": "2026-12-10",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "f1846c9bcf9c",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fnike-zellerfeld-airmax-1000-3-oat-arctic-green-jv2916-002-collaboration-official-images-release-info-0.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-07T06:55+00:00",
-   "source": "Hypebeast",
-   "title": "Nike and Zellerfeld Revive the 3D-Printed AIRMAX 1000.3 in “Oat”",
-   "url": "https://hypebeast.com/2026/12/nike-zellerfeld-airmax-1000-3-oat-arctic-green-jv2916-002-collaboration-official-images-release-info"
-  },
-  {
    "brand": "gallerydept",
    "date_in_title": false,
    "droplist": false,
    "id": "d5bc9ef96d0c",
    "image": null,
-   "published": "2026-12-07T06:44+00:00",
+   "published": "2026-12-07T08:00+00:00",
    "quiet": true,
    "source": "Hypebeast",
    "title": "Paint Meets Print on the New GALLERY DEPT. x OTW by Vans Collaboration",
