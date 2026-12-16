@@ -776,16 +776,17 @@ URL:https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkMzQXBXV3FjOWZSS
  oc=5
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-16-snkrs-0800@vicio
+UID:nike-2026-12-16-snkrs-0811@vicio
 DTSTAMP:20261216T000000Z
-DTSTART:20261216T080000Z
-DTEND:20261216T083000Z
+DTSTART:20261216T081100Z
+DTEND:20261216T084100Z
 SUMMARY:Nike · Nike Tech x Lil Yachty “Coleção de vestuário de lã c
- ardada” + 1 lançamento
+ ardada”
 DESCRIPTION:Nike Tech x Lil Yachty “Coleção de vestuário de lã carda
- da” + 1 lançamento\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https
- ://www.nike.com/pt/launch?s=upcoming
-URL:https://www.nike.com/pt/launch?s=upcoming
+ da”\nMétodo: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/la
+ unch/t/nike-tech-lil-yachty-fleece-apparel-collection-emea
+URL:https://www.nike.com/pt/launch/t/nike-tech-lil-yachty-fleece-apparel-c
+ ollection-emea
 END:VEVENT
 BEGIN:VEVENT
 UID:nike-2026-12-17-snkrs-0800@vicio
@@ -843,11 +844,7 @@ DTEND:20261218T113000Z
 SUMMARY:Palace · Drop semanal
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
  www.palaceskateboards.com\nHypebeast Fashion: https://hypebeast.com/2026/
- 12/palace-skateboards-holiday-2026-week-4-release-info\nHypebeast: https:
- //news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUX
- NFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFh
- tTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM
- ?oc=5
+ 12/palace-skateboards-holiday-2026-week-4-release-info
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT

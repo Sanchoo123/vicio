@@ -6209,10 +6209,10 @@
   {
    "brand": "nike",
    "date": "2026-12-16",
-   "id": "nike-2026-12-16-snkrs-0800",
+   "id": "nike-2026-12-16-snkrs-0811",
    "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/3bfeef5b-71bd-463d-bc09-0e0568984de2/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike-tech-x-lil-yachty-fleece-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-   "method": "SNKRS · FCFS",
-   "name": "Nike Tech x Lil Yachty “Coleção de vestuário de lã cardada” + 1 lançamento",
+   "method": "NIKE.COM",
+   "name": "Nike Tech x Lil Yachty “Coleção de vestuário de lã cardada”",
    "origin": "nike",
    "products": [
     {
@@ -6232,25 +6232,16 @@
      "price": 149.99,
      "sku": "IV4376-455",
      "url": "https://www.nike.com/pt/launch/t/nike-tech-lil-yachty-fleece-apparel-collection-emea"
-    },
-    {
-     "color": "Escarlate Team/Branco/Clear/Azul Royal intenso",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/71ebe52e-83c3-4629-8a13-436e4701d9f7/lil%C2%A0yachty-x-nike%C2%A0us%C2%A0force%C2%A01%C2%A0mid-forever-i-love-atlanta-deep-royal-blue-and-team-scarlet-iw9834-600-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "Lil Yachty x Nike Us Force 1 Mid \"Forever I Love Atlanta\" “Deep Royal Blue and Team Scarlet”",
-     "price": 139.99,
-     "sku": "IW9834-600",
-     "url": "https://www.nike.com/pt/launch/t/lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-deep-royal-blue-and-team-scarlet-emea"
     }
    ],
    "sources": [
     {
      "name": "Nike SNKRS Portugal",
-     "url": "https://www.nike.com/pt/launch?s=upcoming"
+     "url": "https://www.nike.com/pt/launch/t/nike-tech-lil-yachty-fleece-apparel-collection-emea"
     }
    ],
    "status": "confirmado",
-   "time": "08:00"
+   "time": "08:11"
   },
   {
    "brand": "nike",
@@ -6401,7 +6392,7 @@
   {
    "brand": "palace",
    "date": "2026-12-18",
-   "droplist": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5",
+   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info",
    "id": "palace-2026-12-18",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-holiday-2026-week-4-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
@@ -6416,10 +6407,6 @@
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
     }
    ],
    "status": "confirmado",
