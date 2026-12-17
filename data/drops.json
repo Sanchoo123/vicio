@@ -6399,6 +6399,41 @@
    "time": "17:07"
   },
   {
+   "brand": "gallerydept",
+   "date": "2026-12-17",
+   "id": "gallerydept-2026-12-17",
+   "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/CHATEAU_INN_CAP_ACC017_STANDARD_ARCHIVAL_WHITE_FRONT.jpg?v=1797466621",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/CHATEAU_INN_CAP_ACC017_STANDARD_ARCHIVAL_WHITE_FRONT.jpg?v=1797466621",
+     "name": "CHATEAU INN CAP",
+     "price": 295.0,
+     "url": "https://gallerydept.com/products/chateau-inn-cap-stained-archival-white"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/CENTER_LOGO_HOODIE_OUT064_SAND_FRONT.jpg?v=1797466368",
+     "name": "CENTER LOGO HOODIE",
+     "price": 550.0,
+     "url": "https://gallerydept.com/products/center-logo-hoodie-sand"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Gallery Dept.",
+     "url": "https://gallerydept.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "01:07"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-17",
    "id": "nike-2026-12-17-snkrs-0800",
@@ -6556,7 +6591,7 @@
   {
    "brand": "palace",
    "date": "2026-12-18",
-   "droplist": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5",
+   "droplist": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info",
    "id": "palace-2026-12-18",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-holiday-2026-week-4-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
@@ -6571,10 +6606,6 @@
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
     }
    ],
    "status": "confirmado",
