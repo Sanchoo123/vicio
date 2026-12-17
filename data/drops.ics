@@ -809,15 +809,15 @@ DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja Gallery Dept.: https
 URL:https://gallerydept.com
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-17-snkrs-0800@vicio
+UID:nike-2026-12-17-snkrs-0823@vicio
 DTSTAMP:20261217T000000Z
-DTSTART:20261217T080000Z
-DTEND:20261217T083000Z
+DTSTART:20261217T082300Z
+DTEND:20261217T085300Z
 SUMMARY:Nike · Air Trainer SC Low x Homerun “Black and White” + 1 lan
  çamento
 DESCRIPTION:Air Trainer SC Low x Homerun “Black and White” + 1 lançam
- ento\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/p
- t/launch?s=upcoming
+ ento\nMétodo: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/lau
+ nch?s=upcoming
 URL:https://www.nike.com/pt/launch?s=upcoming
 END:VEVENT
 BEGIN:VEVENT
@@ -861,12 +861,9 @@ UID:palace-2026-12-18@vicio
 DTSTAMP:20261218T000000Z
 DTSTART:20261218T110000Z
 DTEND:20261218T113000Z
-SUMMARY:Palace · Drop semanal
+SUMMARY:Palace · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- www.palaceskateboards.com\nHypebeast: https://news.google.com/rss/article
- s/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWR
- xX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlI
- Q3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5
+ www.palaceskateboards.com
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT
