@@ -861,12 +861,9 @@ UID:palace-2026-12-18@vicio
 DTSTAMP:20261218T000000Z
 DTSTART:20261218T110000Z
 DTEND:20261218T113000Z
-SUMMARY:Palace · Drop semanal
+SUMMARY:Palace · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- www.palaceskateboards.com\nHypebeast: https://news.google.com/rss/article
- s/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWR
- xX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlI
- Q3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5
+ www.palaceskateboards.com
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT
@@ -953,10 +950,10 @@ URL:https://news.google.com/rss/articles/CBMihwFBVV95cUxOM2xWVHF2MzcwaFRke
  raGhwbzg?oc=5
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-29-snkrs-0800@vicio
-DTSTAMP:20261229T000000Z
-DTSTART:20261229T080000Z
-DTEND:20261229T083000Z
+UID:nike-2026-12-30-snkrs-0800@vicio
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T080000Z
+DTEND:20261230T083000Z
 SUMMARY:Nike · Air Force 1 Low Protro “Black and Venom Green”
 DESCRIPTION:Air Force 1 Low Protro “Black and Venom Green”\nMétodo: S
  NKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/air-f
