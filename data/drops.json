@@ -6591,6 +6591,7 @@
   {
    "brand": "palace",
    "date": "2026-12-18",
+   "droplist": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5",
    "id": "palace-2026-12-18",
    "image": null,
    "method": "FCFS",
@@ -6601,9 +6602,13 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
+    },
+    {
+     "name": "Hypebeast",
+     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
     }
    ],
-   "status": "previsto",
+   "status": "confirmado",
    "time": "11:00"
   },
   {
@@ -6640,13 +6645,13 @@
    "id": "bape-2026-12-19",
    "image": null,
    "method": "FCFS",
-   "name": "BAPE unveils LISA’s pink BAPE® × LISA collection, inspired by Kiki from LISA’s 'Alter Ego'",
+   "name": "LISA x A BATHING APE \"BABY LISA\" Collection",
    "origin": "rss",
    "products": [],
    "sources": [
     {
-     "name": "Complex",
-     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91WS1CSlpDekpSRzNwRkpnRDNPRXFaS212Y3hfMXl4cTlxbFVmbTRUOXNqRlhYOVE4YXEta25PM0dqMVp3bjFoYWVUQXlfamxjUGNNbEVKVWtQR3lrQklHUTd4dEJ1NFZV?oc=5"
+     "name": "House of Heat°",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBST1pUUEFMT3NJTFhNR1EyV3MtcGVuRUVFa21GOGZMalNDNFMzWWNJOFpJbzRxNlQydGg0RWRqUTYydzhGS184WV8xRUVWaFFydy1wZmpIeXdyUWlHRTRURFlMSF9NS0J0?oc=5"
     }
    ],
    "status": "confirmado",
