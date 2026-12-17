@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "9bfc4eb769bd",
+   "image": null,
+   "published": "2026-12-17T07:14+00:00",
+   "quiet": true,
+   "source": "Lifestyle Asia Hong Kong",
+   "title": "Is a Supreme x GUCCI collaboration dropping soon?",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWtLc3lkS2lIQ3RwZjZnVk03NVU4d3EyOXc5djlSa3VxYWdzREpnZVhxUGxDTVZ6bGlRdG45d2pET3pVYjRTS1BOSDFGZEZueklSa0Y1dUp4RXF4ZVFvWkNCOGtELUM4aXFrX1YxX0tEQUNIVnNERnNpWkdlejNmSnRReDdua0JKZ042R3Raa1MtQdIBlwFBVV95cUxNYl9OWk1neGR1aXBiUGVoWmJKdmYyME9zV1h6WU9WYWs2ODhGLTI4cldEQ2xMVmN0WGRjX1o5UTZqcjFIcWhvaFowaGUtVkNkdVV1MkkyX3pZRDRqSXcySURnZUZoUkRnUlA0Q05BTUg3MXAwSU1tdFUxNVFtOVhMbXk3ZUYzWDdjblVBT0t2cjVPYmtBWEFv?oc=5"
+  },
+  {
    "brand": "corteiz",
    "date_in_title": false,
    "droplist": false,
@@ -23,6 +35,17 @@
    "source": "Sole Retriever",
    "title": "Corteiz and Nike are Dropping the Black Shox R419 on Christmas",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVd2U2NiTWtVSEt6bHBMN1ZvdXYwMFVyYUltVkgtS2lFN1ROTVZBSWJMTXVoYUdyNDhmUHJ2ZUFZV3hRLURWNHB6aFlOMXE2bDNyUjhENEtnNGJjWWhoMTN6Z3NtVkNlUnZlM1ZzZWNmWTVac2dvUjA5X1B4V0hya3YycklKODRWZ0Nvb0NQQ3JmNmhvSGlKSFJzbnZpYWp1cWJv?oc=5"
+  },
+  {
+   "brand": "corteiz",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "a3b4e075b5c6",
+   "image": "https://images.soleretriever.com/blog/7f4f2ef6045a2a83a187d229e07d078f26d1e856-1240x760.png",
+   "published": "2026-12-16T19:30+00:00",
+   "source": "Sole Retriever",
+   "title": "Corteiz and Nike are Dropping the Black Shox R419 on Christmas",
+   "url": "https://www.soleretriever.com/sneaker-release-dates/nike/shox/nike-shox-r419-corteiz-black-iq9951-002"
   },
   {
    "brand": "supreme",
@@ -932,30 +955,6 @@
    "source": "Univest",
    "title": "Supreme Industries Share Price near 52-week low: analysis",
    "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOSk5EX0lSZFJ4MFgwanRFZ0hadWw4THotR1hDZVYtcE5uMDlSUHNSUkU3NGl6Qld0WmVqN1BjVm5TVzE2aDh0T0w2WS1kNXc2TFU5WDhUbFB0UWhDM0gtMHhkcVBNR0d0Y1VNQXd2SjlIZ3p2RW5ORDZwRGhlQjFOcWFuWW5OcmhlMVdPZ3U4TVkyZm9MS0E?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-08",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "a0d32be44fb3",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F08%2Fcactus-plant-flea-market-nike-officially-launch-air-flea-1-three-colorways-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-08T07:05+00:00",
-   "source": "Hypebeast",
-   "title": "Cactus Plant Flea Market and Nike Officially Launch the Air Flea 1 in Three Colorways",
-   "url": "https://hypebeast.com/2026/12/cactus-plant-flea-market-nike-officially-launch-air-flea-1-three-colorways"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-20",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "401aafeb14aa",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F07%2Fextremely-limited-virgil-abloh-archive-nike-air-force-1-low-desert-sand-drops-via-ticket-holder-raffle-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-08T01:37+00:00",
-   "source": "Hypebeast",
-   "title": "Extremely Limited Virgil Abloh Archive x Nike Air Force 1 Low \"Desert Sand\" Drops via Ticket-Holder Raffle",
-   "url": "https://hypebeast.com/2026/12/extremely-limited-virgil-abloh-archive-nike-air-force-1-low-desert-sand-drops-via-ticket-holder-raffle"
   }
  ]
 }
