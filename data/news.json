@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "nike",
+   "date": "2026-12-18",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "36ab25f37f84",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fnike-air-max-95-valentines-day-ir5114-black-sail.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-18T16:15+00:00",
+   "source": "Hypebeast",
+   "title": "Nike Trades the Air Max 95’s Signature Waves for Rows of Hearts",
+   "url": "https://hypebeast.com/2026/12/nike-trades-the-air-max-95s-signature-waves-for-rows-of-hearts"
+  },
+  {
+   "brand": "nike",
    "date": "2027-02-25",
    "date_in_title": false,
    "droplist": false,
@@ -942,18 +954,6 @@
    "source": "Hypebeast",
    "title": "8 Drops You Don't Want to Miss This Week Supreme",
    "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVEzQmlxSXByMjktb0ZxeVNLcHBZZnFtUlZybTFJTVNqXzZmU1JWai1nZXRqMm5ZU1h3a2FWQW1ManprQmUxVXVmREVka3RrbkpHdkUxd0QzZW5raTNzNk1JT25HRDNRLVpKTk1TQ1dxLWkxMnQxYVp2bUpCVlV1N2I4NDRfT3dwdFZYLTJJbVBWaUdkM1I5dkFtVXc?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "89616637daa7",
-   "image": null,
-   "published": "2026-12-09T04:54+00:00",
-   "quiet": true,
-   "source": "Univest",
-   "title": "Supreme Industries Ltd. 52 Week Low Streak and Valuation",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVkpzWnRvaGdFcFVseTVPYWVyLUR4Qk1tSTlNVl8zMTlITDlDRmZIWlUtNkJnX2dfMXVndUZiRzFhQ2dJNUk1VmFfWTA0ck5jS29hbkNyLWhPNG1PMjRLRGM1UTRCX1pZN3RXQk5ZN2k3eUpNNE1fWmNzeHpnT2hXM3dNQUNMcERCeW1RRHhteGpPQkZxX3c?oc=5"
   }
  ]
 }
