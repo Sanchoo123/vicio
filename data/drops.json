@@ -6489,24 +6489,6 @@
    "time": "08:23"
   },
   {
-   "brand": "supreme",
-   "date": "2026-12-17",
-   "id": "supreme-2026-12-17",
-   "image": null,
-   "method": "FCFS",
-   "name": "Drop semanal",
-   "origin": "pattern",
-   "products": [],
-   "sources": [
-    {
-     "name": "Ritmo habitual da marca",
-     "url": "https://eu.supreme.com"
-    }
-   ],
-   "status": "previsto",
-   "time": "16:00"
-  },
-  {
    "brand": "bape",
    "date": "2026-12-17",
    "id": "bape-2026-12-17",
@@ -6591,7 +6573,6 @@
   {
    "brand": "palace",
    "date": "2026-12-18",
-   "droplist": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5",
    "id": "palace-2026-12-18",
    "image": null,
    "method": "FCFS",
@@ -6602,13 +6583,9 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {
@@ -6794,6 +6771,24 @@
    ],
    "status": "confirmado",
    "time": "08:00"
+  },
+  {
+   "brand": "palace",
+   "date": "2027-01-08",
+   "id": "palace-2027-01-08",
+   "image": null,
+   "method": "FCFS",
+   "name": "Drop semanal",
+   "origin": "pattern",
+   "products": [],
+   "sources": [
+    {
+     "name": "Ritmo habitual da marca",
+     "url": "https://www.palaceskateboards.com"
+    }
+   ],
+   "status": "previsto",
+   "time": "11:00"
   },
   {
    "brand": "supreme",
