@@ -4,8 +4,8 @@
    "ok": true
   },
   "Google Notícias": {
-   "msg": "semana: HTTP Error 503: Service Unavailable; supreme: HTTP Error 503: Service Unavailable; palace: HTTP Error 503: Service Unavailable; stussy: HTTP Error 503: Service Unavailable; corteiz: HTTP Error",
-   "ok": false
+   "msg": "bape: bloqueado (HTTP 429)",
+   "ok": true
   },
   "Hypebeast": {
    "ok": true
@@ -43,8 +43,8 @@
    "ok": true
   },
   "Notificações na app": {
-   "msg": "1 aparelho",
-   "ok": true
+   "msg": "volta a ativar na app",
+   "ok": false
   },
   "Sneaker News": {
    "ok": true
