@@ -1,6 +1,30 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2027-01-15",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "60ff84321048",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2FAir-Jordan-4-Retro-Spotlight-HV0823-002-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-18T07:42+00:00",
+   "source": "Hypebeast",
+   "title": "The Air Jordan 4 \"Spotlight\" Suits Up in Black Croc and Metallic Silver",
+   "url": "https://hypebeast.com/2026/12/air-jordan-4-retro-spotlight-hv0823-002-release-info"
+  },
+  {
+   "brand": "nike",
+   "date": "2027-01-09",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "65b914a63bb6",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fjordan-brand-air-jordan-14-chartreuse-ix0206-001-2027-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-18T07:37+00:00",
+   "source": "Hypebeast",
+   "title": "The Air Jordan 14 \"Chartreuse\" Hides Its Green in Grey Suede",
+   "url": "https://hypebeast.com/2026/12/jordan-brand-air-jordan-14-chartreuse-ix0206-001-2027-release-info"
+  },
+  {
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
@@ -931,30 +955,6 @@
    "source": "stupidDOPE",
    "title": "Palace x Carhartt WIP Holiday '26: Chore Coat, Milter Jacket, Release Info",
    "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbG1wUlFPV1E5QXpMdm1JSzR5OGZhUERYSVdaYV9GRmo4Um56dzF5MlF1djBuM0tucXZpRXB5SU8zZWc5R0VKX0pqRGpCc3ZkMUVWeHRTRURuNFhwUXUyMURmTVpQVzl2eFVGRU1aSHBMd2REdkN3dVR5Z0NlQWZJVjNNUzE1bE1vbGp6ZWlFMTBBWV8zYmdDYUJ3YVk2RUJRUGFaUGxWTllvdU0?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "0eb4832ed8ae",
-   "image": null,
-   "published": "2026-12-08T09:00+00:00",
-   "quiet": true,
-   "source": "Creative Review",
-   "title": "Wayne Rooney recites Shakespeare in Nike x Palace World Cup ad",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdUxPS1BpTGgzeW1xWGJyUl85QUpwdTdOcnpWMHNGYjhCNk00OGs3c0NScDFUeWlsLV9VMDNIbXdvQTBvVzkxa3lRdHpnZ2lWSDFYTlFadnRYTnlmaTdscmZKeEc5Zk4zTnNTZjhKdUxaR0djdTI4clJ4dFFScFVzUEE3djg2Q2NjMDVMemY2cTNrOWU5ZnJxV1BKaDNZakZkLS1JMlpRNkZpMHdYOU9EZjhUOGtTT0E1XzVZTk1TLVRPaXpYQjNZaG13?oc=5"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "93fb1efd7a4b",
-   "image": null,
-   "published": "2026-12-08T08:00+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Corteiz and Nike Confirm Christmas Day Release for the Shox R419 \"Black Widow\"",
-   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQUU02WHpwd0F6dmMzaFdyLUdCVER4UlJPa3M4bkdlMnNadEZ6YVpxOWFXWVp0c045VDRpVEE0aXFFRlBkTXVhWkFOSmJyVlF6VWlqVnFaSTgteVd3elIxUjVQQ21vMjVOYWpmaEc5ZHBkYzdpczZnVzRWT3NsRUxTelJ3cEtZdU5wMEU2UGJld2Y0bzhwYW9rTHBEa01sWC0xZTBfcHFxY2dDZzA?oc=5"
   }
  ]
 }
