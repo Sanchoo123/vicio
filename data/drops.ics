@@ -836,14 +836,14 @@ URL:https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUliZGxFR1Q2b0hlZ
  oc=5
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-18-snkrs-0800@vicio
+UID:nike-2026-12-18-snkrs-0852@vicio
 DTSTAMP:20261218T000000Z
-DTSTART:20261218T080000Z
-DTEND:20261218T083000Z
+DTSTART:20261218T085200Z
+DTEND:20261218T092200Z
 SUMMARY:Nike · Nike x Tekken “King Collection”
-DESCRIPTION:Nike x Tekken “King Collection”\nMétodo: SNKRS · FCFS\nN
- ike SNKRS Portugal: https://www.nike.com/pt/launch/t/nike-tekken-king-col
- lection
+DESCRIPTION:Nike x Tekken “King Collection”\nMétodo: NIKE.COM\nNike S
+ NKRS Portugal: https://www.nike.com/pt/launch/t/nike-tekken-king-collecti
+ on
 URL:https://www.nike.com/pt/launch/t/nike-tekken-king-collection
 END:VEVENT
 BEGIN:VEVENT
@@ -851,12 +851,9 @@ UID:palace-2026-12-18@vicio
 DTSTAMP:20261218T000000Z
 DTSTART:20261218T110000Z
 DTEND:20261218T113000Z
-SUMMARY:Palace · Drop semanal
+SUMMARY:Palace · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
- www.palaceskateboards.com\nHypebeast: https://news.google.com/rss/article
- s/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWR
- xX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlI
- Q3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5
+ www.palaceskateboards.com
 URL:https://www.palaceskateboards.com
 END:VEVENT
 BEGIN:VEVENT

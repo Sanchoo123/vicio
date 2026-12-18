@@ -6509,9 +6509,9 @@
   {
    "brand": "nike",
    "date": "2026-12-18",
-   "id": "nike-2026-12-18-snkrs-0800",
+   "id": "nike-2026-12-18-snkrs-0852",
    "image": "https://static.nike.com/a/images/w_1536,c_limit/99d249a5-d6f1-4f6d-bc52-471e169d6211/nike-x-tekken-king-collection-%E2%80%93-data-de-lan%C3%A7amento.png",
-   "method": "SNKRS · FCFS",
+   "method": "NIKE.COM",
    "name": "Nike x Tekken “King Collection”",
    "origin": "nike",
    "products": [
@@ -6531,15 +6531,6 @@
      "name": "Balaclava Nike Pro HyperWarm x Tekken",
      "price": 59.99,
      "sku": "JJ5402-939",
-     "url": "https://www.nike.com/pt/launch/t/nike-tekken-king-collection"
-    },
-    {
-     "color": "Preto",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/w_1536,c_limit/99d249a5-d6f1-4f6d-bc52-471e169d6211/nike-x-tekken-king-collection-%E2%80%93-data-de-lan%C3%A7amento.png",
-     "name": "T-shirt Nike x Tekken 3 para homem",
-     "price": 54.99,
-     "sku": "IZ9972-010",
      "url": "https://www.nike.com/pt/launch/t/nike-tekken-king-collection"
     },
     {
@@ -6568,12 +6559,11 @@
     }
    ],
    "status": "confirmado",
-   "time": "08:00"
+   "time": "08:52"
   },
   {
    "brand": "palace",
    "date": "2026-12-18",
-   "droplist": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5",
    "id": "palace-2026-12-18",
    "image": null,
    "method": "FCFS",
@@ -6584,13 +6574,9 @@
     {
      "name": "Ritmo habitual da marca",
      "url": "https://www.palaceskateboards.com"
-    },
-    {
-     "name": "Hypebeast",
-     "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "previsto",
    "time": "11:00"
   },
   {
