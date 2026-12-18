@@ -1,6 +1,20 @@
 {
  "avisos": [
   {
+   "message": "G PATCH SWEATPANT FLARE",
+   "open": null,
+   "t": "2026-12-18T18:07+00:00",
+   "title": "Gallery Dept.: 1 peça nova na loja",
+   "url": "https://gallerydept.com"
+  },
+  {
+   "message": "Fiuza MBF Napa Shoulder Bag",
+   "open": null,
+   "t": "2026-12-18T18:07+00:00",
+   "title": "Ementa: 1 peça nova na loja",
+   "url": "https://ementasb.com"
+  },
+  {
    "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
    "open": "./#drop=palace-2026-12-18",
    "t": "2026-12-18T17:37+00:00",
@@ -403,20 +417,6 @@
    "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
    "open": "./#drop=palace-2026-12-18",
    "t": "2026-12-15T11:07+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-15T10:07+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-15T09:07+00:00",
    "title": "Lista revelada: Palace",
    "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
   }
