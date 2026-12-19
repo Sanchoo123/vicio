@@ -847,16 +847,6 @@ DESCRIPTION:Nike x Tekken “King Collection”\nMétodo: NIKE.COM\nNike S
 URL:https://www.nike.com/pt/launch/t/nike-tekken-king-collection
 END:VEVENT
 BEGIN:VEVENT
-UID:bape-2026-12-19@vicio
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T080700Z
-DTEND:20261219T083700Z
-SUMMARY:BAPE · Peças novas na loja
-DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja BAPE: https://eu.bap
- e.com
-URL:https://eu.bape.com
-END:VEVENT
-BEGIN:VEVENT
 UID:nike-2026-12-19-snkrs-0815@vicio
 DTSTAMP:20261219T000000Z
 DTSTART:20261219T081500Z
@@ -868,6 +858,20 @@ DESCRIPTION:Nike SB Air Max 95 "Kyle Wilson" “Black and Dutch Green”\n
  nike-sb-air-max-95-kyle-wilson-black-and-dutch-green
 URL:https://www.nike.com/pt/launch/t/nike-sb-air-max-95-kyle-wilson-black-
  and-dutch-green
+END:VEVENT
+BEGIN:VEVENT
+UID:bape-2026-12-19@vicio
+DTSTAMP:20261219T000000Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+SUMMARY:BAPE · LISA x A BATHING APE "BABY LISA" Collection
+DESCRIPTION:LISA x A BATHING APE "BABY LISA" Collection\nMétodo: FCFS\nHo
+ use of Heat°: https://news.google.com/rss/articles/CBMiaEFVX3lxTFBST1pUU
+ EFMT3NJTFhNR1EyV3MtcGVuRUVFa21GOGZMalNDNFMzWWNJOFpJbzRxNlQydGg0RWRqUTYydz
+ hGS184WV8xRUVWaFFydy1wZmpIeXdyUWlHRTRURFlMSF9NS0J0?oc=5
+URL:https://news.google.com/rss/articles/CBMiaEFVX3lxTFBST1pUUEFMT3NJTFhNR
+ 1EyV3MtcGVuRUVFa21GOGZMalNDNFMzWWNJOFpJbzRxNlQydGg0RWRqUTYydzhGS184WV8xRU
+ VWaFFydy1wZmpIeXdyUWlHRTRURFlMSF9NS0J0?oc=5
 END:VEVENT
 BEGIN:VEVENT
 UID:palace-2026-12-19@vicio

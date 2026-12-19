@@ -6562,129 +6562,6 @@
    "time": "08:52"
   },
   {
-   "brand": "bape",
-   "date": "2026-12-19",
-   "id": "bape-2026-12-19",
-   "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002CPM732901_PNK_A_10.jpg?v=1797353539",
-   "method": "FCFS",
-   "name": "Peças novas na loja",
-   "origin": "shopify",
-   "products": [
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002CPM732901_PNK_A_10.jpg?v=1797353539",
-     "name": "BAPE X LISA CAMO LISA COLLEGE MESH CAP LADIES",
-     "price": 79.0,
-     "url": "https://eu.bape.com/products/0zxcpw901802r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002BAM732902_PNK_A_8.jpg?v=1797353156",
-     "name": "BAPE X LISA CAMO BABY LISA PLUSH DOLL DAYPACK LADIES",
-     "price": 249.0,
-     "url": "https://eu.bape.com/products/0zxbgw902892r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002GDM732905_PNK_A_4.jpg?v=1797353001",
-     "name": "BAPE X LISA BABY LISA KEYCHAIN",
-     "price": 29.0,
-     "url": "https://eu.bape.com/products/0zxacw905822r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002GDM732903_PNK_A_11.jpg?v=1797353404",
-     "name": "BAPE X LISA CAMO HOODIE BABY LISA PLUSH DOLL KEYCHAIN LADIES",
-     "price": 85.0,
-     "url": "https://eu.bape.com/products/0zxacw903822r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002SWM732903_PNK_A_9.jpg?v=1797352861",
-     "name": "BAPE X LISA CAMO BAPE DROPPED SHOULDER SWEATSHIRT LADIES",
-     "price": 260.0,
-     "url": "https://eu.bape.com/products/0zxsww903132r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001LTM732902_WHT_A_3.jpg?v=1797351145",
-     "name": "BAPE X LISA FOOTBALL CROPPED LS TEE LADIES",
-     "price": 249.0,
-     "url": "https://eu.bape.com/products/0zxltw902112r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002PTM732901_PNK_A_9.jpg?v=1797349547",
-     "name": "BAPE X LISA CAMO SWEAT PANTS LADIES",
-     "price": 239.0,
-     "url": "https://eu.bape.com/products/0zxptwx90152r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002ZPM732904_PNK_A_11.jpg?v=1797348993",
-     "name": "BAPE X LISA CAMO LISA SHARK CROPPED FULL ZIP HOODIE LADIES",
-     "price": 429.0,
-     "url": "https://eu.bape.com/products/0zxsww904152r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002ZPM732905_PNK_A_9.jpg?v=1797348765",
-     "name": "BAPE X LISA CROCHET LISA SHARK FULL ZIP HOODIE LADIES",
-     "price": 429.0,
-     "url": "https://eu.bape.com/products/0zxswwx90515r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002TEM732905_BLK_A_8.jpg?v=1797348527",
-     "name": "BAPE X LISA BABY LISA TEE LADIES",
-     "price": 99.0,
-     "url": "https://eu.bape.com/products/0zxtew905102r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002TEM732904_BLK_A_6.jpg?v=1797348240",
-     "name": "BAPE X LISA CAMO LISA ON APE HEAD TEE LADIES",
-     "price": 99.0,
-     "url": "https://eu.bape.com/products/0zxtew904102r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001PPM701002_BLK_A_2.jpg?v=1797354216",
-     "name": "CLASSIC COLLEGE PULLOVER HOODIE",
-     "price": 239.0,
-     "url": "https://eu.bape.com/products/0zxswmx00214r"
-    },
-    {
-     "available": true,
-     "currency": "EUR",
-     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001SWM801308_GRN_A_5.jpg?v=1797353725",
-     "name": "BAPE LOGO HALF ZIP BOA RELAXED FIT CREWNECK SWEATSHIRT",
-     "price": 249.0,
-     "url": "https://eu.bape.com/products/0zxswm308131r"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Loja BAPE",
-     "url": "https://eu.bape.com"
-    }
-   ],
-   "status": "confirmado",
-   "time": "08:07"
-  },
-  {
    "brand": "nike",
    "date": "2026-12-19",
    "id": "nike-2026-12-19-snkrs-0815",
@@ -6711,6 +6588,24 @@
    ],
    "status": "confirmado",
    "time": "08:15"
+  },
+  {
+   "brand": "bape",
+   "date": "2026-12-19",
+   "id": "bape-2026-12-19",
+   "image": null,
+   "method": "FCFS",
+   "name": "LISA x A BATHING APE \"BABY LISA\" Collection",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "House of Heat°",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBST1pUUEFMT3NJTFhNR1EyV3MtcGVuRUVFa21GOGZMalNDNFMzWWNJOFpJbzRxNlQydGg0RWRqUTYydzhGS184WV8xRUVWaFFydy1wZmpIeXdyUWlHRTRURFlMSF9NS0J0?oc=5"
+    }
+   ],
+   "status": "confirmado",
+   "time": null
   },
   {
    "brand": "palace",
