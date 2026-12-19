@@ -1,6 +1,20 @@
 {
  "avisos": [
   {
+   "message": "BAPE X LISA CAMO LISA COLLEGE MESH CAP LADIES, BAPE X LISA CAMO BABY LISA PLUSH DOLL DAYPACK LADIES, BAPE X LISA BABY LISA KEYCHAIN",
+   "open": null,
+   "t": "2026-12-19T08:07+00:00",
+   "title": "BAPE: 13 peças novas na loja",
+   "url": "https://eu.bape.com"
+  },
+  {
+   "message": "Peças novas na loja\nAgora: SÁB 19 DEZ · 08:07 Lisboa\nAntes: SÁB 19 DEZ",
+   "open": "./#drop=bape-2026-12-19",
+   "t": "2026-12-19T08:07+00:00",
+   "title": "Mudou a data: BAPE",
+   "url": "https://eu.bape.com"
+  },
+  {
    "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
    "open": "./#drop=palace-2026-12-18",
    "t": "2026-12-18T23:32+00:00",
@@ -403,20 +417,6 @@
    "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
    "open": "./#drop=palace-2026-12-18",
    "t": "2026-12-15T21:07+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-15T20:07+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-15T19:07+00:00",
    "title": "Lista revelada: Palace",
    "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
   }
