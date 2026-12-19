@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "nike",
+   "date": "2027-03-05",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "c4dcd725172c",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fnike-air-griffey-max-1-seattles-finest-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-19T04:00+00:00",
+   "source": "Hypebeast",
+   "title": "Nike Honors Two Pacific Northwest Icons With the Air Griffey Max 1 \"Seattle's Finest\"",
+   "url": "https://hypebeast.com/2026/12/nike-air-griffey-max-1-seattles-finest-release-info"
+  },
+  {
+   "brand": "nike",
    "date": "2026-12-18",
    "date_in_title": false,
    "droplist": false,
@@ -942,18 +954,6 @@
    "source": "The Sole Supplier",
    "title": "Corteiz and Nike Lock In a Christmas Day Drop for the Shox R419 “Black Widow”",
    "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNczhscmk4SlpVYk5RcWNtR3U2SXVrWTBVOHU2b0t4QXJiQ0doOE8zcDFxNW5IMzRBUEJHZEQyY0Q4MGd3bDlZckFmRVBhVU9qY1ZYSjdGalpMVlZMczVRcVVjT1RDUVB2WGVjcDRlaEt4YXhNSkNUYzFmN2ZTOW5iQjBMSEZUeDkta2g2LWlZVU9qNWdqTWt2c3dZUHVOTjVZYk1xUUt2YXdsSUsxbW9pUQ?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "fe31556f2544",
-   "image": null,
-   "published": "2026-12-09T08:00+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "8 Drops You Don't Want to Miss This Week Supreme",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObVEzQmlxSXByMjktb0ZxeVNLcHBZZnFtUlZybTFJTVNqXzZmU1JWai1nZXRqMm5ZU1h3a2FWQW1ManprQmUxVXVmREVka3RrbkpHdkUxd0QzZW5raTNzNk1JT25HRDNRLVpKTk1TQ1dxLWkxMnQxYVp2bUpCVlV1N2I4NDRfT3dwdFZYLTJJbVBWaUdkM1I5dkFtVXc?oc=5"
   }
  ]
 }
