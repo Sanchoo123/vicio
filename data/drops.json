@@ -6562,34 +6562,6 @@
    "time": "08:52"
   },
   {
-   "brand": "nike",
-   "date": "2026-12-19",
-   "id": "nike-2026-12-19-snkrs-0800",
-   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/1582a6c3-66ea-43f9-8df0-74115c060bc1/nike%C2%A0sb%C2%A0air%C2%A0max%C2%A095-kyle-wilson-black-and-dutch-green-hf7545-003-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-   "method": "SNKRS · FCFS",
-   "name": "Nike SB Air Max 95 \"Kyle Wilson\" “Black and Dutch Green”",
-   "origin": "nike",
-   "products": [
-    {
-     "color": "Preto/Verde Stadium/Light Lemon Twist/Varsity Maize",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/1582a6c3-66ea-43f9-8df0-74115c060bc1/nike%C2%A0sb%C2%A0air%C2%A0max%C2%A095-kyle-wilson-black-and-dutch-green-hf7545-003-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "Nike SB Air Max 95 \"Kyle Wilson\" “Black and Dutch Green”",
-     "price": 199.99,
-     "sku": "HF7545-003",
-     "url": "https://www.nike.com/pt/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Nike SNKRS Portugal",
-     "url": "https://www.nike.com/pt/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green"
-    }
-   ],
-   "status": "confirmado",
-   "time": "08:00"
-  },
-  {
    "brand": "bape",
    "date": "2026-12-19",
    "id": "bape-2026-12-19",
@@ -6711,6 +6683,34 @@
    ],
    "status": "confirmado",
    "time": "08:07"
+  },
+  {
+   "brand": "nike",
+   "date": "2026-12-19",
+   "id": "nike-2026-12-19-snkrs-0815",
+   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/1582a6c3-66ea-43f9-8df0-74115c060bc1/nike%C2%A0sb%C2%A0air%C2%A0max%C2%A095-kyle-wilson-black-and-dutch-green-hf7545-003-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+   "method": "NIKE.COM",
+   "name": "Nike SB Air Max 95 \"Kyle Wilson\" “Black and Dutch Green”",
+   "origin": "nike",
+   "products": [
+    {
+     "color": "Preto/Verde Stadium/Light Lemon Twist/Varsity Maize",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/1582a6c3-66ea-43f9-8df0-74115c060bc1/nike%C2%A0sb%C2%A0air%C2%A0max%C2%A095-kyle-wilson-black-and-dutch-green-hf7545-003-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Nike SB Air Max 95 \"Kyle Wilson\" “Black and Dutch Green”",
+     "price": 199.99,
+     "sku": "HF7545-003",
+     "url": "https://www.nike.com/pt/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nike SNKRS Portugal",
+     "url": "https://www.nike.com/pt/launch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green"
+    }
+   ],
+   "status": "confirmado",
+   "time": "08:15"
   },
   {
    "brand": "palace",

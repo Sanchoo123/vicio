@@ -847,19 +847,6 @@ DESCRIPTION:Nike x Tekken “King Collection”\nMétodo: NIKE.COM\nNike S
 URL:https://www.nike.com/pt/launch/t/nike-tekken-king-collection
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-19-snkrs-0800@vicio
-DTSTAMP:20261219T000000Z
-DTSTART:20261219T080000Z
-DTEND:20261219T083000Z
-SUMMARY:Nike · Nike SB Air Max 95 "Kyle Wilson" “Black and Dutch Green
- ”
-DESCRIPTION:Nike SB Air Max 95 "Kyle Wilson" “Black and Dutch Green”\n
- Método: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/laun
- ch/t/nike-sb-air-max-95-kyle-wilson-black-and-dutch-green
-URL:https://www.nike.com/pt/launch/t/nike-sb-air-max-95-kyle-wilson-black-
- and-dutch-green
-END:VEVENT
-BEGIN:VEVENT
 UID:bape-2026-12-19@vicio
 DTSTAMP:20261219T000000Z
 DTSTART:20261219T080700Z
@@ -868,6 +855,19 @@ SUMMARY:BAPE · Peças novas na loja
 DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja BAPE: https://eu.bap
  e.com
 URL:https://eu.bape.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nike-2026-12-19-snkrs-0815@vicio
+DTSTAMP:20261219T000000Z
+DTSTART:20261219T081500Z
+DTEND:20261219T084500Z
+SUMMARY:Nike · Nike SB Air Max 95 "Kyle Wilson" “Black and Dutch Green
+ ”
+DESCRIPTION:Nike SB Air Max 95 "Kyle Wilson" “Black and Dutch Green”\n
+ Método: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/
+ nike-sb-air-max-95-kyle-wilson-black-and-dutch-green
+URL:https://www.nike.com/pt/launch/t/nike-sb-air-max-95-kyle-wilson-black-
+ and-dutch-green
 END:VEVENT
 BEGIN:VEVENT
 UID:palace-2026-12-19@vicio
