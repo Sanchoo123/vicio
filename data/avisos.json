@@ -1,6 +1,13 @@
 {
  "avisos": [
   {
+   "message": "Espresso",
+   "open": null,
+   "t": "2026-12-19T19:07+00:00",
+   "title": "Gallery Dept.: 1 peça nova na loja",
+   "url": "https://gallerydept.com"
+  },
+  {
    "message": "A página de palavra-passe saiu. O drop deve estar a decorrer, corre!",
    "open": null,
    "t": "2026-12-19T15:07+00:00",
@@ -410,13 +417,6 @@
    "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
    "open": "./#drop=palace-2026-12-18",
    "t": "2026-12-16T00:07+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-15T23:07+00:00",
    "title": "Lista revelada: Palace",
    "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
   }
