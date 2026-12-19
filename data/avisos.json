@@ -1,6 +1,20 @@
 {
  "avisos": [
   {
+   "message": "A página de palavra-passe saiu. O drop deve estar a decorrer, corre!",
+   "open": null,
+   "t": "2026-12-19T15:07+00:00",
+   "title": "Vigilance: a loja abriu!",
+   "url": "https://vigilancesb.com"
+  },
+  {
+   "message": "VIGILANCE LEATHER GLOVES",
+   "open": null,
+   "t": "2026-12-19T15:07+00:00",
+   "title": "Vigilance: 1 peça nova na loja",
+   "url": "https://vigilancesb.com"
+  },
+  {
    "message": "LISA x A BATHING APE \"BABY LISA\" Collection\nAgora: SÁB 19 DEZ · hora por confirmar\nAntes: SÁB 19 DEZ 08:07",
    "open": "./#drop=bape-2026-12-19",
    "t": "2026-12-19T08:37+00:00",
@@ -403,20 +417,6 @@
    "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
    "open": "./#drop=palace-2026-12-18",
    "t": "2026-12-15T23:07+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
-  },
-  {
-   "message": "ECHO GALLERY: MIRROR OF THE MIND",
-   "open": null,
-   "t": "2026-12-15T22:07+00:00",
-   "title": "Gallery Dept.: 1 peça nova na loja",
-   "url": "https://gallerydept.com"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-15T22:07+00:00",
    "title": "Lista revelada: Palace",
    "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
   }
