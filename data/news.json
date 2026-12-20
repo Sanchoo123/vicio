@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-27",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "1283078b1854",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fnike-shox-monsterfly-iq7384-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-20T14:00+00:00",
+   "source": "Hypebeast",
+   "title": "Nike’s Shox Monsterfly Pairs a Slim Forefoot With a Sculpted Silver Heel",
+   "url": "https://hypebeast.com/2026/12/nike-shox-monsterfly-black-grey-iq7384-001-iq7384-002-release-info"
+  },
+  {
    "brand": "bape",
    "date": "2026-12-19",
    "date_in_title": true,
@@ -942,18 +954,6 @@
    "source": "Wisevoter",
    "title": "Nike and Corteiz to Launch 'Black Widow' Shox R419 on December 25",
    "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM2xWVHF2MzcwaFRkeWx0bXpWTEdJaDF4ZHpqcTExODhtMTNYVFBzNDFUVnRuaF9Pam1PcXRMbXJHemhCVDdzaEtVV2FiMzlZSmp0N3V5NnNsS2w5YzJWZ0cyeEFORDFGT05Rd1VBZDhRWF9DamRXZ21IbWhmSERJeG1raGhwbzg?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "67c405d970e1",
-   "image": null,
-   "published": "2026-12-09T10:49+00:00",
-   "quiet": true,
-   "source": "LBB - Little Black Book",
-   "title": "Supreme Music Welcomes Philip Calisto and Philip Eisenfeldt — LBB",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQelVoclhFV0x5MnBfZmlsMnpsNVhQZWF0UWNIQkdJUGp4MjZ0c1YzTmxiWWlfeXExMnNRTlAxUGlJdVdzSUdKUGhJdWo0SFFVQmlpMkdrRjdSNlYwWTRhd29ZRmNKblN3eGlfWkFMTEZWVmdjUnpuTHhoZm1ocEpMcTZKcjFWQXNlY1lGaUxVYw?oc=5"
   }
  ]
 }
