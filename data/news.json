@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "afdab0d21f45",
+   "image": null,
+   "published": "2026-12-20T16:42+00:00",
+   "quiet": true,
+   "source": "WWD",
+   "title": "Nike’s Classic Air Max 90 Sneaker Is Getting a New Supreme Collaboration",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHM0MGEwZWZyWlBaeVNpc0xjWjhpUXVpS19hVG56ZlRzTUc1d1BSUl95Szd5OHNvNmpMUXlhSkRyejJtdVBhODR6ZTVOT3dydy1sLUd1WXJHUGZva0hUV0F5a0hscVpRZmxFZmxrVGh0VW4zamxaRWxnZXdvNWlQSDAzMnBHTWlSeFR6Q0J3Z0VwN0I4NGJ5UnQ0UFhacXB4N0RqUw?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-27",
    "date_in_title": false,
@@ -941,19 +953,6 @@
    "source": "House of Heat°",
    "title": "Shoe Palace x Disney Present Mickey & Friends Varsity Jacket on Dec. 14",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkMzQXBXV3FjOWZSSnBPcFVqYi15OUE1Y2RJSThzZ0ZXdnBQWjdWV2NYVF90OTNYVzFJSDVZcWVGMTRlTHYwNXNtdF94UlNVVTZBRHVuZGFjNmFMVW5PX0Q3MVNWb3VXVXZZMlozNEFSa0t6VnhPcVE3bGt6QkdaSg?oc=5"
-  },
-  {
-   "brand": "corteiz",
-   "date": "2026-12-25",
-   "date_in_title": true,
-   "droplist": false,
-   "id": "310c615055da",
-   "image": null,
-   "published": "2026-12-09T12:28+00:00",
-   "quiet": true,
-   "source": "Wisevoter",
-   "title": "Nike and Corteiz to Launch 'Black Widow' Shox R419 on December 25",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOM2xWVHF2MzcwaFRkeWx0bXpWTEdJaDF4ZHpqcTExODhtMTNYVFBzNDFUVnRuaF9Pam1PcXRMbXJHemhCVDdzaEtVV2FiMzlZSmp0N3V5NnNsS2w5YzJWZ0cyeEFORDFGT05Rd1VBZDhRWF9DamRXZ21IbWhmSERJeG1raGhwbzg?oc=5"
   }
  ]
 }
