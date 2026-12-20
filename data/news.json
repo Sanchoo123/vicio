@@ -1,6 +1,19 @@
 {
  "news": [
   {
+   "brand": "corteiz",
+   "date": "2026-12-30",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "7514f72cd934",
+   "image": null,
+   "published": "2026-12-20T21:12+00:00",
+   "quiet": true,
+   "source": "stupidDOPE",
+   "title": "Corteiz x Nike Track Jacket, Pants and Bag Get Priced Ahead of the December 30 SNKRS Drop",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQi1qajR4dUplaW5zb1pyOXhmRUF0RE5uSWhfRktleHBPblB2blV2elRpM1U4M0pkZVJwa1luMWxsZV9ydjZNb0pRV1Nfb0ozZGpDbWJMa2dBbFkzalRzdVY0NTl4SVFsWWZTMjhqNFRFMy0yRmRUa3U3X0tYYXdiYUtoT3FIcThkemdfX3BEVGpfRXVhZ0lEa255ZUw4WFVTdnZ2NWdQWHFTTWdoN1llZ1VlYjZ4SEZIVWJ6MQ?oc=5"
+  },
+  {
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
@@ -941,18 +954,6 @@
    "source": "Sneaker Bar Detroit",
    "title": "Palace x Carhartt WIP Fall/Winter 2026 Collection Releases December 11th",
    "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOR1RCSUs1WDdJRml3Uk5Na2gwRGotY0ZDSGdBeWpwVXN1ZXdUTGxqbkJHR0N1WmtQdFVjdnhLbFFzODdlM3ZxSFJNTkpZcnpoZEpRbFQtZE9PdmkwRkhzSkJkZW5jNDU1VzJlbHFPWUtvcGtHQWtBM2dxUzhvVTJJWFdGYnllT0podVE?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "136aca120e9e",
-   "image": null,
-   "published": "2026-12-09T13:06+00:00",
-   "quiet": true,
-   "source": "House of Heat°",
-   "title": "Shoe Palace x Disney Present Mickey & Friends Varsity Jacket on Dec. 14",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZkMzQXBXV3FjOWZSSnBPcFVqYi15OUE1Y2RJSThzZ0ZXdnBQWjdWV2NYVF90OTNYVzFJSDVZcWVGMTRlTHYwNXNtdF94UlNVVTZBRHVuZGFjNmFMVW5PX0Q3MVNWb3VXVXZZMlozNEFSa0t6VnhPcVE3bGt6QkdaSg?oc=5"
   }
  ]
 }

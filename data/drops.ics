@@ -940,6 +940,25 @@ URL:https://www.nike.com/pt/launch/t/air-force-1-low-protro-black-and-veno
  m-green-snkrs
 END:VEVENT
 BEGIN:VEVENT
+UID:corteiz-2026-12-30@vicio
+DTSTAMP:20261230T000000Z
+DTSTART;VALUE=DATE:20261230
+DTEND;VALUE=DATE:20261231
+SUMMARY:Corteiz · Corteiz x Nike Track Jacket\, Pants and Bag Get Priced 
+ Ahead of the December 30 SNKRS Drop
+DESCRIPTION:Corteiz x Nike Track Jacket\, Pants and Bag Get Priced Ahead o
+ f the December 30 SNKRS Drop\nMétodo: FCFS\nstupidDOPE: https://news.goo
+ gle.com/rss/articles/CBMivAFBVV95cUxNQi1qajR4dUplaW5zb1pyOXhmRUF0RE5uSWhf
+ RktleHBPblB2blV2elRpM1U4M0pkZVJwa1luMWxsZV9ydjZNb0pRV1Nfb0ozZGpDbWJMa2dBb
+ FkzalRzdVY0NTl4SVFsWWZTMjhqNFRFMy0yRmRUa3U3X0tYYXdiYUtoT3FIcThkemdfX3BEVG
+ pfRXVhZ0lEa255ZUw4WFVTdnZ2NWdQWHFTTWdoN1llZ1VlYjZ4SEZIVWJ6MQ?oc=5
+URL:https://news.google.com/rss/articles/CBMivAFBVV95cUxNQi1qajR4dUplaW5zb
+ 1pyOXhmRUF0RE5uSWhfRktleHBPblB2blV2elRpM1U4M0pkZVJwa1luMWxsZV9ydjZNb0pRV1
+ Nfb0ozZGpDbWJMa2dBbFkzalRzdVY0NTl4SVFsWWZTMjhqNFRFMy0yRmRUa3U3X0tYYXdiYUt
+ oT3FIcThkemdfX3BEVGpfRXVhZ0lEa255ZUw4WFVTdnZ2NWdQWHFTTWdoN1llZ1VlYjZ4SEZI
+ VWJ6MQ?oc=5
+END:VEVENT
+BEGIN:VEVENT
 UID:palace-2027-01-08@vicio
 DTSTAMP:20270108T000000Z
 DTSTART:20270108T110000Z
