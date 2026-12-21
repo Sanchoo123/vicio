@@ -2,6 +2,19 @@
  "news": [
   {
    "brand": "bape",
+   "date": "2026-12-26",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "d033560880f8",
+   "image": null,
+   "published": "2026-12-21T19:46+00:00",
+   "quiet": true,
+   "source": "House of Heat°",
+   "title": "Godzilla x BAPE Holiday 2026 Collection Releases in Japan on Dec. 26",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CY2NhV0V0MFBPNFJyUFplclVhVlN2VHNIVEx5dUZiX01fcW1tSUNiQzJtRktqZ0N3MXozZm1Tbjc3LWMzV1dKUnZRSU5CMVNlSUluMEgtbHp4LUltd3FNQzZ4eG0ybk0?oc=5"
+  },
+  {
+   "brand": "bape",
    "date_in_title": false,
    "droplist": false,
    "id": "d3cc09e8926a",
@@ -943,18 +956,6 @@
    "source": "Sole Retriever",
    "title": "Working In Style: Stussy and Dr. Marten are Dropping a Pack of 7735 ST Boots",
    "url": "https://www.soleretriever.com/news/articles/stussy-x-dr-marten-7735-st-boot-pack-preview"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "5af9ab59afa5",
-   "image": null,
-   "published": "2026-12-10T12:30+00:00",
-   "quiet": true,
-   "source": "The Economic Times",
-   "title": "Supreme Industries - Inox Wind among 6 stocks hitting 52-week low; slipped up to 24% in a month",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNYXVoZGFxRi1aaHJ1RmFaY1pScDNSOUpOai1LUERDMmhHRmtqWXVpeVlsMnNsVWxLeE0wdUh6eXdhdDB5d2p2UTkxdmltekJiM2xiQ1E3UVpmekhNZkNkZC1oX3psZ0ozdHh1Zzl1YUh4ZnlsQ0Z4UFpXMndIZk5NNlNHMVNuVUZNVVYweV9UMmtEZ2JLNC10QUNNWkE3amV0Ync1M08xdmFuQnA4aVdlVzhoajBEQUV2WWFjV29mUmUzVHAtQ2dIRUh0SnBlTjlkRjB4UDBkRWVsT1NsTERkTERBUHZ2dEdZa3RCazBFbWlEajkycEE?oc=5"
   }
  ]
 }
