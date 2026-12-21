@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "bape",
+   "date": "2026-12-26",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "28899c6e6ebf",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fbape-godzilla-minus-zero-japan-2026-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-21T15:32+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "BAPE and Godzilla Reunite After 10 Years for a Japan-Exclusive Drop",
+   "url": "https://hypebeast.com/2026/12/bape-godzilla-minus-zero-baby-milo-japan-t-shirts-release-info"
+  },
+  {
    "brand": "corteiz",
    "date": "2026-12-25",
    "date_in_title": true,
@@ -943,18 +955,6 @@
    "source": "Hypebeast",
    "title": "StreetSouk and Nike Unveil Debut Collaborative Air Force 1 Low",
    "url": "https://hypebeast.com/2026/12/streetsouk-nike-air-force-1-low-collaboration-release-info"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-18",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "631a3ed7b130",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F09%2Fnike-tekken-king-collection-apparel-footwear-campaign-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-10T02:45+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Nike and TEKKEN Bring Their In-Game \"King\" Collection to Life",
-   "url": "https://hypebeast.com/2026/12/nike-tekken-king-collection-apparel-footwear-campaign-release-info"
   }
  ]
 }
