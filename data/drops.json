@@ -6654,6 +6654,24 @@
    "time": "08:00"
   },
   {
+   "brand": "palace",
+   "date": "2026-12-21",
+   "id": "palace-2026-12-21",
+   "image": null,
+   "method": "FCFS",
+   "name": "Shoe Palace x Naruto Collection",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "JustFreshKicks",
+     "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2WVlmVnpWMDNEdk5Sa1FfQ01hUi01YXBYajFJOW9PTVF4SVJmU21ERTJTQUN6clk1YUdnUFByb1VYYmxrU2tHOElkZ1dxdmdUNU5nX2t2WUtCeDlBal94WVV1TDVyQU00?oc=5"
+    }
+   ],
+   "status": "confirmado",
+   "time": null
+  },
+  {
    "brand": "nike",
    "date": "2026-12-25",
    "id": "nike-2026-12-25-snkrs-0800",

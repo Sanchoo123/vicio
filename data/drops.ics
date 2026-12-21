@@ -901,6 +901,20 @@ URL:https://www.nike.com/pt/launch/t/air-force-1-street-souk-slime-greens-
  rage-green-and-white
 END:VEVENT
 BEGIN:VEVENT
+UID:palace-2026-12-21@vicio
+DTSTAMP:20261221T000000Z
+DTSTART;VALUE=DATE:20261221
+DTEND;VALUE=DATE:20261222
+SUMMARY:Palace · Shoe Palace x Naruto Collection
+DESCRIPTION:Shoe Palace x Naruto Collection\nMétodo: FCFS\nJustFreshKicks
+ : https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2WVlmVnpWMDNEdk5Sa1
+ FfQ01hUi01YXBYajFJOW9PTVF4SVJmU21ERTJTQUN6clk1YUdnUFByb1VYYmxrU2tHOElkZ1d
+ xdmdUNU5nX2t2WUtCeDlBal94WVV1TDVyQU00?oc=5
+URL:https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2WVlmVnpWMDNEdk5Sa
+ 1FfQ01hUi01YXBYajFJOW9PTVF4SVJmU21ERTJTQUN6clk1YUdnUFByb1VYYmxrU2tHOElkZ1
+ dxdmdUNU5nX2t2WUtCeDlBal94WVV1TDVyQU00?oc=5
+END:VEVENT
+BEGIN:VEVENT
 UID:nike-2026-12-25-snkrs-0800@vicio
 DTSTAMP:20261225T000000Z
 DTSTART:20261225T080000Z

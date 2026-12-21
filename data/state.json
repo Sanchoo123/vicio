@@ -248,6 +248,7 @@
   "bb6750a2875a",
   "bbfa97c1de5b",
   "bc90e75acb94",
+  "bd870f71911d",
   "bf6d684cc160",
   "c0560e57be70",
   "c08b43ac7660",
@@ -1050,6 +1051,14 @@
    "img": true,
    "n": 0,
    "status": "rumor",
+   "time": null
+  },
+  "palace-2026-12-21": {
+   "date": "2026-12-21",
+   "droplist": false,
+   "img": false,
+   "n": 0,
+   "status": "confirmado",
    "time": null
   },
   "palace-2027-01-08": {
