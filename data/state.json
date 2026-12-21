@@ -137,6 +137,7 @@
   "68048930d8fb",
   "68349ebf9e7c",
   "687065892754",
+  "68af980af2be",
   "698af0b5d9f1",
   "6a17cd6b93c1",
   "6a8423f13273",
@@ -190,6 +191,7 @@
   "8dc5f376b963",
   "8f25591e818d",
   "904dc78afbce",
+  "907fc71e3c4a",
   "90ee64e7991c",
   "9219817e59be",
   "93646a5dcc1d",
@@ -524,7 +526,7 @@
   "corteiz-2026-12-25": {
    "date": "2026-12-25",
    "droplist": false,
-   "img": false,
+   "img": true,
    "n": 0,
    "status": "confirmado",
    "time": null
