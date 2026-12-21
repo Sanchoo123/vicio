@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2027-01-14",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "7c9be67171f3",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fnike-dunk-low-valentines-day-candy-heart-red-ir2427-600-official-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-21T09:00+00:00",
+   "source": "Hypebeast",
+   "title": "Nike Covers the Dunk Low in All-Red Candy Hearts for Valentine's Day 2027",
+   "url": "https://hypebeast.com/2026/12/nike-dunk-low-valentines-day-candy-heart-red-ir2427-600-official-look-release-info"
+  },
+  {
    "brand": "palace",
    "date": "2026-12-21",
    "date_in_title": true,
@@ -942,18 +954,6 @@
    "source": "Hypebeast Fashion",
    "title": "Virgil Abloh’s Pan-African Flag Supreme Box Logo Drops at ‘The Codes’ in NYC",
    "url": "https://hypebeast.com/2026/12/virgil-abloh-pan-african-flag-supreme-box-logo-the-codes-nyc"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "8f25591e818d",
-   "image": null,
-   "published": "2026-12-09T15:20+00:00",
-   "quiet": true,
-   "source": "stupidDOPE",
-   "title": "Corteiz’s Nike Shox R419 “Black Widow” Makes 4:19 Part of the Design",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSVl2SHdVN2UyNDZRTzdIaUZXYlkyRG5nd2x1UmhTME1hNHdYX1hJeVNVX0lrbW93ckR1NW9HQWdyN1RWZC1FQ29yX05qVnMtZmdXdTI2TzJyb290Tm1xQmtPeUVuZ0RDd0pqMW1VMGtXLWljVWdST3czRHVFOUNseWZFNWN4Nmd4RzZvNDRqaVYzOG5lMnNKLWhqTFI?oc=5"
   }
  ]
 }
