@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "b767b50261f9",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Foakley-palace-skateboards-holiday-2026-collaboration-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-21T12:15+00:00",
+   "source": "Hypebeast",
+   "title": "Oakley and Palace Skateboards Suit Up for the Mountain in Custom Camo",
+   "url": "https://hypebeast.com/2026/12/oakley-palace-skateboards-holiday-2026-collaboration-collection-release-info"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-24",
    "date_in_title": false,
@@ -942,18 +953,6 @@
    "source": "Sole Retriever",
    "title": "True Hollywood Story: Gallery Department Spills Paint on a Checkered Vans Authentic",
    "url": "https://www.soleretriever.com/sneaker-release-dates/vans/vans-authentic/vans-authentic-44-gallery-dept-vn000y30705"
-  },
-  {
-   "brand": "gallerydept",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "c4c293e8d2c1",
-   "image": null,
-   "published": "2026-12-09T19:02+00:00",
-   "quiet": true,
-   "source": "House of Heat°",
-   "title": "Gallery Dept.'s \"Checkerboard\" OTW by Vans Authentic 44 Coming Soon",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JX2REZm9VTS1SUVRva1U3WWVnTmpaZFJ5SHpFSmlxQklsc0hrWFpnaVN1T1duVUpzMFVIYWs5dEhYalYyU0w3RVB1VTJreDdEcDdvV1d5Y0xtWGtqYjFZNE9jYW9PSE1XWk1ZWGxLWnBqdHh2ckplWDh3?oc=5"
   }
  ]
 }
