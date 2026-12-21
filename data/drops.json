@@ -6626,34 +6626,6 @@
    "time": null
   },
   {
-   "brand": "nike",
-   "date": "2026-12-21",
-   "id": "nike-2026-12-21-snkrs-0800",
-   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/272fe6c6-67f6-4c79-baa3-758493f5f61a/air%C2%A0force%C2%A01%C2%A0x%C2%A0street%C2%A0souk%C2%A0-slime%C2%A0greens-%C2%A0-rage%C2%A0green%C2%A0and%C2%A0white-io4366-300-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-   "method": "SNKRS · FCFS",
-   "name": "Air Force 1 x Street Souk \"Slime Greens\" “Rage Green and White”",
-   "origin": "nike",
-   "products": [
-    {
-     "color": "Verde Rage/Branco/Verde Rage",
-     "currency": "EUR",
-     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/272fe6c6-67f6-4c79-baa3-758493f5f61a/air%C2%A0force%C2%A01%C2%A0x%C2%A0street%C2%A0souk%C2%A0-slime%C2%A0greens-%C2%A0-rage%C2%A0green%C2%A0and%C2%A0white-io4366-300-%E2%80%93-data-de-lan%C3%A7amento.jpg",
-     "name": "Air Force 1 x Street Souk \"Slime Greens\" “Rage Green and White”",
-     "price": 149.99,
-     "sku": "IO4366-300",
-     "url": "https://www.nike.com/pt/launch/t/air-force-1-street-souk-slime-greens-rage-green-and-white"
-    }
-   ],
-   "sources": [
-    {
-     "name": "Nike SNKRS Portugal",
-     "url": "https://www.nike.com/pt/launch/t/air-force-1-street-souk-slime-greens-rage-green-and-white"
-    }
-   ],
-   "status": "confirmado",
-   "time": "08:00"
-  },
-  {
    "brand": "represent",
    "date": "2026-12-21",
    "id": "represent-2026-12-21",
@@ -6911,6 +6883,34 @@
    ],
    "status": "confirmado",
    "time": "08:07"
+  },
+  {
+   "brand": "nike",
+   "date": "2026-12-21",
+   "id": "nike-2026-12-21-snkrs-0816",
+   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/272fe6c6-67f6-4c79-baa3-758493f5f61a/air%C2%A0force%C2%A01%C2%A0x%C2%A0street%C2%A0souk%C2%A0-slime%C2%A0greens-%C2%A0-rage%C2%A0green%C2%A0and%C2%A0white-io4366-300-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+   "method": "NIKE.COM",
+   "name": "Air Force 1 x Street Souk \"Slime Greens\" “Rage Green and White”",
+   "origin": "nike",
+   "products": [
+    {
+     "color": "Verde Rage/Branco/Verde Rage",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/272fe6c6-67f6-4c79-baa3-758493f5f61a/air%C2%A0force%C2%A01%C2%A0x%C2%A0street%C2%A0souk%C2%A0-slime%C2%A0greens-%C2%A0-rage%C2%A0green%C2%A0and%C2%A0white-io4366-300-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Air Force 1 x Street Souk \"Slime Greens\" “Rage Green and White”",
+     "price": 149.99,
+     "sku": "IO4366-300",
+     "url": "https://www.nike.com/pt/launch/t/air-force-1-street-souk-slime-greens-rage-green-and-white"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nike SNKRS Portugal",
+     "url": "https://www.nike.com/pt/launch/t/air-force-1-street-souk-slime-greens-rage-green-and-white"
+    }
+   ],
+   "status": "confirmado",
+   "time": "08:16"
   },
   {
    "brand": "palace",

@@ -888,19 +888,6 @@ URL:https://hypebeast.com/2026/12/palace-skateboards-the-north-face-purple
  -label-japan-exclusive-fw26-collection-release-info
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-21-snkrs-0800@vicio
-DTSTAMP:20261221T000000Z
-DTSTART:20261221T080000Z
-DTEND:20261221T083000Z
-SUMMARY:Nike · Air Force 1 x Street Souk "Slime Greens" “Rage Green and
-  White”
-DESCRIPTION:Air Force 1 x Street Souk "Slime Greens" “Rage Green and Whi
- te”\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/
- pt/launch/t/air-force-1-street-souk-slime-greens-rage-green-and-white
-URL:https://www.nike.com/pt/launch/t/air-force-1-street-souk-slime-greens-
- rage-green-and-white
-END:VEVENT
-BEGIN:VEVENT
 UID:represent-2026-12-21@vicio
 DTSTAMP:20261221T000000Z
 DTSTART:20261221T080700Z
@@ -909,6 +896,19 @@ SUMMARY:Represent · Peças novas na loja
 DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja Represent: https://r
  epresentclo.com
 URL:https://representclo.com
+END:VEVENT
+BEGIN:VEVENT
+UID:nike-2026-12-21-snkrs-0816@vicio
+DTSTAMP:20261221T000000Z
+DTSTART:20261221T081600Z
+DTEND:20261221T084600Z
+SUMMARY:Nike · Air Force 1 x Street Souk "Slime Greens" “Rage Green and
+  White”
+DESCRIPTION:Air Force 1 x Street Souk "Slime Greens" “Rage Green and Whi
+ te”\nMétodo: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/la
+ unch/t/air-force-1-street-souk-slime-greens-rage-green-and-white
+URL:https://www.nike.com/pt/launch/t/air-force-1-street-souk-slime-greens-
+ rage-green-and-white
 END:VEVENT
 BEGIN:VEVENT
 UID:palace-2026-12-21@vicio
