@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "nike",
+   "date": "2027-01-16",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "317a6e0ae0d7",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F20%2Fparis-saint-germain-psg-jordan-brand-expand-with-wings-apparel-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-21T09:28+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "PSG and Jordan Brand Expand Their Partnership With the \"Wings\" Apparel Collection",
+   "url": "https://hypebeast.com/2026/12/paris-saint-germain-psg-jordan-brand-expand-with-wings-apparel-collection-release-info"
+  },
+  {
+   "brand": "nike",
    "date": "2027-01-14",
    "date_in_title": false,
    "droplist": false,
@@ -942,18 +954,6 @@
    "source": "Hypebeast",
    "title": "Virgil Abloh’s Pan-African Flag Supreme Box Logo Drops at ‘The Codes’ in NYC",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0YtaFowNnNLbWRjY0JmTG81VldhQnhpWm1XUmJtMVg3UUpVS01vbnduNTc3c0dzazYtRDZnQ3FXbUNVVk8zcURtSnl3dkJMdnJnczJkSFNkVFdKaHhMQmtNUzhIWkJEdENLVmhMUHRQSExQM1NjS2o3VkFIUk5aanN5UWktOUFSZXA0NmZvd1ZuMEw2?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date": "2027-01-18",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "687065892754",
-   "image": null,
-   "published": "2026-12-09T17:02+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Virgil Abloh’s Pan-African Flag Supreme Box Logo Drops at ‘The Codes’ in NYC",
-   "url": "https://hypebeast.com/2026/12/virgil-abloh-pan-african-flag-supreme-box-logo-the-codes-nyc"
   }
  ]
 }
