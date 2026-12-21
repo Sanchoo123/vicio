@@ -118,6 +118,7 @@
   "5a69e0a45a1e",
   "5af9ab59afa5",
   "5cf9d2e0893f",
+  "5dfb289ac751",
   "5e6ffc736692",
   "5eb791a78018",
   "5f231b2b7995",
@@ -1254,6 +1255,14 @@
    "n": 0,
    "status": "previsto",
    "time": "16:00"
+  },
+  "supreme-2026-12-24": {
+   "date": "2026-12-24",
+   "droplist": false,
+   "img": true,
+   "n": 0,
+   "status": "rumor",
+   "time": null
   },
   "supreme-2027-01-18": {
    "date": "2027-01-18",

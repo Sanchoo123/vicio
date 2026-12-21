@@ -925,6 +925,19 @@ URL:https://news.google.com/rss/articles/CBMiaEFVX3lxTFA2WVlmVnpWMDNEdk5Sa
  dxdmdUNU5nX2t2WUtCeDlBal94WVV1TDVyQU00?oc=5
 END:VEVENT
 BEGIN:VEVENT
+UID:supreme-2026-12-24@vicio
+DTSTAMP:20261224T000000Z
+DTSTART;VALUE=DATE:20261224
+DTEND;VALUE=DATE:20261225
+SUMMARY:Supreme · Supreme and Dr. Martens Rework the 1461 3-Eye Shoe With
+  a Woven Leather Upper (rumor)
+DESCRIPTION:Supreme and Dr. Martens Rework the 1461 3-Eye Shoe With a Wove
+ n Leather Upper\nMétodo: FCFS\nHypebeast: https://hypebeast.com/2026/12/
+ supreme-dr-martens-1461-woven-leather-upper-fall-2026-release-info
+URL:https://hypebeast.com/2026/12/supreme-dr-martens-1461-woven-leather-up
+ per-fall-2026-release-info
+END:VEVENT
+BEGIN:VEVENT
 UID:nike-2026-12-25-snkrs-0800@vicio
 DTSTAMP:20261225T000000Z
 DTSTART:20261225T080000Z

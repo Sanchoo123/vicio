@@ -6931,6 +6931,24 @@
    "time": null
   },
   {
+   "brand": "supreme",
+   "date": "2026-12-24",
+   "id": "supreme-2026-12-24",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fsupreme-dr-martens-1461-woven-leather-upper-fall-2026-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "method": "FCFS",
+   "name": "Supreme and Dr. Martens Rework the 1461 3-Eye Shoe With a Woven Leather Upper",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "Hypebeast",
+     "url": "https://hypebeast.com/2026/12/supreme-dr-martens-1461-woven-leather-upper-fall-2026-release-info"
+    }
+   ],
+   "status": "rumor",
+   "time": null
+  },
+  {
    "brand": "nike",
    "date": "2026-12-25",
    "id": "nike-2026-12-25-snkrs-0800",

@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date": "2026-12-24",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "5dfb289ac751",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fsupreme-dr-martens-1461-woven-leather-upper-fall-2026-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-21T11:30+00:00",
+   "source": "Hypebeast",
+   "title": "Supreme and Dr. Martens Rework the 1461 3-Eye Shoe With a Woven Leather Upper",
+   "url": "https://hypebeast.com/2026/12/supreme-dr-martens-1461-woven-leather-upper-fall-2026-release-info"
+  },
+  {
    "brand": "nike",
    "date": "2027-01-16",
    "date_in_title": false,
@@ -942,18 +954,6 @@
    "source": "House of Heat°",
    "title": "Gallery Dept.'s \"Checkerboard\" OTW by Vans Authentic 44 Coming Soon",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1JX2REZm9VTS1SUVRva1U3WWVnTmpaZFJ5SHpFSmlxQklsc0hrWFpnaVN1T1duVUpzMFVIYWs5dEhYalYyU0w3RVB1VTJreDdEcDdvV1d5Y0xtWGtqYjFZNE9jYW9PSE1XWk1ZWGxLWnBqdHh2ckplWDh3?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "c42ffbc06fa8",
-   "image": null,
-   "published": "2026-12-09T17:04+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Virgil Abloh’s Pan-African Flag Supreme Box Logo Drops at ‘The Codes’ in NYC",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQX0YtaFowNnNLbWRjY0JmTG81VldhQnhpWm1XUmJtMVg3UUpVS01vbnduNTc3c0dzazYtRDZnQ3FXbUNVVk8zcURtSnl3dkJMdnJnczJkSFNkVFdKaHhMQmtNUzhIWkJEdENLVmhMUHRQSExQM1NjS2o3VkFIUk5aanN5UWktOUFSZXA0NmZvd1ZuMEw2?oc=5"
   }
  ]
 }
