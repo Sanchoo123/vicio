@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "9e0eded5ae56",
+   "image": null,
+   "published": "2026-12-22T16:14+00:00",
+   "quiet": true,
+   "source": "The Sole Supplier",
+   "title": "Oakley x Palace, Kith x Lord of the Rings, Supreme x Dr. Martens and More on Our Radar",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMDd1NGdPOVBxOXowRzdlS2hXX1BTcG0yUS1JcDFvV3M0SUJWZGJ2ZUI4TGF0b19DQWFqMG9GMjIxd25EZzBKeFNKWlc5R1BSdU9EQnlxRzZMNzZSWGZVVVlWUVNwc0RMNTc0MWZkZ3llUlNiNXBQaG5MMlktVlYtdVNtejZHT3A2Y1BzanRWZDE5TUdJUVVsMQ?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-21",
    "date_in_title": false,
@@ -945,18 +957,6 @@
    "source": "Complex",
    "title": "Stüssy and Dr Martens Collab on ‘80s Work Boot Silhouette",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1ZRVdGTVlZdmVOV3QyZkZQZnhWaWV2WWFHVk1xdldaZEF2MnptNTF2YTlPQnF0czJxU09lbVJTZ0lzRE5penFWbGptdWx5OWtJNms3dFF3MTVxT2RPVUt2di1CSXFrNFVFTWR5LVNGTER3RmgwSzNST1JxOHY?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "df433531d783",
-   "image": null,
-   "published": "2026-12-11T08:00+00:00",
-   "quiet": true,
-   "source": "Business Today",
-   "title": "Jindal Supreme (India) Ltd Share Price Today,, JSIPL Share Price NSE, BSE",
-   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQV3M3TFVEMTFrS3JReVBGSlF6SmlfSzZZSGdoQ1h1c3BZYVkwWHFvREpjTGZyYzFnazRYVm9GSWVZUG1NY1RFWVFqdHZwY1ZLMzFWbzJCNU04QUlPbU5nQ2RNdW1Ea1hCTzd2a25QclVxWmpzSFJfRHlhdHVOV0czMXk2V2Nxd3l0eE9wWHBB?oc=5"
   }
  ]
 }
