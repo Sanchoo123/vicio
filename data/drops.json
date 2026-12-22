@@ -6931,6 +6931,49 @@
    "time": null
   },
   {
+   "brand": "bape",
+   "date": "2026-12-22",
+   "id": "bape-2026-12-22",
+   "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002GDM701010_SVR_A_3.jpg?v=1797941193",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": false,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/002GDM701010_SVR_A_3.jpg?v=1797941193",
+     "name": "MILO ON APE HEAD METAL KEYCHAIN",
+     "price": 35.0,
+     "url": "https://eu.bape.com/products/0zxacmx01082r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001WHM701302_BLU_A_3.jpg?v=1797356434",
+     "name": "TYPE 2 BAPEX",
+     "price": 665.0,
+     "url": "https://eu.bape.com/products/0zxwhm302871r"
+    },
+    {
+     "available": true,
+     "currency": "EUR",
+     "image": "https://cdn.shopify.com/s/files/1/0691/3110/8577/files/001ZPM801304_BLK_A.jpg?v=1797941001",
+     "name": "COLOR CAMO SPLIT DOUBLE SHARK FULL ZIP HOODIE",
+     "price": 449.0,
+     "url": "https://eu.bape.com/products/0zxswm304151r"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja BAPE",
+     "url": "https://eu.bape.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "12:07"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-24",
    "id": "supreme-2026-12-24",
@@ -6998,10 +7041,6 @@
     {
      "name": "Sneaker News",
      "url": "https://sneakernews.com/2026/12/21/corteiz-nike-shox-r419-black-varsity-red-metallic-silver-iq9951-002/"
-    },
-    {
-     "name": "Sneaker News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFpKRGFESXdNVGpUb3hQRnpVdmxNdnF3Y1oxNDdhVnYyNXc5U3NCYlJjT2V5UWEtNEV2aXg0QVhMSTZqbUc3Wm13QldsSEZiNlFRVTN3NWJSdV9oR2FJYjlKSVF2M1hQbEtNaDBPUE1TNkQzSGwzWTU4N29nbVBRNE1JcHVUVnZGeUtTZHFjNHdXV21IWFBoSERET1RHS0JnY0FRdnp30gGmAUFVX3lxTE1oWkpEYURJd01UalRveFBGelV2bE12cXdjWjE0N2FWdjI1dzlTc0JiUmNPZXlRYS00RXZpeDRBWExJNmptRzdabXdCV2xIRmI2UVFVM3c1YlJ1X2hHYUliOUpJUXYzWFBsS01oME9QTVM2RDNIbDNZNTg3b2dtUFE0TUlwdVRWdkZ5S1NkcWM0d1dXbUhYUGhIRERPVEdLQmdjQVF2enc?oc=5"
     }
    ],
    "status": "confirmado",
@@ -7013,20 +7052,16 @@
    "id": "bape-2026-12-26",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fbape-godzilla-minus-zero-japan-2026-00.jpg?w=800&cbr=1&q=90&fit=max",
    "method": "FCFS",
-   "name": "Godzilla x BAPE Holiday 2026 Collection",
+   "name": "BAPE and Godzilla Reunite After 10 Years for a Japan-Exclusive Drop",
    "origin": "rss",
    "products": [],
    "sources": [
     {
      "name": "Hypebeast Fashion",
      "url": "https://hypebeast.com/2026/12/bape-godzilla-minus-zero-baby-milo-japan-t-shirts-release-info"
-    },
-    {
-     "name": "House of Heat°",
-     "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9CY2NhV0V0MFBPNFJyUFplclVhVlN2VHNIVEx5dUZiX01fcW1tSUNiQzJtRktqZ0N3MXozZm1Tbjc3LWMzV1dKUnZRSU5CMVNlSUluMEgtbHp4LUltd3FNQzZ4eG0ybk0?oc=5"
     }
    ],
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   {
