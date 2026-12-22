@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-21",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "405687c62510",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Fnike-kevin-durant-lifetime-deal-ends-kd19-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-21T23:55+00:00",
+   "source": "Hypebeast",
+   "title": "Nike Ends Its Lifetime Deal With Kevin Durant",
+   "url": "https://hypebeast.com/2026/12/nike-ends-kevin-durant-lifetime-deal"
+  },
+  {
    "brand": "bape",
    "date": "2026-12-26",
    "date_in_title": true,
@@ -945,17 +957,6 @@
    "source": "Sneaker News",
    "title": "Where To Buy The Nike Air Zoom Flight ’98 The Glove “Royal Blue”",
    "url": "https://sneakernews.com/2026/12/10/nike-air-zoom-flight-98-the-glove-royal-blue/"
-  },
-  {
-   "brand": "stussy",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "c1e6353b8bb5",
-   "image": "https://images.soleretriever.com/blog/620ca64d5343ec42528154152963d27eb2a61938-1240x760.png",
-   "published": "2026-12-10T15:30+00:00",
-   "source": "Sole Retriever",
-   "title": "Working In Style: Stussy and Dr. Marten are Dropping a Pack of 7735 ST Boots",
-   "url": "https://www.soleretriever.com/news/articles/stussy-x-dr-marten-7735-st-boot-pack-preview"
   }
  ]
 }
