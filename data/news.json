@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-31",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "1dc4b7e129f6",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2FFTNike-LeBron-24-Year-of-the-Goat-IX0391-500-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-23T08:42+00:00",
+   "source": "Hypebeast",
+   "title": "The Nike LeBron 24 \"Year of the Goat\" Explodes in Purple and Red",
+   "url": "https://hypebeast.com/2026/12/nike-lebron-24-year-of-the-goat-ix0391-500-release-info"
+  },
+  {
    "brand": "palace",
    "date_in_title": false,
    "droplist": false,
@@ -944,18 +956,6 @@
    "source": "ABC News - Breaking News, Latest News and Videos",
    "title": "Lindsay Clancy's petition to be heard by Massachusetts Supreme Judicial Court",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPelozMWZ6djNjV3BlRG1UT1BHaWduYzBicFA0b0dGYmRhbkhVT2ttVnI1WFdvbGhIbExZYjhCcDM2QzN6TGw3SE5Wb3JkZEl2eFRkVU5sT3BrVUxPZm9zako3MVhjcWwxY1FVR1NucXJQZFQzNVFEVjNOQ2VqLW0wcGgwTHBjT3p1c1FoMFZaLU5ySWVxSEZrTGtB0gGfAUFVX3lxTFAxQ2YyMTdndDZHQXY2S1p5bEJEbzNoQXZraVFwX1lwcGVPT3NBbTkxeEkxOEVvZ3QzMjY4LWZqdHlPWVFVUWRtbEZueS12WjZsWEVJRGJwMnhHOUE4bHhxZVk2b2hncHRyR25abWROZ1dJbzlwRDMzWEM0TkdXTzJCY2xVRmFuMHB5MDNvLWNiZ0xZM05rSUVieUpvdWtyaw?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-12",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "dafeaf840856",
-   "image": "https://sneakernews.com/wp-content/uploads/2026/12/space-jam-jordan-11s-store-list-3.jpg",
-   "published": "2026-12-11T21:00+00:00",
-   "source": "Sneaker News",
-   "title": "Where To Buy The Air Jordan 11 “Space Jam”",
-   "url": "https://sneakernews.com/2026/12/11/space-jam-jordan-11s-store-list/"
   }
  ]
 }
