@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "9bf7cff1cac1",
+   "image": null,
+   "published": "2026-12-23T08:07+00:00",
+   "quiet": true,
+   "source": "MNEEMO",
+   "title": "Palace x Oakley Drops on Boxing Day: What Is in It and Where to Buy It",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9TbFhOc0xHaG9zSUsxWFZxUDQ2V2JZZ1pWSDdpWjVtc1FXWmVXTW1xWlRXeW40U1lCSlMyc1BaR3hMTkplX1p0OVN2VEZaQVNVdW93NDNoMnZIaHV5TDdVeGs1NzFCSE0zekdOQjBLTGJTQQ?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2027-02-18",
    "date_in_title": false,
@@ -421,6 +433,18 @@
    "source": "WWD",
    "title": "Corteiz’s ‘Black Widow’ Nike Shox Appears to Be Getting an Early Release in NYC This Weekend [PHOTOS]",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQVnF5b2NMUGhoczBXaVpsblloYWR5SmprZlJYaUswaGduYmcxQ25UQkFNSWVVeEdPQ0piR3hoaG5JLXA1VVhySG9Kblk0Wm9TWXc2dkFsd0dOTjB5LVRISDdId2k2SzVERWVJUk10cUNvVUMwSXBuMjhyODVzOVhORTU4VDlrS2xjbjNTYTJIZEdHa181b3FYYmFDZWZKZHZLUE9PZXdxNElURlVhQUZ2WUVaVzMzZw?oc=5"
+  },
+  {
+   "brand": "corteiz",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "1dc141a84827",
+   "image": null,
+   "published": "2026-12-17T17:28+00:00",
+   "quiet": true,
+   "source": "Yahoo",
+   "title": "Corteiz’s ‘Black Widow’ Nike Shox Appears to Be Getting an Early Release in NYC This Weekend",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNllUMnRBeUl1S0F6ZXVtWUhKcjR4NTVveTYtN1FIVm9FT0tTalJqWDVWdlhjRW5rdEF6dHpjazc3VTV5cUNEVmlUaUFRN2lTcTdvYld0dmtka1hkcXNkdWpNcUdrM1ZHWVQ1M1h3YnVGM2hZQ05fSHJZNmh4eTZvZ3JMR1JaNlVGSkh1dGdBQ0NYSzN4QTY4?oc=5"
   },
   {
    "brand": "supreme",
@@ -845,7 +869,7 @@
    "droplist": false,
    "id": "c8caa4276818",
    "image": null,
-   "published": "2026-12-14T10:05+00:00",
+   "published": "2026-12-14T08:00+00:00",
    "quiet": true,
    "source": "Hypebeast",
    "title": "Palace Skateboards and THE NORTH FACE Purple Label Reunite for Japan-Exclusive FW26 Collection",
@@ -932,31 +956,6 @@
    "source": "Sneaker News",
    "title": "Where To Buy The Air Jordan 11 “Space Jam”",
    "url": "https://sneakernews.com/2026/12/11/space-jam-jordan-11s-store-list/"
-  },
-  {
-   "brand": "bape",
-   "date": "2026-12-17",
-   "date_in_title": true,
-   "droplist": false,
-   "id": "a8b6c9d8f16b",
-   "image": null,
-   "published": "2026-12-11T09:40+00:00",
-   "quiet": true,
-   "source": "Wisevoter",
-   "title": "AAPE BY A BATHING APE and emis Launch First Collaboration on December 17",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQLUliZGxFR1Q2b0hlZk9US2JaNmZMX1NvSXhmUGsyTGdYeDFCUGxNVjhKWmdvZ1o4bGl1S2tlUzlQc09fTWhHem85UUpvWHdjT1lxc0xuQ3RJMFc0b3dQV3VQYlplOEFraGRnRERXT0RRVzFmcURvbXZncmlFQnBHZg?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "eaf8c71c0ba9",
-   "image": null,
-   "published": "2026-12-11T09:24+00:00",
-   "quiet": true,
-   "source": "tmnotizie.com",
-   "title": "Felpe Supreme X Louis Vuitton - Supreme Louis Vuitton Wallpapers semashow",
-   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5paV8xX0lSN0pOdjdpOW16cXdfdlhhZDdZdWdhWDBtYnlLdEd5dUhIdHAzbHdHcFVZZVpZM2xXOWRxLWNhdHFoejlLYnFQYVNhU3c?oc=5"
   }
  ]
 }
