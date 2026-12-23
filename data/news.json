@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "corteiz",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "b73928543a87",
+   "image": null,
+   "published": "2026-12-23T11:34+00:00",
+   "quiet": true,
+   "source": "The Source Magazine",
+   "title": "21 Savage Stars in New Corteiz x Nike “Black Widow” Campaign",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSUY3aGhab1IzRVhqV0x1dHozN3Zkb3hJM1hHS2g0ZUFEbkw5LTNtVEJSSWxZNWVSUVBkTmtBSVJlRW13UHVpVXJIR1NiWTJfN2xYSkhqUUp3MFdGYmN5aTRsTm4xRWN2ZjR4blNWNS1BTUVGYkptdTlvalJFVm1QQ1VteTA?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-31",
    "date_in_title": false,
@@ -944,18 +956,6 @@
    "source": "Hypebeast",
    "title": "Lil Yachty and Nike Reunite for the Us Force 1 Mid \"Forever I Love Atlanta\"",
    "url": "https://hypebeast.com/2026/12/lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-iw9834-600-release-info"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "74dff17004d2",
-   "image": null,
-   "published": "2026-12-11T21:48+00:00",
-   "quiet": true,
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "title": "Lindsay Clancy's petition to be heard by Massachusetts Supreme Judicial Court",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPelozMWZ6djNjV3BlRG1UT1BHaWduYzBicFA0b0dGYmRhbkhVT2ttVnI1WFdvbGhIbExZYjhCcDM2QzN6TGw3SE5Wb3JkZEl2eFRkVU5sT3BrVUxPZm9zako3MVhjcWwxY1FVR1NucXJQZFQzNVFEVjNOQ2VqLW0wcGgwTHBjT3p1c1FoMFZaLU5ySWVxSEZrTGtB0gGfAUFVX3lxTFAxQ2YyMTdndDZHQXY2S1p5bEJEbzNoQXZraVFwX1lwcGVPT3NBbTkxeEkxOEVvZ3QzMjY4LWZqdHlPWVFVUWRtbEZueS12WjZsWEVJRGJwMnhHOUE4bHhxZVk2b2hncHRyR25abWROZ1dJbzlwRDMzWEM0TkdXTzJCY2xVRmFuMHB5MDNvLWNiZ0xZM05rSUVieUpvdWtyaw?oc=5"
   }
  ]
 }
