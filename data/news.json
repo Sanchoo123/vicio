@@ -856,18 +856,6 @@
    "brand": "palace",
    "date_in_title": false,
    "droplist": true,
-   "id": "1f2165ba92c5",
-   "image": null,
-   "published": "2026-12-14T12:35+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Everything Dropping at Palace This Week",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": true,
    "id": "1a0702197c23",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-holiday-2026-week-4-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "published": "2026-12-14T12:30+00:00",
@@ -922,6 +910,18 @@
    "source": "Hypebeast Fashion",
    "title": "Palace Skateboards and THE NORTH FACE Purple Label Reunite for Japan-Exclusive FW26 Collection",
    "url": "https://hypebeast.com/2026/12/palace-skateboards-the-north-face-purple-label-japan-exclusive-fw26-collection-release-info"
+  },
+  {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": true,
+   "id": "1f2165ba92c5",
+   "image": null,
+   "published": "2026-12-14T08:00+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Everything Dropping at Palace This Week",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
   },
   {
    "brand": "palace",
