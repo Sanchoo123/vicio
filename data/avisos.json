@@ -1,6 +1,13 @@
 {
  "avisos": [
   {
+   "message": "MBF SOCKS",
+   "open": null,
+   "t": "2026-12-23T23:07+00:00",
+   "title": "Ementa: 1 peça nova na loja",
+   "url": "https://ementasb.com"
+  },
+  {
    "message": "ABC CAMO SHARK FULL ZIP DOUBLE HOODIE",
    "open": null,
    "t": "2026-12-23T15:07+00:00",
@@ -412,13 +419,6 @@
    "t": "2026-12-17T13:37+00:00",
    "title": "Corteiz: novidade",
    "url": "https://www.soleretriever.com/sneaker-release-dates/nike/shox/nike-shox-r419-corteiz-black-iq9951-002"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-17T12:37+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
   }
  ]
 }
