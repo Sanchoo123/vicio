@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2027-02-18",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "76b848876bad",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fnike-air-bakin-high-phoenix-suns-jj6660-500-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-23T06:56+00:00",
+   "source": "Hypebeast",
+   "title": "Nike Brings Back the Air Bakin High in \"Phoenix Suns\" Colors",
+   "url": "https://hypebeast.com/2026/12/nike-air-bakin-high-phoenix-suns-jj6660-500-release-info"
+  },
+  {
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
@@ -945,18 +957,6 @@
    "source": "tmnotizie.com",
    "title": "Felpe Supreme X Louis Vuitton - Supreme Louis Vuitton Wallpapers semashow",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5paV8xX0lSN0pOdjdpOW16cXdfdlhhZDdZdWdhWDBtYnlLdEd5dUhIdHAzbHdHcFVZZVpZM2xXOWRxLWNhdHFoejlLYnFQYVNhU3c?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "7d0af72d46a3",
-   "image": null,
-   "published": "2026-12-11T08:00+00:00",
-   "quiet": true,
-   "source": "Sneaker Bar Detroit",
-   "title": "Doctor Doom BAPE STA Releases December 12th With Marvel Blister Packaging",
-   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5SQVc4VmxCMlYzU19VQ0wzYkJyOEpEdkZYbVZlTGlkZ1NFOGtZMXM5aEhCUDRTYm45bi1MUnNBbTduNGNYc1lmWS1tc2J0R2hmSFRDcDlucEg2RUgzTnFrSmlRZDVVYlp3NEZPS3F2WlVULWlfZ09nS3FOWQ?oc=5"
   }
  ]
 }
