@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2026-12-23",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "6cec977b8c9b",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F23%2Fnike-air-max-95-golf-neon-hv4696-005-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-23T11:52+00:00",
+   "source": "Hypebeast",
+   "title": "Nike Takes the Air Max 95 “Neon” to the Golf Course",
+   "url": "https://hypebeast.com/2026/12/nike-air-max-95-golf-neon-hv4696-005-release-info"
+  },
+  {
    "brand": "corteiz",
    "date_in_title": false,
    "droplist": false,
@@ -944,18 +956,6 @@
    "source": "Hypebeast Fashion",
    "title": "Palace Skateboards and Winmau Debut Collaborative Holiday 2026 Collection",
    "url": "https://hypebeast.com/2026/12/palace-skateboards-winmau-debut-collaboration-final-holiday-2026-collection-release-info"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-16",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "1ff04e7360d8",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F11%2Flil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-IW9834-600-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-13T06:18+00:00",
-   "source": "Hypebeast",
-   "title": "Lil Yachty and Nike Reunite for the Us Force 1 Mid \"Forever I Love Atlanta\"",
-   "url": "https://hypebeast.com/2026/12/lil-yachty-nike-us-force-1-mid-forever-i-love-atlanta-iw9834-600-release-info"
   }
  ]
 }
