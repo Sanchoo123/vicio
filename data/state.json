@@ -478,7 +478,7 @@
    "droplist": false,
    "img": true,
    "n": 0,
-   "status": "confirmado",
+   "status": "rumor",
    "time": null
   },
   "corteiz-2026-11-15": {
@@ -1008,6 +1008,14 @@
    "n": 1,
    "status": "confirmado",
    "time": "08:16"
+  },
+  "nike-2026-12-23-snkrs-0800": {
+   "date": "2026-12-23",
+   "droplist": false,
+   "img": true,
+   "n": 1,
+   "status": "confirmado",
+   "time": "08:00"
   },
   "nike-2026-12-25-snkrs-0800": {
    "date": "2026-12-25",

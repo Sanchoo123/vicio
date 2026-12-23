@@ -935,6 +935,18 @@ DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja BAPE: https://eu.bap
 URL:https://eu.bape.com
 END:VEVENT
 BEGIN:VEVENT
+UID:nike-2026-12-23-snkrs-0800@vicio
+DTSTAMP:20261223T000000Z
+DTSTART:20261223T080000Z
+DTEND:20261223T083000Z
+SUMMARY:Nike · Behind the Design “Air Jordan 11 Retro OG "Space Jam"”
+DESCRIPTION:Behind the Design “Air Jordan 11 Retro OG "Space Jam"”\nM
+ étodo: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/b
+ ehind-the-design-air-jordan-11-retro-og-space-jam
+URL:https://www.nike.com/pt/launch/t/behind-the-design-air-jordan-11-retro
+ -og-space-jam
+END:VEVENT
+BEGIN:VEVENT
 UID:supreme-2026-12-24@vicio
 DTSTAMP:20261224T000000Z
 DTSTART;VALUE=DATE:20261224
@@ -967,14 +979,7 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:Corteiz · Corteiz x Nike Shox R419 “Black Widow”
 DESCRIPTION:Corteiz x Nike Shox R419 “Black Widow”\nMétodo: FCFS\nSne
  aker News: https://sneakernews.com/2026/12/21/corteiz-nike-shox-r419-blac
- k-varsity-red-metallic-silver-iq9951-002/\nSneaker News: https://news.goo
- gle.com/rss/articles/CBMipgFBVV95cUxNaFpKRGFESXdNVGpUb3hQRnpVdmxNdnF3Y1ox
- NDdhVnYyNXc5U3NCYlJjT2V5UWEtNEV2aXg0QVhMSTZqbUc3Wm13QldsSEZiNlFRVTN3NWJSd
- V9oR2FJYjlKSVF2M1hQbEtNaDBPUE1TNkQzSGwzWTU4N29nbVBRNE1JcHVUVnZGeUtTZHFjNH
- dXV21IWFBoSERET1RHS0JnY0FRdnp30gGmAUFVX3lxTE1oWkpEYURJd01UalRveFBGelV2bE1
- 2cXdjWjE0N2FWdjI1dzlTc0JiUmNPZXlRYS00RXZpeDRBWExJNmptRzdabXdCV2xIRmI2UVFV
- M3c1YlJ1X2hHYUliOUpJUXYzWFBsS01oME9QTVM2RDNIbDNZNTg3b2dtUFE0TUlwdVRWdkZ5S
- 1NkcWM0d1dXbUhYUGhIRERPVEdLQmdjQVF2enc?oc=5
+ k-varsity-red-metallic-silver-iq9951-002/
 URL:https://sneakernews.com/2026/12/21/corteiz-nike-shox-r419-black-varsit
  y-red-metallic-silver-iq9951-002/
 END:VEVENT
@@ -983,13 +988,11 @@ UID:bape-2026-12-26@vicio
 DTSTAMP:20261226T000000Z
 DTSTART;VALUE=DATE:20261226
 DTEND;VALUE=DATE:20261227
-SUMMARY:BAPE · Godzilla x BAPE Holiday 2026 Collection
-DESCRIPTION:Godzilla x BAPE Holiday 2026 Collection\nMétodo: FCFS\nHypebe
- ast Fashion: https://hypebeast.com/2026/12/bape-godzilla-minus-zero-baby-
- milo-japan-t-shirts-release-info\nHouse of Heat°: https://news.google.co
- m/rss/articles/CBMiZ0FVX3lxTE9CY2NhV0V0MFBPNFJyUFplclVhVlN2VHNIVEx5dUZiX0
- 1fcW1tSUNiQzJtRktqZ0N3MXozZm1Tbjc3LWMzV1dKUnZRSU5CMVNlSUluMEgtbHp4LUltd3F
- NQzZ4eG0ybk0?oc=5
+SUMMARY:BAPE · BAPE and Godzilla Reunite After 10 Years for a Japan-Exclu
+ sive Drop (rumor)
+DESCRIPTION:BAPE and Godzilla Reunite After 10 Years for a Japan-Exclusive
+  Drop\nMétodo: FCFS\nHypebeast Fashion: https://hypebeast.com/2026/12/ba
+ pe-godzilla-minus-zero-baby-milo-japan-t-shirts-release-info
 URL:https://hypebeast.com/2026/12/bape-godzilla-minus-zero-baby-milo-japan
  -t-shirts-release-info
 END:VEVENT
