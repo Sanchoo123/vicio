@@ -4,7 +4,6 @@
    "ok": true
   },
   "Google Notícias": {
-   "msg": "represent: bloqueado (HTTP 429)",
    "ok": true
   },
   "Hypebeast": {
@@ -17,8 +16,8 @@
    "ok": true
   },
   "Loja Corteiz": {
-   "msg": "erro: URLError",
-   "ok": false
+   "msg": "fechada com palavra-passe",
+   "ok": true
   },
   "Loja Ementa": {
    "ok": true
