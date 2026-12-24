@@ -640,18 +640,6 @@
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
-   "id": "39b3c29fbb5d",
-   "image": null,
-   "published": "2026-12-16T16:03+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "How a Graphic Artist Sold Us on a Fake Supreme x Gucci Collaboration",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdDFYVk00cE0xS2VlVktmUFEzSGdQYnlXOFpuQkRCN0hnTDJoaXppUlJuSFROY3ozd0J5aGM5VEp1NUtBUzZ6UEUyTXZ1aXJlWDJwczdSUEoxb21rQ1lzUm1leUdaYk9ydGF2VzBLbFBHaGdEb1NZZTlFMnN6Y0xDeUZKeDhJc2dKajNyb0J1V0dyVENjbzk1RENwVWZYRW1YeTRV?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
    "id": "3e75d696e85f",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F16%2Fmysterious-new-york-posters-spark-rumors-of-supreme-gucci-collaboration-000.jpg?w=800&cbr=1&q=90&fit=max",
    "published": "2026-12-16T16:01+00:00",
@@ -706,6 +694,18 @@
    "source": "Hypebeast",
    "title": "Kyle Wilson and Nike SB Team up on the Air Max 95",
    "url": "https://hypebeast.com/2026/10/kyle-wilson-nike-sb-air-max-95-hf7545-003-first-look-release-info"
+  },
+  {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "39b3c29fbb5d",
+   "image": null,
+   "published": "2026-12-16T08:00+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "How a Graphic Artist Sold Us on a Fake Supreme x Gucci Collaboration",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdDFYVk00cE0xS2VlVktmUFEzSGdQYnlXOFpuQkRCN0hnTDJoaXppUlJuSFROY3ozd0J5aGM5VEp1NUtBUzZ6UEUyTXZ1aXJlWDJwczdSUEoxb21rQ1lzUm1leUdaYk9ydGF2VzBLbFBHaGdEb1NZZTlFMnN6Y0xDeUZKeDhJc2dKajNyb0J1V0dyVENjbzk1RENwVWZYRW1YeTRV?oc=5"
   },
   {
    "brand": "stussy",
