@@ -17,8 +17,8 @@
    "ok": true
   },
   "Loja Corteiz": {
-   "msg": "fechada com palavra-passe",
-   "ok": true
+   "msg": "erro: URLError",
+   "ok": false
   },
   "Loja Ementa": {
    "ok": true
