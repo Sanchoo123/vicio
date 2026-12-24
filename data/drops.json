@@ -7002,6 +7002,49 @@
    "time": "08:00"
   },
   {
+   "brand": "gallerydept",
+   "date": "2026-12-24",
+   "id": "gallerydept-2026-12-24",
+   "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/French_Tee_Clean_White_Top0284_Front.jpg?v=1798087788",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/French_Tee_Clean_White_Top0284_Front.jpg?v=1798087788",
+     "name": "FRENCH TEE",
+     "price": 250.0,
+     "url": "https://gallerydept.com/products/french-tee-clean-white"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/Souvenir_Tee_Clean_White_Atlanta_Top0282_Front.jpg?v=1798087887",
+     "name": "SOUVENIR TEE",
+     "price": 250.0,
+     "url": "https://gallerydept.com/products/souvenir-tee-clean-white-atlanta"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/Souvenir_Tee_Clean_White_Top0128_Front.jpg?v=1798087956",
+     "name": "SOUVENIR TEE",
+     "price": 250.0,
+     "url": "https://gallerydept.com/products/souvenir-tee-clean-white-black"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Gallery Dept.",
+     "url": "https://gallerydept.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "22:07"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-24",
    "id": "supreme-2026-12-24",
@@ -7069,10 +7112,6 @@
     {
      "name": "Sneaker News",
      "url": "https://sneakernews.com/2026/12/21/corteiz-nike-shox-r419-black-varsity-red-metallic-silver-iq9951-002/"
-    },
-    {
-     "name": "Sneaker News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFpKRGFESXdNVGpUb3hQRnpVdmxNdnF3Y1oxNDdhVnYyNXc5U3NCYlJjT2V5UWEtNEV2aXg0QVhMSTZqbUc3Wm13QldsSEZiNlFRVTN3NWJSdV9oR2FJYjlKSVF2M1hQbEtNaDBPUE1TNkQzSGwzWTU4N29nbVBRNE1JcHVUVnZGeUtTZHFjNHdXV21IWFBoSERET1RHS0JnY0FRdnp30gGmAUFVX3lxTE1oWkpEYURJd01UalRveFBGelV2bE12cXdjWjE0N2FWdjI1dzlTc0JiUmNPZXlRYS00RXZpeDRBWExJNmptRzdabXdCV2xIRmI2UVFVM3c1YlJ1X2hHYUliOUpJUXYzWFBsS01oME9QTVM2RDNIbDNZNTg3b2dtUFE0TUlwdVRWdkZ5S1NkcWM0d1dXbUhYUGhIRERPVEdLQmdjQVF2enc?oc=5"
     }
    ],
    "status": "confirmado",

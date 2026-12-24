@@ -693,6 +693,14 @@
    "status": "confirmado",
    "time": "01:07"
   },
+  "gallerydept-2026-12-24": {
+   "date": "2026-12-24",
+   "droplist": false,
+   "img": true,
+   "n": 3,
+   "status": "confirmado",
+   "time": "22:07"
+  },
   "nike-2026-11-12-nike-air-bakin-varsity-royal": {
    "date": "2026-11-12",
    "droplist": false,
@@ -3326,6 +3334,9 @@
     10736754852021,
     10736844112053,
     10741963096245,
+    10775320690869,
+    10775452614837,
+    10775627497653,
     10778580025525
    ],
    "url": "https://gallerydept.com",
