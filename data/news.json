@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2027-01-27",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "5879321fda48",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F24%2Fpsg-nike-air-force-1-low-midnight-navy-ja7533-400-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-24T11:20+00:00",
+   "source": "Hypebeast",
+   "title": "PSG Hides the Eiffel Tower in the Nike Air Force 1’s Tongue Label",
+   "url": "https://hypebeast.com/2026/12/psg-nike-air-force-1-low-midnight-navy-ja7533-400-first-look"
+  },
+  {
    "brand": "supreme",
    "date": "2026-12-24",
    "date_in_title": false,
@@ -672,18 +684,6 @@
    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9pQ2wzREhRWE9lTk82YnBnZEh3MzRvZFA1TTRnMDYtQjBtYl95ZVE4b281TzRneVlQa2d2WTliRU51WWV1UzVPUmk1eTV2S1JvVDVKUlFLUXBzTWJLUm9HRmVTODBuSEdYRkE?oc=5"
   },
   {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "3be1c7eb5778",
-   "image": null,
-   "published": "2026-12-16T14:59+00:00",
-   "quiet": true,
-   "source": "Complex",
-   "title": "Supreme and Gucci Collaboration Speculation Intensifies After Posters Pop Up in New York City",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQW5iNzJBOHJmeEJVQlhsS0FVeWszaVdVU29LN2h2b0hiRmpJVU1ZaTB0NkIzMXZxSFZ1WkVjd2w3b00tUE53UnNoQnhEcEZJTE5XZHhhU1hnekVtdG5xNEFoUkNsYkZHb0c4MFRfWmpkVlhWc3hldm12X1NrQXNfYkNWbzlQLWxUU3g3ajF6d1BzNko0LVg0eE5GVGRMRURtS0lV?oc=5"
-  },
-  {
    "brand": "bape",
    "date_in_title": false,
    "droplist": false,
@@ -706,6 +706,18 @@
    "source": "Hypebeast",
    "title": "Kyle Wilson and Nike SB Team up on the Air Max 95",
    "url": "https://hypebeast.com/2026/10/kyle-wilson-nike-sb-air-max-95-hf7545-003-first-look-release-info"
+  },
+  {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "3be1c7eb5778",
+   "image": null,
+   "published": "2026-12-16T08:00+00:00",
+   "quiet": true,
+   "source": "Complex",
+   "title": "Supreme and Gucci Collaboration Speculation Intensifies After Posters Pop Up in New York City",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQW5iNzJBOHJmeEJVQlhsS0FVeWszaVdVU29LN2h2b0hiRmpJVU1ZaTB0NkIzMXZxSFZ1WkVjd2w3b00tUE53UnNoQnhEcEZJTE5XZHhhU1hnekVtdG5xNEFoUkNsYkZHb0c4MFRfWmpkVlhWc3hldm12X1NrQXNfYkNWbzlQLWxUU3g3ajF6d1BzNko0LVg0eE5GVGRMRURtS0lV?oc=5"
   },
   {
    "brand": "supreme",
@@ -946,18 +958,6 @@
    "source": "The Economic Times",
    "title": "Supreme Industries - PI Industries among 13 stocks that hit 52-week low and slipped up to 22% in a month",
    "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPd0RoT3MyaFJRdVRXVkItUGJSR2dZaWgtaDNtZ2U5Q1hRYmpad1JvM2w3ajBhLTdSMDVUUjNSQ1dILU1iOEJIell4SkhGSjZucEttOVRmTkliRUZZTGM1bnZQaDNybkY2YkpzQnRzN0VCMVJPT0tUdUpjVzVXSzlOaGozUjNjSlotTFFITW9ZOEVUT0J0eXEzb09tVS1hV2hvdXlqdzFvY0hnelpFNFJoc05Bb3QxVEx4dG1jeU5pN05QU214dDhseGVxMXpWc2ZNbTdFSV9LODdCZDlES1FES0VWTzZXNVdyUm9WWVE3SmF4STlzS1BzaDFGYkxyR2piZmQ4N1B3LTlHODlBaUJj?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "82a57da8c8d1",
-   "image": null,
-   "published": "2026-12-14T11:37+00:00",
-   "quiet": true,
-   "source": "The Tribune",
-   "title": "Faridabad’s Okhla Enclave: Supreme court panel gives occupants one week to submit ownership documents",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQZTNUTkZaUFdEanNqdFZJZ3ZmaEtacmpNT3Job2t6eFdHWHZmdUdobDFqaWY3azczQllsNVpmYXZqN2ZfcDNockFzb0RpTmhtcERLY0pwMDA3NE1tN2xla2dzeFp6N1JNOVkxbGw5Nk1aa0lISlUzbGRLdUl3MmtkTURTOWhaNklDNjdYVnpVWGdnRlYyc2pzdUNUdkVLYzktQlhiVVdnMy11OGs4RmZvUHFsNW0yRW9aTVVtd2lMUU5RaWhuMlM1dzN1R2hOa1h4MjVPSndMeHlpd9IB3gFBVV95cUxQZHZMWlpRTlUzdktqRUlzelZOYnBlRUhyaDhRMV9rbW9oQllpNFVmSkEzNUlJZnR2ODUzNzJibzY1bkVnRm1Oa1FYMWtpeEZaN1oteHRWdHUtcmlubldlYXlCU0FVUkFqYmc3V2hWSTliRnR6X2t1eF9MMF96VVhFak83c3RyRGJRY0pnUC1BVllTck43WExWQjVCTVZ0NjBIOWg0UUppdkxQanl5ZGM5R3dKeHlGUzZ0bC1uRnF0NldsY19yZ0otclhRbFFtdEtNSXVEelFmWXNURXh3TUE?oc=5"
   }
  ]
 }
