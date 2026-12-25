@@ -7065,9 +7065,9 @@
   {
    "brand": "nike",
    "date": "2026-12-25",
-   "id": "nike-2026-12-25-snkrs-0800",
+   "id": "nike-2026-12-25-snkrs-0822",
    "image": "https://static.nike.com/a/images/w_1536,c_limit/3af038f3-f3e4-4173-9d93-dab613080540/kobe%C2%A06%C2%A0protro-black-and-venom-green-io6261-001-%E2%80%93-data-de-lan%C3%A7amento.png",
-   "method": "SNKRS · FCFS",
+   "method": "NIKE.COM",
    "name": "Kobe 6 Protro “Black and Venom Green”",
    "origin": "nike",
    "products": [
@@ -7097,7 +7097,7 @@
     }
    ],
    "status": "confirmado",
-   "time": "08:00"
+   "time": "08:22"
   },
   {
    "brand": "corteiz",
@@ -7112,10 +7112,6 @@
     {
      "name": "Sneaker News",
      "url": "https://sneakernews.com/2026/12/21/corteiz-nike-shox-r419-black-varsity-red-metallic-silver-iq9951-002/"
-    },
-    {
-     "name": "Sneaker News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFpKRGFESXdNVGpUb3hQRnpVdmxNdnF3Y1oxNDdhVnYyNXc5U3NCYlJjT2V5UWEtNEV2aXg0QVhMSTZqbUc3Wm13QldsSEZiNlFRVTN3NWJSdV9oR2FJYjlKSVF2M1hQbEtNaDBPUE1TNkQzSGwzWTU4N29nbVBRNE1JcHVUVnZGeUtTZHFjNHdXV21IWFBoSERET1RHS0JnY0FRdnp30gGmAUFVX3lxTE1oWkpEYURJd01UalRveFBGelV2bE12cXdjWjE0N2FWdjI1dzlTc0JiUmNPZXlRYS00RXZpeDRBWExJNmptRzdabXdCV2xIRmI2UVFVM3c1YlJ1X2hHYUliOUpJUXYzWFBsS01oME9QTVM2RDNIbDNZNTg3b2dtUFE0TUlwdVRWdkZ5S1NkcWM0d1dXbUhYUGhIRERPVEdLQmdjQVF2enc?oc=5"
     }
    ],
    "status": "confirmado",
