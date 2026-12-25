@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "4e49b78dd51e",
+   "image": null,
+   "published": "2026-12-24T18:56+00:00",
+   "quiet": true,
+   "source": "House of Heat°",
+   "title": "Jalen Williams Gifts OKC Thunder Teammates First-Ever BAPE STA Team PEs",
+   "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBIeDhiYkFKOE1QalJ0YnRzb3pMZEkzQlpGeFE0bUdOZE5YTUc4bWdqRjAzUFNOWldxeHVrR1VnWnpwRzQweE9MaEU3cmZ2LVh4LXZ6QkVCOTF2SlU4LVVDb3FhalZBVjMtYTNLcDVybFowZlNjSTl6MThyZw?oc=5"
+  },
+  {
    "brand": "palace",
    "date": "2026-12-26",
    "date_in_title": true,
@@ -780,6 +792,18 @@
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3NiUTZwcnQ0SEpWUi1hYlRaeDllVFlpQXhFNnlQY3NxcXJhSGNJQmM0ZmFveEE4MERoaEt0UU1rQUVoX1pUdXBlYmx5NVZ2SW1lRUdqSzUzTWF5TFFEak8wcnFmUnNQV0pqNUVJYk5QRExzTEFIQlhncHkzXzl3WA?oc=5"
   },
   {
+   "brand": "stussy",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "31960f1200de",
+   "image": null,
+   "published": "2026-12-16T08:00+00:00",
+   "quiet": true,
+   "source": "Yahoo",
+   "title": "Stüssy and Dr Martens Collab on ‘80s Work Boot Silhouette",
+   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemp1dmgwZ0ZOV0Z4aUJzQWh2T0ZoUlNPYXBfa2w4RVpDazlJX3V3M0JRbTNHVnRZTVhCZzhZSG5XcnE5U3RDOTY0dElhdlNjWjQ0Zk8zQ0ZWUE5SVFhVWFViMUN4cllZU3FiMEhPMXgtSmc5X0xMSzZfLVNMU1ZMU01UZl9YVDN5VmJmTEozQU4?oc=5"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-15",
    "date_in_title": false,
@@ -934,30 +958,6 @@
    "source": "stupidDOPE",
    "title": "Palace x The North Face Purple Label Keeps Its Winter Wardrobe in Japan",
    "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRkhuR09HSS1DV3pOXzVOQUVqeDdyMXJqQk5HeENrMFVWVjBlaUg1NlVOQjRucUtRZnFXTG1oa0t3ODRXcWFhYXEyZ2dQelUyLVQyclZMaXN5XzNNdWtfbTY0aUItZTAtblNlQXZGZzlwcHRRNUpsZkVuNmViMlNmNjZvTmc1bzdpY3Myc1ZYQm90V0xiWnhWcWlhMUJpRnVSSmdKNXdB?oc=5"
-  },
-  {
-   "brand": "bape",
-   "date": "2026-12-19",
-   "date_in_title": true,
-   "droplist": false,
-   "id": "a80c5c75763e",
-   "image": null,
-   "published": "2026-12-14T13:10+00:00",
-   "quiet": true,
-   "source": "Complex",
-   "title": "BAPE unveils LISA’s pink BAPE® × LISA collection, inspired by Kiki from LISA’s 'Alter Ego' universe, arriving December 19.",
-   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91WS1CSlpDekpSRzNwRkpnRDNPRXFaS212Y3hfMXl4cTlxbFVmbTRUOXNqRlhYOVE4YXEta25PM0dqMVp3bjFoYWVUQXlfamxjUGNNbEVKVWtQR3lrQklHUTd4dEJ1NFZV?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": true,
-   "id": "1a0702197c23",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fpalace-skateboards-holiday-2026-week-4-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-14T12:30+00:00",
-   "source": "Hypebeast Fashion",
-   "title": "Everything Dropping at Palace This Week",
-   "url": "https://hypebeast.com/2026/12/palace-skateboards-holiday-2026-week-4-release-info"
   }
  ]
 }
