@@ -989,14 +989,7 @@ DTEND;VALUE=DATE:20261226
 SUMMARY:Corteiz · Corteiz x Nike Shox R419 “Black Widow”
 DESCRIPTION:Corteiz x Nike Shox R419 “Black Widow”\nMétodo: FCFS\nSne
  aker News: https://sneakernews.com/2026/12/21/corteiz-nike-shox-r419-blac
- k-varsity-red-metallic-silver-iq9951-002/\nSneaker News: https://news.goo
- gle.com/rss/articles/CBMipgFBVV95cUxNaFpKRGFESXdNVGpUb3hQRnpVdmxNdnF3Y1ox
- NDdhVnYyNXc5U3NCYlJjT2V5UWEtNEV2aXg0QVhMSTZqbUc3Wm13QldsSEZiNlFRVTN3NWJSd
- V9oR2FJYjlKSVF2M1hQbEtNaDBPUE1TNkQzSGwzWTU4N29nbVBRNE1JcHVUVnZGeUtTZHFjNH
- dXV21IWFBoSERET1RHS0JnY0FRdnp30gGmAUFVX3lxTE1oWkpEYURJd01UalRveFBGelV2bE1
- 2cXdjWjE0N2FWdjI1dzlTc0JiUmNPZXlRYS00RXZpeDRBWExJNmptRzdabXdCV2xIRmI2UVFV
- M3c1YlJ1X2hHYUliOUpJUXYzWFBsS01oME9QTVM2RDNIbDNZNTg3b2dtUFE0TUlwdVRWdkZ5S
- 1NkcWM0d1dXbUhYUGhIRERPVEdLQmdjQVF2enc?oc=5
+ k-varsity-red-metallic-silver-iq9951-002/
 URL:https://sneakernews.com/2026/12/21/corteiz-nike-shox-r419-black-varsit
  y-red-metallic-silver-iq9951-002/
 END:VEVENT
@@ -1066,6 +1059,16 @@ UID:palace-2027-01-08@vicio
 DTSTAMP:20270108T000000Z
 DTSTART:20270108T110000Z
 DTEND:20270108T113000Z
+SUMMARY:Palace · Drop semanal (previsto)
+DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
+ www.palaceskateboards.com
+URL:https://www.palaceskateboards.com
+END:VEVENT
+BEGIN:VEVENT
+UID:palace-2027-01-15@vicio
+DTSTAMP:20270115T000000Z
+DTSTART:20270115T110000Z
+DTEND:20270115T113000Z
 SUMMARY:Palace · Drop semanal (previsto)
 DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
  www.palaceskateboards.com
