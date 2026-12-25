@@ -7103,23 +7103,264 @@
    "brand": "corteiz",
    "date": "2026-12-25",
    "id": "corteiz-2026-12-25",
-   "image": "https://sneakernews.com/wp-content/uploads/2026/12/corteiz-nike-shox-r419-black-varsity-red-metallic-silver-iq9951-002-6.jpg",
+   "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPV2SWEATSHIRT_BLACK_01_b4fbb563-fc17-49e6-8174-e139c52fa9fc.png?v=1769606098",
    "method": "FCFS",
-   "name": "Corteiz x Nike Shox R419 “Black Widow”",
-   "origin": "rss",
-   "products": [],
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPV2SWEATSHIRT_BLACK_01_b4fbb563-fc17-49e6-8174-e139c52fa9fc.png?v=1769606098",
+     "name": "HMP V2 SWEATSHIRT [BLACK]",
+     "price": 110.0,
+     "url": "https://www.crtz.xyz/products/hmp-v2-sweatshirt-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPV2SWEATPANT_BLACK_01.png?v=1769605360",
+     "name": "HMP V2 SWEATPANT [BLACK]",
+     "price": 120.0,
+     "url": "https://www.crtz.xyz/products/hmp-v2-sweatpant-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ROYALETEEBLACKWEB.png?v=1756985401",
+     "name": "ROYALE HEAVYWEIGHT TEE [BLACK]",
+     "price": 65.0,
+     "url": "https://www.crtz.xyz/products/royale-heavyweight-tee-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPTHERMALZIPHOODIE_HEATHERGREY_01.png?v=1769605269",
+     "name": "HMP THERMAL ZIP HOODIE [HEATHER GREY]",
+     "price": 125.0,
+     "url": "https://www.crtz.xyz/products/hmp-thermal-zip-hoodie-heather-grey"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/superiorwhite.png?v=1756985213",
+     "name": "ROYALE HEAVYWEIGHT TEE [WHITE]",
+     "price": 65.0,
+     "url": "https://www.crtz.xyz/products/royale-heavyweight-tee-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/breaduptodaywhitetee.png?v=1756985162",
+     "name": "REMINDER TEE [WHITE]",
+     "price": 40.0,
+     "url": "https://www.crtz.xyz/products/reminder-tee-white"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPTHERMALZIPHOODIE_BLACK_01_717ee9b1-72a6-4a72-a554-e3f816c7a7e3.png?v=1769605223",
+     "name": "HMP THERMAL ZIP HOODIE [BLACK]",
+     "price": 125.0,
+     "url": "https://www.crtz.xyz/products/hmp-thermal-zip-hoodie-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPOPENHEMSWEATPANT_BLACK_01.png?v=1769604733",
+     "name": "HMP OPEN HEM SWEATPANT [BLACK]",
+     "price": 120.0,
+     "url": "https://www.crtz.xyz/products/hmp-open-hem-sweatpant-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ROYALEHEAVYWEIGHTBLACK.png?v=1756984931",
+     "name": "ROYALE HEAVYWEIGHT TEE LS [BLACK]",
+     "price": 75.0,
+     "url": "https://www.crtz.xyz/products/royale-heavyweight-tee-ls-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPESSENTIALSTank_Black_01.png?v=1756984699",
+     "name": "HMP CLASSIC TANK TOP [BLACK]",
+     "price": 18.0,
+     "url": "https://www.crtz.xyz/products/hmp-classic-tank-top-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPESSENTIALSTank_White_01.png?v=1756984698",
+     "name": "HMP CLASSIC TANK TOP [WHITE]",
+     "price": 18.0,
+     "url": "https://www.crtz.xyz/products/hmp-classic-tank-top-white"
+    },
+    {
+     "available": false,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/MINIISLANDCREWNECK_HEATHERGREY_01.png?v=1768773972",
+     "name": "MINI ISLAND CREWNECK [HEATHER GREY]",
+     "price": 105.0,
+     "url": "https://www.crtz.xyz/products/mini-island-crewneck-1"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ISLANDSWEATSHORT_HEATHEGREY_01.png?v=1774956424",
+     "name": "ISLAND PUFF PRINT SWEATSHORT [HEATHER GREY]",
+     "price": 70.0,
+     "url": "https://www.crtz.xyz/products/island-puff-print-sweatshort-heather-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/Socks_2Pack_Black_01.png?v=1703109223",
+     "name": "BLACK ALCATRAZ SOCKS [2 PACK]",
+     "price": 18.0,
+     "url": "https://www.crtz.xyz/products/black-alcatraz-socks-2-pack"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPV2SWEATSHIRT_HEATHERGREY_01.png?v=1769605695",
+     "name": "HMP V2 SWEATSHIRT [HEATHER GREY]",
+     "price": 110.0,
+     "url": "https://www.crtz.xyz/products/hmp-v2-sweatshirt-heather-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/WHITESOCK2PACK.png?v=1772192231",
+     "name": "WHITE ALCATRAZ SOCKS [2 PACK]",
+     "price": 18.0,
+     "url": "https://www.crtz.xyz/products/white-alcatraz-socks-2-pack"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPV2SWEATPANT_HEATHERGREY_01_658cb1f1-314b-47f3-b2d5-6af97b6cd5fa.png?v=1769605520",
+     "name": "HMP V2 SWEATPANT [HEATHER GREY]",
+     "price": 120.0,
+     "url": "https://www.crtz.xyz/products/hmp-v2-sweatpant-heather-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/HMPOPENHEMSWEATPANT_HEATHERGREY_01.png?v=1769604814",
+     "name": "HMP OPEN HEM SWEATPANT [HEATHER GREY]",
+     "price": 120.0,
+     "url": "https://www.crtz.xyz/products/hmp-open-hem-sweatpant-heather-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/breaduptodayblacktee.png?v=1756985161",
+     "name": "REMINDER TEE [BLACK]",
+     "price": 40.0,
+     "url": "https://www.crtz.xyz/products/reminder-tee-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/MINIISLANDZIPHOODIE_HEATHERGREY_01.png?v=1768773768",
+     "name": "MINI ISLAND ZIP HOODIE [HEATHER GREY]",
+     "price": 115.0,
+     "url": "https://www.crtz.xyz/products/mini-island-zip-hoodie-heather-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/MINIISLANDSWEATPANT_HEATHERGREY_01.png?v=1768773818",
+     "name": "MINI ISLAND SWEATPANT [HEATHER GREY]",
+     "price": 105.0,
+     "url": "https://www.crtz.xyz/products/mini-island-sweatpant-heather-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/ISLANDLEATHERCARDHOLDER_BLACK_01.png?v=1763031346",
+     "name": "ISLAND LEATHER CARD HOLDER [BLACK]",
+     "price": 70.0,
+     "url": "https://www.crtz.xyz/products/island-leather-card-holder-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CARABINER_BLACK_02.png?v=1790003702",
+     "name": "C-STAR CARABINER [BLACK]",
+     "price": 25.0,
+     "url": "https://www.crtz.xyz/products/c-star-carabiner-black-1"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/MINIISLANDZIPHOODIE_BLACK_01_52f1615b-c8af-451f-9d67-d2dc8d5c1f53.png?v=1793975283",
+     "name": "MINI ISLAND ZIP HOODIE [BLACK]",
+     "price": 115.0,
+     "url": "https://www.crtz.xyz/products/mini-island-zip-hoodie-black-drawstring"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZSHOXTRACKJACKET_BLACK_01_1.png?v=1792589024",
+     "name": "NIKE R419 TRACK JACKET [BLACK WIDOW]",
+     "price": 194.99,
+     "url": "https://www.crtz.xyz/products/crtz-shox-track-jacket-black-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZSHOXTRACKPANT_BLACK_01_1.png?v=1792589333",
+     "name": "NIKE R419 TRACK PANT [BLACK WIDOW]",
+     "price": 179.99,
+     "url": "https://www.crtz.xyz/products/crtz-shox-track-pant-black-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZSHOXUNDERLAYER_BLACK_01_1.png?v=1792589906",
+     "name": "NIKE R419 BASELAYER [BLACK WIDOW]",
+     "price": 84.99,
+     "url": "https://www.crtz.xyz/products/crtz-shox-nike-pro-bslyr-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/CRTZSHOXSSTEE_BLACK_01.png?v=1792597813",
+     "name": "NIKE R419 JERSEY [BLACK WIDOW]",
+     "price": 109.99,
+     "url": "https://www.crtz.xyz/products/crtz-shox-jersey-black"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/NikeShoxR419_Black_01.png?v=1793181933",
+     "name": "NIKE R419 SHOX [BLACK WIDOW]",
+     "price": 174.99,
+     "url": "https://www.crtz.xyz/products/nike-shox-r419-game-red"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/MINIISLANDRIBBEANIE_BLACK_01.png?v=1786550472",
+     "name": "MINI ISLAND RIB BEANIE [BLACK]",
+     "price": 35.0,
+     "url": "https://www.crtz.xyz/products/mini-island-rib-beanie-black"
+    }
+   ],
    "sources": [
     {
      "name": "Sneaker News",
      "url": "https://sneakernews.com/2026/12/21/corteiz-nike-shox-r419-black-varsity-red-metallic-silver-iq9951-002/"
     },
     {
-     "name": "Sneaker News",
-     "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaFpKRGFESXdNVGpUb3hQRnpVdmxNdnF3Y1oxNDdhVnYyNXc5U3NCYlJjT2V5UWEtNEV2aXg0QVhMSTZqbUc3Wm13QldsSEZiNlFRVTN3NWJSdV9oR2FJYjlKSVF2M1hQbEtNaDBPUE1TNkQzSGwzWTU4N29nbVBRNE1JcHVUVnZGeUtTZHFjNHdXV21IWFBoSERET1RHS0JnY0FRdnp30gGmAUFVX3lxTE1oWkpEYURJd01UalRveFBGelV2bE12cXdjWjE0N2FWdjI1dzlTc0JiUmNPZXlRYS00RXZpeDRBWExJNmptRzdabXdCV2xIRmI2UVFVM3c1YlJ1X2hHYUliOUpJUXYzWFBsS01oME9QTVM2RDNIbDNZNTg3b2dtUFE0TUlwdVRWdkZ5S1NkcWM0d1dXbUhYUGhIRERPVEdLQmdjQVF2enc?oc=5"
+     "name": "Loja Corteiz",
+     "url": "https://www.crtz.xyz"
     }
    ],
    "status": "confirmado",
-   "time": "18:50"
+   "time": "19:07"
   },
   {
    "brand": "bape",

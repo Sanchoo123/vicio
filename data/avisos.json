@@ -1,6 +1,27 @@
 {
  "avisos": [
   {
+   "message": "A página de palavra-passe saiu. O drop deve estar a decorrer, corre!",
+   "open": null,
+   "t": "2026-12-25T19:07+00:00",
+   "title": "Corteiz: a loja abriu!",
+   "url": "https://www.crtz.xyz"
+  },
+  {
+   "message": "HMP V2 SWEATSHIRT [BLACK], HMP V2 SWEATPANT [BLACK], ROYALE HEAVYWEIGHT TEE [BLACK]",
+   "open": null,
+   "t": "2026-12-25T19:07+00:00",
+   "title": "Corteiz: 65 peças novas na loja",
+   "url": "https://www.crtz.xyz"
+  },
+  {
+   "message": "Peças novas na loja\nAgora: SEX 25 DEZ · 19:07 Lisboa\nAntes: SEX 25 DEZ 18:50",
+   "open": "./#drop=corteiz-2026-12-25",
+   "t": "2026-12-25T19:07+00:00",
+   "title": "Mudou a data: Corteiz",
+   "url": "https://www.crtz.xyz"
+  },
+  {
    "message": "Corteiz x Nike Shox R419 “Black Widow”\nAgora: SEX 25 DEZ · 18:50 Lisboa\nAntes: SEX 25 DEZ",
    "open": "./#drop=corteiz-2026-12-25",
    "t": "2026-12-25T18:07+00:00",
@@ -396,27 +417,6 @@
    "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
    "open": "./#drop=palace-2026-12-18",
    "t": "2026-12-17T17:37+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-17T16:37+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-17T15:37+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-17T14:37+00:00",
    "title": "Lista revelada: Palace",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
   }
