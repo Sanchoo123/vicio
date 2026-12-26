@@ -1,13 +1,25 @@
 {
  "news": [
   {
+   "brand": "nike",
+   "date": "2027-03-12",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "f0b9afa6c0ed",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F26%2Fnike-air-foamposite-one-pink-realtree-camo-jf4136-600-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-26T06:00+00:00",
+   "source": "Hypebeast",
+   "title": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\"",
+   "url": "https://hypebeast.com/2026/12/nike-air-foamposite-one-pink-grapefruit-realtree-camo-jf4136-600-release-info"
+  },
+  {
    "brand": "palace",
    "date": "2026-12-26",
    "date_in_title": true,
    "droplist": false,
    "id": "b893c8d8106e",
    "image": null,
-   "published": "2026-12-25T11:37+00:00",
+   "published": "2026-12-26T05:57+00:00",
    "quiet": true,
    "source": "House of Heat°",
    "title": "Palace x Oakley Snowboarding Collection Drops December 26",
@@ -947,18 +959,6 @@
    "source": "Sneaker News",
    "title": "Official Images Of The Air Jordan 4 “Bin23”",
    "url": "https://sneakernews.com/2026/12/14/air-jordan-4-bin23-release-date-ja3588-200/"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "df089f08bd32",
-   "image": null,
-   "published": "2026-12-14T14:52+00:00",
-   "quiet": true,
-   "source": "Dance Wax",
-   "title": "Palace x Carhartt WIP FW26 Blends Skate Roots And Utility",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3lQNVlaNjNleFBSR19jMzdaeWZ6X1V6VDlYb1J2UmRVdmdmd2VwSGpKZUJaY2JFRHhiSHY1WnR6WFU0eWpBdGlyWGNaMXM2MEJJUVRlYXJTekJFYzNqT0wxRElfRWU4ZnJIc2NqVFUyb1puVnBNc0Vzd0djMEJ5TFp3aWVJZkJNVFV3VGhhTWZKUzVU?oc=5"
   }
  ]
 }
