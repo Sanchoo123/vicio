@@ -5,12 +5,12 @@
    "date": "2027-03-12",
    "date_in_title": false,
    "droplist": false,
-   "id": "f0b9afa6c0ed",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F26%2Fnike-air-foamposite-one-pink-realtree-camo-jf4136-600-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-26T06:00+00:00",
+   "id": "24bcd74ace9f",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F09%2F18%2Fnike-shai-002-march-2027-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-26T10:02+00:00",
    "source": "Hypebeast",
-   "title": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\"",
-   "url": "https://hypebeast.com/2026/12/nike-air-foamposite-one-pink-grapefruit-realtree-camo-jf4136-600-release-info"
+   "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
+   "url": "https://hypebeast.com/2026/9/nike-shai-002-expected-to-release-in-february-2027-reports"
   },
   {
    "brand": "palace",
@@ -19,11 +19,23 @@
    "droplist": false,
    "id": "b893c8d8106e",
    "image": null,
-   "published": "2026-12-26T05:57+00:00",
+   "published": "2026-12-26T09:41+00:00",
    "quiet": true,
    "source": "House of Heat°",
    "title": "Palace x Oakley Snowboarding Collection Drops December 26",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWdvVVVjaXAzcTNqaFhNei1vRy1FbmN3SmRielE5aElxel9PbmdkZGljZy1qaDJHZUFyd0ZHcVpVS0RUd2g0c09OcE8zMzlGdXhydzJ6VEEwN3NCckNPMGxQMVN2R1F6czloNUx1WGRYeVdiRkVwN0ZkZ1RRZW1qMUlJc1N6d3ZD?oc=5"
+  },
+  {
+   "brand": "nike",
+   "date": "2027-03-12",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "f0b9afa6c0ed",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F26%2Fnike-air-foamposite-one-pink-realtree-camo-jf4136-600-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-26T06:00+00:00",
+   "source": "Hypebeast",
+   "title": "Nike Wraps the Air Foamposite One in Pink \"Realtree Camo\"",
+   "url": "https://hypebeast.com/2026/12/nike-air-foamposite-one-pink-grapefruit-realtree-camo-jf4136-600-release-info"
   },
   {
    "brand": "stussy",
@@ -948,18 +960,6 @@
    "source": "Hypebeast",
    "title": "First Look at the Air Jordan 15 \"Hyper Blue\" in Multi-Color Tweed",
    "url": "https://hypebeast.com/2026/12/air-jordan-15-retro-hyper-blue-iv7643-400-first-look-release-info"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-14",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "c6482b45c62d",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F14%2Fnike-lebron-24-purple-aura-io8201-500-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-15T04:39+00:00",
-   "source": "Hypebeast",
-   "title": "Nike Readies the LeBron 24 \"Purple Aura\" Following LeBron James' Philadelphia 76ers Debut",
-   "url": "https://hypebeast.com/2026/12/nike-lebron-24-purple-aura-io8201-500-release-info"
   }
  ]
 }
