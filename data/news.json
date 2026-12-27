@@ -374,8 +374,7 @@
   },
   {
    "brand": "corteiz",
-   "date": "2026-12-25",
-   "date_in_title": true,
+   "date_in_title": false,
    "droplist": false,
    "id": "68af980af2be",
    "image": null,
