@@ -7,10 +7,12 @@
    "ok": true
   },
   "Hypebeast": {
-   "ok": true
+   "msg": "erro: TimeoutError",
+   "ok": false
   },
   "Hypebeast Fashion": {
-   "ok": true
+   "msg": "erro: TimeoutError",
+   "ok": false
   },
   "Loja BAPE": {
    "ok": true
