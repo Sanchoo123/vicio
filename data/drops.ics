@@ -1031,6 +1031,16 @@ URL:https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWdvVVVjaXAzcTNqa
  Jc1N6d3ZD?oc=5
 END:VEVENT
 BEGIN:VEVENT
+UID:represent-2026-12-28@vicio
+DTSTAMP:20261228T000000Z
+DTSTART:20261228T110700Z
+DTEND:20261228T113700Z
+SUMMARY:Represent · Peças novas na loja
+DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja Represent: https://r
+ epresentclo.com
+URL:https://representclo.com
+END:VEVENT
+BEGIN:VEVENT
 UID:corteiz-2026-12-30-snkrs-0800@vicio
 DTSTAMP:20261230T000000Z
 DTSTART:20261230T080000Z
