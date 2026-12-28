@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "nike",
+   "date": "2026-12-27",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "0d0882b7292a",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fkevin-durant-nike-kd-19-texas-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-28T22:42+00:00",
+   "source": "Hypebeast",
+   "title": "Kevin Durant Brings Cowboy Boot Stitching to the Nike KD 19",
+   "url": "https://hypebeast.com/2026/12/kevin-durant-nike-kd-19-texas-black-orange-cowboy-boot-stitching"
+  },
+  {
+   "brand": "nike",
    "date": "2027-01-15",
    "date_in_title": false,
    "droplist": false,
@@ -943,18 +955,6 @@
    "source": "British GQ",
    "title": "Stüssy and Dr. Martens made a ’90s work boot you can stunt in",
    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPY3NiUTZwcnQ0SEpWUi1hYlRaeDllVFlpQXhFNnlQY3NxcXJhSGNJQmM0ZmFveEE4MERoaEt0UU1rQUVoX1pUdXBlYmx5NVZ2SW1lRUdqSzUzTWF5TFFEak8wcnFmUnNQV0pqNUVJYk5QRExzTEFIQlhncHkzXzl3WA?oc=5"
-  },
-  {
-   "brand": "stussy",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "31960f1200de",
-   "image": null,
-   "published": "2026-12-16T08:00+00:00",
-   "quiet": true,
-   "source": "Yahoo",
-   "title": "Stüssy and Dr Martens Collab on ‘80s Work Boot Silhouette",
-   "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemp1dmgwZ0ZOV0Z4aUJzQWh2T0ZoUlNPYXBfa2w4RVpDazlJX3V3M0JRbTNHVnRZTVhCZzhZSG5XcnE5U3RDOTY0dElhdlNjWjQ0Zk8zQ0ZWUE5SVFhVWFViMUN4cllZU3FiMEhPMXgtSmc5X0xMSzZfLVNMU1ZMU01UZl9YVDN5VmJmTEozQU4?oc=5"
   }
  ]
 }
