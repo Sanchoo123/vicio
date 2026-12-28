@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "nike",
+   "date": "2027-01-15",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "14d64c07ed4c",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F28%2Fair-jordan-72-sp-legion-green-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-28T16:46+00:00",
+   "source": "Hypebeast",
+   "title": "The Air Jordan ’72 SP Looks Like Two Different Sneakers From Each Side",
+   "url": "https://hypebeast.com/2026/12/air-jordan-72-sp-legion-green-gum-yellow-black-ix1587-release-info"
+  },
+  {
+   "brand": "nike",
    "date": "2027-03-05",
    "date_in_title": false,
    "droplist": false,
@@ -529,18 +541,6 @@
    "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQi1qajR4dUplaW5zb1pyOXhmRUF0RE5uSWhfRktleHBPblB2blV2elRpM1U4M0pkZVJwa1luMWxsZV9ydjZNb0pRV1Nfb0ozZGpDbWJMa2dBbFkzalRzdVY0NTl4SVFsWWZTMjhqNFRFMy0yRmRUa3U3X0tYYXdiYUtoT3FIcThkemdfX3BEVGpfRXVhZ0lEa255ZUw4WFVTdnZ2NWdQWHFTTWdoN1llZ1VlYjZ4SEZIVWJ6MQ?oc=5"
   },
   {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "afdab0d21f45",
-   "image": null,
-   "published": "2026-12-20T16:43+00:00",
-   "quiet": true,
-   "source": "WWD",
-   "title": "Nike’s Classic Air Max 90 Sneaker Is Getting a New Supreme Collaboration",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHM0MGEwZWZyWlBaeVNpc0xjWjhpUXVpS19hVG56ZlRzTUc1d1BSUl95Szd5OHNvNmpMUXlhSkRyejJtdVBhODR6ZTVOT3dydy1sLUd1WXJHUGZva0hUV0F5a0hscVpRZmxFZmxrVGh0VW4zamxaRWxnZXdvNWlQSDAzMnBHTWlSeFR6Q0J3Z0VwN0I4NGJ5UnQ0UFhacXB4N0RqUw?oc=5"
-  },
-  {
    "brand": "nike",
    "date": "2026-12-27",
    "date_in_title": false,
@@ -551,6 +551,18 @@
    "source": "Hypebeast",
    "title": "Nike’s Shox Monsterfly Pairs a Slim Forefoot With a Sculpted Silver Heel",
    "url": "https://hypebeast.com/2026/12/nike-shox-monsterfly-black-grey-iq7384-001-iq7384-002-release-info"
+  },
+  {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "afdab0d21f45",
+   "image": null,
+   "published": "2026-12-20T08:00+00:00",
+   "quiet": true,
+   "source": "WWD",
+   "title": "Nike’s Classic Air Max 90 Sneaker Is Getting a New Supreme Collaboration",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQcHM0MGEwZWZyWlBaeVNpc0xjWjhpUXVpS19hVG56ZlRzTUc1d1BSUl95Szd5OHNvNmpMUXlhSkRyejJtdVBhODR6ZTVOT3dydy1sLUd1WXJHUGZva0hUV0F5a0hscVpRZmxFZmxrVGh0VW4zamxaRWxnZXdvNWlQSDAzMnBHTWlSeFR6Q0J3Z0VwN0I4NGJ5UnQ0UFhacXB4N0RqUw?oc=5"
   },
   {
    "brand": "stussy",
@@ -943,18 +955,6 @@
    "source": "Yahoo",
    "title": "Stüssy and Dr Martens Collab on ‘80s Work Boot Silhouette",
    "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNemp1dmgwZ0ZOV0Z4aUJzQWh2T0ZoUlNPYXBfa2w4RVpDazlJX3V3M0JRbTNHVnRZTVhCZzhZSG5XcnE5U3RDOTY0dElhdlNjWjQ0Zk8zQ0ZWUE5SVFhVWFViMUN4cllZU3FiMEhPMXgtSmc5X0xMSzZfLVNMU1ZMU01UZl9YVDN5VmJmTEozQU4?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-15",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "4645833fadc6",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F15%2Fnike-kobe-air-force-1-low-protro-coals-IV4920-001-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-16T02:05+00:00",
-   "source": "Hypebeast",
-   "title": "Nike Readies the Kobe Air Force 1 Low Protro \"Coals\" With Lenticular Snakeskin",
-   "url": "https://hypebeast.com/2026/12/nike-kobe-air-force-1-low-protro-coals-iv4920-001-release-info"
   }
  ]
 }

@@ -4,15 +4,14 @@
    "ok": true
   },
   "Google Notícias": {
+   "msg": "brokenplanet: bloqueado (HTTP 429)",
    "ok": true
   },
   "Hypebeast": {
-   "msg": "erro: TimeoutError",
-   "ok": false
+   "ok": true
   },
   "Hypebeast Fashion": {
-   "msg": "erro: TimeoutError",
-   "ok": false
+   "ok": true
   },
   "Loja BAPE": {
    "ok": true
