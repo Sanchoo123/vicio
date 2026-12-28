@@ -596,6 +596,14 @@
    "status": "confirmado",
    "time": null
   },
+  "corteiz-2026-12-30-snkrs-0800": {
+   "date": "2026-12-30",
+   "droplist": false,
+   "img": true,
+   "n": 4,
+   "status": "confirmado",
+   "time": "08:00"
+  },
   "ementa-2026-11-23": {
    "date": "2026-11-23",
    "droplist": false,

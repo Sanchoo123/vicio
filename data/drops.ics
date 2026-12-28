@@ -1031,6 +1031,18 @@ URL:https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWdvVVVjaXAzcTNqa
  Jc1N6d3ZD?oc=5
 END:VEVENT
 BEGIN:VEVENT
+UID:corteiz-2026-12-30-snkrs-0800@vicio
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T080000Z
+DTEND:20261230T083000Z
+SUMMARY:Corteiz · Nike x Corteiz “Coleção de vestuário” + 1 lança
+ mento
+DESCRIPTION:Nike x Corteiz “Coleção de vestuário” + 1 lançamento\n
+ Método: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/laun
+ ch?s=upcoming
+URL:https://www.nike.com/pt/launch?s=upcoming
+END:VEVENT
+BEGIN:VEVENT
 UID:nike-2026-12-30-snkrs-0800@vicio
 DTSTAMP:20261230T000000Z
 DTSTART:20261230T080000Z

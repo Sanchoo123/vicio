@@ -7158,6 +7158,61 @@
    "time": null
   },
   {
+   "brand": "corteiz",
+   "date": "2026-12-30",
+   "id": "corteiz-2026-12-30-snkrs-0800",
+   "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/5e94b906-ab60-41df-a499-d91384dcf7e9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0x%C2%A0corteiz-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+   "method": "SNKRS · FCFS",
+   "name": "Nike x Corteiz “Coleção de vestuário” + 1 lançamento",
+   "origin": "nike",
+   "products": [
+    {
+     "color": "Preto/Preto/Prateado refletor",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/5e94b906-ab60-41df-a499-d91384dcf7e9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0x%C2%A0corteiz-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Bolsa a tiracolo Nike x Corteiz (20 L)",
+     "price": 199.99,
+     "sku": "IQ2369-010",
+     "url": "https://www.nike.com/pt/launch/t/nike-corteiz-apparel-collection-static"
+    },
+    {
+     "color": "Preto/Vermelho Challenge",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/5e94b906-ab60-41df-a499-d91384dcf7e9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0x%C2%A0corteiz-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Calças de treino Nike x Corteiz para homem",
+     "price": 194.99,
+     "sku": "IO8719-010",
+     "url": "https://www.nike.com/pt/launch/t/nike-corteiz-apparel-collection-static"
+    },
+    {
+     "color": "Preto/Vermelho Challenge",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/5e94b906-ab60-41df-a499-d91384dcf7e9/cole%C3%A7%C3%A3o-de-vestu%C3%A1rio-nike%C2%A0x%C2%A0corteiz-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Casaco de treino Nike x Corteiz para homem",
+     "price": 214.99,
+     "sku": "IO8717-010",
+     "url": "https://www.nike.com/pt/launch/t/nike-corteiz-apparel-collection-static"
+    },
+    {
+     "color": "Preto/Vermelho University/Prateado metalizado/Preto",
+     "currency": "EUR",
+     "image": "https://static.nike.com/a/images/t_prod_ss/w_960,c_limit/dc65bfa8-bf17-48e2-ac31-3f6526a89338/shox%C2%A0r419%C2%A0x%C2%A0corteiz-black-and-university-red-iq9951-002-%E2%80%93-data-de-lan%C3%A7amento.jpg",
+     "name": "Shox R419 x Corteiz “Black and University Red”",
+     "price": 189.99,
+     "sku": "IQ9951-002",
+     "url": "https://www.nike.com/pt/launch/t/shox-r419-corteiz-black-and-university-red"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Nike SNKRS Portugal",
+     "url": "https://www.nike.com/pt/launch?s=upcoming"
+    }
+   ],
+   "status": "confirmado",
+   "time": "08:00"
+  },
+  {
    "brand": "nike",
    "date": "2026-12-30",
    "id": "nike-2026-12-30-snkrs-0800",
