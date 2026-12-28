@@ -16,18 +16,6 @@
    "brand": "palace",
    "date_in_title": false,
    "droplist": false,
-   "id": "b893c8d8106e",
-   "image": null,
-   "published": "2026-12-27T07:52+00:00",
-   "quiet": true,
-   "source": "House of Heat°",
-   "title": "Palace x Oakley Snowboarding Collection Drops December 26",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWdvVVVjaXAzcTNqaFhNei1vRy1FbmN3SmRielE5aElxel9PbmdkZGljZy1qaDJHZUFyd0ZHcVpVS0RUd2g0c09OcE8zMzlGdXhydzJ6VEEwN3NCckNPMGxQMVN2R1F6czloNUx1WGRYeVdiRkVwN0ZkZ1RRZW1qMUlJc1N6d3ZD?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
    "id": "d9502eb5af75",
    "image": null,
    "published": "2026-12-27T00:27+00:00",
@@ -47,6 +35,18 @@
    "source": "Hypebeast",
    "title": "Nike Unveils the SHAI 002 With a Work Boot-Inspired Toe",
    "url": "https://hypebeast.com/2026/9/nike-shai-002-expected-to-release-in-february-2027-reports"
+  },
+  {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "b893c8d8106e",
+   "image": null,
+   "published": "2026-12-26T08:00+00:00",
+   "quiet": true,
+   "source": "House of Heat°",
+   "title": "Palace x Oakley Snowboarding Collection Drops December 26",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMWdvVVVjaXAzcTNqaFhNei1vRy1FbmN3SmRielE5aElxel9PbmdkZGljZy1qaDJHZUFyd0ZHcVpVS0RUd2g0c09OcE8zMzlGdXhydzJ6VEEwN3NCckNPMGxQMVN2R1F6czloNUx1WGRYeVdiRkVwN0ZkZ1RRZW1qMUlJc1N6d3ZD?oc=5"
   },
   {
    "brand": "nike",
@@ -771,18 +771,6 @@
    "brand": "corteiz",
    "date_in_title": false,
    "droplist": false,
-   "id": "f2d869f47f84",
-   "image": null,
-   "published": "2026-12-17T06:43+00:00",
-   "quiet": true,
-   "source": "AOL.co.uk",
-   "title": "Corteiz x Nike Shox R419 'Black Widow' - Release Date",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40TGlXOVhfWmlYZGZKWlk5VnB4cmJWN2U5THl0Y0ZTUzRyVVUyeFA2MHJjaHoyTmlMWEJvaDhZMU5NYVdDSktNVXFvbTE2VkJfTFFvSk9HbjdEMkRKdzJVODBUS050QWdqZF9wUGxaZzdZMHFxeEwtYkZR?oc=5"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
    "id": "091e09122d9d",
    "image": null,
    "published": "2026-12-16T19:30+00:00",
@@ -883,6 +871,18 @@
    "source": "Hypebeast",
    "title": "Kyle Wilson and Nike SB Team up on the Air Max 95",
    "url": "https://hypebeast.com/2026/10/kyle-wilson-nike-sb-air-max-95-hf7545-003-first-look-release-info"
+  },
+  {
+   "brand": "corteiz",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "f2d869f47f84",
+   "image": null,
+   "published": "2026-12-16T08:00+00:00",
+   "quiet": true,
+   "source": "AOL.co.uk",
+   "title": "Corteiz x Nike Shox R419 'Black Widow' - Release Date",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40TGlXOVhfWmlYZGZKWlk5VnB4cmJWN2U5THl0Y0ZTUzRyVVUyeFA2MHJjaHoyTmlMWEJvaDhZMU5NYVdDSktNVXFvbTE2VkJfTFFvSk9HbjdEMkRKdzJVODBUS050QWdqZF9wUGxaZzdZMHFxeEwtYkZR?oc=5"
   },
   {
    "brand": "supreme",
