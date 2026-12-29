@@ -7193,6 +7193,24 @@
    "time": "11:07"
   },
   {
+   "brand": "bape",
+   "date": "2026-12-29",
+   "id": "bape-2026-12-29",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F29%2Fbape-mastermind-eyewear-2026-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "method": "FCFS",
+   "name": "BAPE and mastermind JAPAN Tease an Eyewear Collection",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "Hypebeast Fashion",
+     "url": "https://hypebeast.com/2026/12/bape-mastermind-japan-eyewear-collection-teaser"
+    }
+   ],
+   "status": "rumor",
+   "time": null
+  },
+  {
    "brand": "corteiz",
    "date": "2026-12-30",
    "id": "corteiz-2026-12-30-snkrs-0800",

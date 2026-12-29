@@ -27,6 +27,7 @@
   "109ed4403331",
   "10d6a7aa14bd",
   "1283078b1854",
+  "12b9a57791cc",
   "136aca120e9e",
   "13b1edaba65f",
   "14d64c07ed4c",
@@ -512,6 +513,14 @@
    "img": false,
    "n": 0,
    "status": "confirmado",
+   "time": null
+  },
+  "bape-2026-12-29": {
+   "date": "2026-12-29",
+   "droplist": false,
+   "img": true,
+   "n": 0,
+   "status": "rumor",
    "time": null
   },
   "corteiz-2026-11-15": {

@@ -1041,6 +1041,19 @@ DESCRIPTION:Peças novas na loja\nMétodo: FCFS\nLoja Represent: https://r
 URL:https://representclo.com
 END:VEVENT
 BEGIN:VEVENT
+UID:bape-2026-12-29@vicio
+DTSTAMP:20261229T000000Z
+DTSTART;VALUE=DATE:20261229
+DTEND;VALUE=DATE:20261230
+SUMMARY:BAPE · BAPE and mastermind JAPAN Tease an Eyewear Collection (rum
+ or)
+DESCRIPTION:BAPE and mastermind JAPAN Tease an Eyewear Collection\nMétodo
+ : FCFS\nHypebeast Fashion: https://hypebeast.com/2026/12/bape-mastermind-
+ japan-eyewear-collection-teaser
+URL:https://hypebeast.com/2026/12/bape-mastermind-japan-eyewear-collection
+ -teaser
+END:VEVENT
+BEGIN:VEVENT
 UID:corteiz-2026-12-30-snkrs-0800@vicio
 DTSTAMP:20261230T000000Z
 DTSTART:20261230T080000Z
