@@ -2,6 +2,19 @@
  "news": [
   {
    "brand": "corteiz",
+   "date": "2026-12-30",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "4d1ced7085db",
+   "image": null,
+   "published": "2026-12-29T18:57+00:00",
+   "quiet": true,
+   "source": "Respect My Region",
+   "title": "Corteiz Shox R419 Release Date: Dec 30 SNKRS Draw, $190 and the DT Proto '92",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zUHYzVmd1V0hSVkliNExCWUhITnQ5YmJOYzNaQVVlRGsyY0xnUDNRMkpaNWwxOXRZeGNEcVdoMFI5MVVoVnpqS0tlYWdNd3hHVjhZTWhZSXN0bUFINTRhaHpmZ0x6Y0RxcFhQVDVYV1IyN0hUNnRMMDNrZkI?oc=5"
+  },
+  {
+   "brand": "corteiz",
    "date_in_title": false,
    "droplist": false,
    "id": "daec72e9b207",
@@ -943,18 +956,6 @@
    "source": "The Sole Supplier",
    "title": "Three New Nike Collabs, Lisa x BAPE, a KWN Closet Sale and More on Our Radar",
    "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNQ3hEdWlDclphai1EeGFlYVFKN2FELXJUOGpnMlhlVDVFc2liOVd2UFZKZC1ZUnpZR1U1OFBYQm5YQi1nRm1nWV9XbGxFS2poUVVrNW5NaGdMRFFrZmtpSTU1VEdJVExYc2xPNW5rOGhaMzJEZUo5aGMxVWI3Z0hNT083cTdnYUZFTzNid0ZpZzJVQmhHWlhROFFqQ29VOVE?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2026-12-19",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "0e4945c96feb",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F10%2F21%2Fkyle-wilson-nike-sb-air-max-95-hf7545-003-first-look-release-info.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-16T09:13+00:00",
-   "source": "Hypebeast",
-   "title": "Kyle Wilson and Nike SB Team up on the Air Max 95",
-   "url": "https://hypebeast.com/2026/10/kyle-wilson-nike-sb-air-max-95-hf7545-003-first-look-release-info"
   }
  ]
 }
