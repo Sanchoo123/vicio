@@ -1,6 +1,18 @@
 {
  "news": [
   {
+   "brand": "corteiz",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "daec72e9b207",
+   "image": null,
+   "published": "2026-12-29T16:08+00:00",
+   "quiet": true,
+   "source": "Complex",
+   "title": "Sneaker Release Guide 12/29/26: Corteiz x Nike Shox R419",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQNFpKejJrd2JfeXZTaXVhMWhGMU1MaU1QLVpOMFVmUXdxZGd0U29UQWJsV0JxZlQxYWxyS1VWRW44NTBudmVfQVU1ZHlHZHA3YXgybUFFcTB2RWIwSUJ3SFFkRXNsZEhDRVpTekgxcjktcExYeVB3eFFMTEFiMmNiWUNUNzMyVXF4Rm0yc3dhR05NSF82SzVuODBDbw?oc=5"
+  },
+  {
    "brand": "bape",
    "date": "2026-12-29",
    "date_in_title": false,
@@ -943,18 +955,6 @@
    "source": "AOL.co.uk",
    "title": "Corteiz x Nike Shox R419 'Black Widow' - Release Date",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE40TGlXOVhfWmlYZGZKWlk5VnB4cmJWN2U5THl0Y0ZTUzRyVVUyeFA2MHJjaHoyTmlMWEJvaDhZMU5NYVdDSktNVXFvbTE2VkJfTFFvSk9HbjdEMkRKdzJVODBUS050QWdqZF9wUGxaZzdZMHFxeEwtYkZR?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "3be1c7eb5778",
-   "image": null,
-   "published": "2026-12-16T08:00+00:00",
-   "quiet": true,
-   "source": "Complex",
-   "title": "Supreme and Gucci Collaboration Speculation Intensifies After Posters Pop Up in New York City",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPQW5iNzJBOHJmeEJVQlhsS0FVeWszaVdVU29LN2h2b0hiRmpJVU1ZaTB0NkIzMXZxSFZ1WkVjd2w3b00tUE53UnNoQnhEcEZJTE5XZHhhU1hnekVtdG5xNEFoUkNsYkZHb0c4MFRfWmpkVlhWc3hldm12X1NrQXNfYkNWbzlQLWxUU3g3ajF6d1BzNko0LVg0eE5GVGRMRURtS0lV?oc=5"
   }
  ]
 }
