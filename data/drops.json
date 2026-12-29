@@ -7193,6 +7193,57 @@
    "time": "11:07"
   },
   {
+   "brand": "gallerydept",
+   "date": "2026-12-29",
+   "id": "gallerydept-2026-12-29",
+   "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/GD_Sweatpant_Maroon_SWT0016_Front.jpg?v=1798563447",
+   "method": "FCFS",
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/GD_Sweatpant_Maroon_SWT0016_Front.jpg?v=1798563447",
+     "name": "GD SWEATPANT FLARE",
+     "price": 965.0,
+     "url": "https://gallerydept.com/products/gd-sweatpant-flare-maroon"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/GD_Sweatpant_Golden_Yellow_SWT0016_Front.jpg?v=1798563092",
+     "name": "GD SWEATPANT FLARE",
+     "price": 965.0,
+     "url": "https://gallerydept.com/products/gd-sweatpant-flare-golden-yellow"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/GD_Sweatpant_Cream_SWT0016_Front.jpg?v=1798562802",
+     "name": "GD SWEATPANT FLARE",
+     "price": 965.0,
+     "url": "https://gallerydept.com/products/gd-sweatpant-flare-cream"
+    },
+    {
+     "available": true,
+     "currency": "USD",
+     "image": "https://cdn.shopify.com/s/files/1/0057/7408/2148/files/Platoon_Painter_Short_Charcoal_SHT0014_Front.jpg?v=1798562334",
+     "name": "PLATOON PAINTER SHORTS",
+     "price": 795.0,
+     "url": "https://gallerydept.com/products/platoon-painter-shorts-charcoal"
+    }
+   ],
+   "sources": [
+    {
+     "name": "Loja Gallery Dept.",
+     "url": "https://gallerydept.com"
+    }
+   ],
+   "status": "confirmado",
+   "time": "17:07"
+  },
+  {
    "brand": "bape",
    "date": "2026-12-29",
    "id": "bape-2026-12-29",
