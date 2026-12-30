@@ -414,18 +414,6 @@
    "brand": "supreme",
    "date_in_title": false,
    "droplist": false,
-   "id": "adaa59221e0a",
-   "image": null,
-   "published": "2026-12-21T17:21+00:00",
-   "quiet": true,
-   "source": "WWD",
-   "title": "Supreme and Dr. Martens Bring Woven Leather to the 1461 Oxford",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYjJIVkdHdU8zYTJiX0lCWjFpY3dPSTBMS2JqajdtWDZoaC02aVhpa250emw1WWhMbHV3a2E1VG1Xb2VIQ0lGaDg4NURXNjhSR0YyeTdlMXltSkNfaV8zY3FmZ2pkTk45c2ZKOUFPM21WcS1uck1rSnRDNzZIZ0FMTXNRdGs5akdvbmtjQU82ZTdhcktIRk13QktqNkRIZw?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
    "id": "8101cb7f2c0c",
    "image": null,
    "published": "2026-12-21T16:33+00:00",
@@ -562,6 +550,18 @@
    "source": "Hypebeast",
    "title": "Nike Covers the Dunk Low in All-Red Candy Hearts for Valentine's Day 2027",
    "url": "https://hypebeast.com/2026/12/nike-dunk-low-valentines-day-candy-heart-red-ir2427-600-official-look-release-info"
+  },
+  {
+   "brand": "supreme",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "adaa59221e0a",
+   "image": null,
+   "published": "2026-12-21T08:00+00:00",
+   "quiet": true,
+   "source": "WWD",
+   "title": "Supreme and Dr. Martens Bring Woven Leather to the 1461 Oxford",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNYjJIVkdHdU8zYTJiX0lCWjFpY3dPSTBMS2JqajdtWDZoaC02aVhpa250emw1WWhMbHV3a2E1VG1Xb2VIQ0lGaDg4NURXNjhSR0YyeTdlMXltSkNfaV8zY3FmZ2pkTk45c2ZKOUFPM21WcS1uck1rSnRDNzZIZ0FMTXNRdGs5akdvbmtjQU82ZTdhcktIRk13QktqNkRIZw?oc=5"
   },
   {
    "brand": "bape",
