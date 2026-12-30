@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "cfc6c106801c",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F22%2Fbape-fw-2026-december-arrival-hip-hop-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2026-12-30T07:00+00:00",
+   "source": "Hypebeast Fashion",
+   "title": "BAPE® Closes Out 2026 With an Ode to Hip-Hop Culture",
+   "url": "https://hypebeast.com/2026/12/bape-closes-out-2026-with-an-ode-to-hip-hop-culture"
+  },
+  {
    "brand": "stussy",
    "date_in_title": false,
    "droplist": false,
@@ -945,18 +956,6 @@
    "source": "Haute Living",
    "title": "Supreme Luxury Collaborations: Louis Vuitton to Gucci",
    "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWGhsdGM5NlJBLUhUMy1RLVlXbGwwNjcwUmRYMHdrQXk2NVZEUklfa085N0tRRWxCcURqdS1QbWR0aUpmMGNhUjl2NHdSYVZiRjhpNk9lVDB3Q1dadFdnd0FDTUhDS29FNVFRSmNadVRFdk9wVWkwZGYzYkVMTVhTTmdZWVVpOGZRSUM5LXBZa0lGUkhTZXBpX1B4XzVXQ2ZhUWd5dUlDYlpESTF1MHBLZDVZbzY?oc=5"
-  },
-  {
-   "brand": "supreme",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "72ce82bdfbd3",
-   "image": null,
-   "published": "2026-12-16T17:12+00:00",
-   "quiet": true,
-   "source": "MNEEMO",
-   "title": "Supreme x Gucci: The Posters, the Rumour and What Is Actually Confirmed",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4yQms4dnhGbTcwV0txOTlUclBJMWtyb1JpQjdURXhDQ1hMa3dzM2lISFFwTGlSV1A3QWV1eDVMTUlBNVFqUUtOX1FHME9QWHp0Tl9rUEhWRTVERFFyekItY2l0U0hlR1B4RE5yQURUMDlEZDFzSE11LVQ2enMyUQ?oc=5"
   }
  ]
 }
