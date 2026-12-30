@@ -7376,19 +7376,36 @@
    "brand": "corteiz",
    "date": "2026-12-30",
    "id": "corteiz-2026-12-30",
-   "image": null,
+   "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/BOLOLITEALPHADOWNJACKET_GREY_01.png?v=1772021077",
    "method": "FCFS",
-   "name": "Corteiz Shox R419",
-   "origin": "rss",
-   "products": [],
+   "name": "Peças novas na loja",
+   "origin": "shopify",
+   "products": [
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/BOLOLITEALPHADOWNJACKET_GREY_01.png?v=1772021077",
+     "name": "BOLO™ ALPHA DOWN JACKET [GREY]",
+     "price": 265.0,
+     "url": "https://www.crtz.xyz/products/bolo-alpha-down-jacket-grey"
+    },
+    {
+     "available": true,
+     "currency": "GBP",
+     "image": "https://cdn.shopify.com/s/files/1/0001/8192/7990/files/BOLOLITEV2JACKET_BLACK_GREY_01_1.png?v=1772021138",
+     "name": "BOLO™ ALPHA DOWN JACKET [BLACK]",
+     "price": 265.0,
+     "url": "https://www.crtz.xyz/products/bolo-alpha-down-jacket-black"
+    }
+   ],
    "sources": [
     {
-     "name": "Respect My Region",
-     "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8zUHYzVmd1V0hSVkliNExCWUhITnQ5YmJOYzNaQVVlRGsyY0xnUDNRMkpaNWwxOXRZeGNEcVdoMFI5MVVoVnpqS0tlYWdNd3hHVjhZTWhZSXN0bUFINTRhaHpmZ0x6Y0RxcFhQVDVYV1IyN0hUNnRMMDNrZkI?oc=5"
+     "name": "Loja Corteiz",
+     "url": "https://www.crtz.xyz"
     }
    ],
    "status": "confirmado",
-   "time": null
+   "time": "19:07"
   },
   {
    "brand": "bape",

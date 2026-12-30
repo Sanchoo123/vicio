@@ -1,6 +1,20 @@
 {
  "avisos": [
   {
+   "message": "BOLO™ ALPHA DOWN JACKET [GREY], BOLO™ ALPHA DOWN JACKET [BLACK]",
+   "open": null,
+   "t": "2026-12-30T19:07+00:00",
+   "title": "Corteiz: 2 peças novas na loja",
+   "url": "https://www.crtz.xyz"
+  },
+  {
+   "message": "Peças novas na loja\nAgora: QUA 30 DEZ · 19:07 Lisboa\nAntes: QUA 30 DEZ",
+   "open": "./#drop=corteiz-2026-12-30",
+   "t": "2026-12-30T19:07+00:00",
+   "title": "Mudou a data: Corteiz",
+   "url": "https://www.crtz.xyz"
+  },
+  {
    "message": "BAPE STA “Psyche Camo”\nSÁB 2 JAN · hora por confirmar",
    "open": "./#drop=bape-2027-01-02",
    "t": "2026-12-30T14:37+00:00",
@@ -403,20 +417,6 @@
    "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
    "open": "./#drop=palace-2026-12-18",
    "t": "2026-12-18T03:37+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-18T02:37+00:00",
-   "title": "Lista revelada: Palace",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
-  },
-  {
-   "message": "Drop semanal · SEX 18 DEZ · 11:00 Lisboa\nJá dá para ver as peças.",
-   "open": "./#drop=palace-2026-12-18",
-   "t": "2026-12-18T01:37+00:00",
    "title": "Lista revelada: Palace",
    "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdFo3YXQtR2p6Uld2ZkdRbXBPUXNFQVNFM1hERW9DYkJoY2JnbjllVWRxX3dmY2gtaEdVeER2UmhaTThsd1hNbWIyRjZkUGxzMFhtTjNGTERUTm5KQlNwRldiWTRLNHlIQ3BJOUVjaWRtZ2tVU0dwbFQ1am1tZ1BhblVtUzFZNGRM?oc=5"
   }
