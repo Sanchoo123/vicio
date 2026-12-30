@@ -496,18 +496,6 @@
    "brand": "palace",
    "date_in_title": false,
    "droplist": false,
-   "id": "b65f288cd117",
-   "image": null,
-   "published": "2026-12-21T12:18+00:00",
-   "quiet": true,
-   "source": "Hypebeast",
-   "title": "Oakley and Palace Skateboards Suit Up for the Mountain in Custom Camo",
-   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmZXSmYybjRNdmc1aEUyaUYwOGpDLUJaM2tQUExoTGRGYzhvYjdDOUNVWjBSMTFtTk9ZRDJoSHg1cWFsalVnRzdocGxJcUlERmNqbHdoNTBqb0NwdS13THU3UTNUTHVjNzlwbUUtSXUteV91N2dBbFhBNU5abTNGX3dUZHQ4bmxiVzg3eTVad3l3X0liLXJKMWxGeGxfRHZLN1l5bW53WWxlUQ?oc=5"
-  },
-  {
-   "brand": "palace",
-   "date_in_title": false,
-   "droplist": false,
    "id": "b767b50261f9",
    "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F21%2Foakley-palace-skateboards-holiday-2026-collaboration-collection-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
    "published": "2026-12-21T12:15+00:00",
@@ -550,6 +538,18 @@
    "source": "Hypebeast",
    "title": "Nike Covers the Dunk Low in All-Red Candy Hearts for Valentine's Day 2027",
    "url": "https://hypebeast.com/2026/12/nike-dunk-low-valentines-day-candy-heart-red-ir2427-600-official-look-release-info"
+  },
+  {
+   "brand": "palace",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "b65f288cd117",
+   "image": null,
+   "published": "2026-12-21T08:00+00:00",
+   "quiet": true,
+   "source": "Hypebeast",
+   "title": "Oakley and Palace Skateboards Suit Up for the Mountain in Custom Camo",
+   "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcmZXSmYybjRNdmc1aEUyaUYwOGpDLUJaM2tQUExoTGRGYzhvYjdDOUNVWjBSMTFtTk9ZRDJoSHg1cWFsalVnRzdocGxJcUlERmNqbHdoNTBqb0NwdS13THU3UTNUTHVjNzlwbUUtSXUteV91N2dBbFhBNU5abTNGX3dUZHQ4bmxiVzg3eTVad3l3X0liLXJKMWxGeGxfRHZLN1l5bW53WWxlUQ?oc=5"
   },
   {
    "brand": "supreme",
