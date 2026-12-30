@@ -7391,6 +7391,24 @@
    "time": null
   },
   {
+   "brand": "bape",
+   "date": "2027-01-02",
+   "id": "bape-2027-01-02",
+   "image": null,
+   "method": "FCFS",
+   "name": "BAPE STA “Psyche Camo”",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "Sneaker Bar Detroit",
+     "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwcE1kOUZXUmxwazgyWE43anppV3ZYWWNlZFpud2pYaEpyNTIwSWxOV255UGd4NEwyXzhsbEt0VTFtTnd2dFBNeEk3U0FDTl9paGdVZmpBWVJiVk1EQjYtLU1iUjVxX29ydUtqQVRQbndnU1VYeHFz?oc=5"
+    }
+   ],
+   "status": "confirmado",
+   "time": null
+  },
+  {
    "brand": "palace",
    "date": "2027-01-08",
    "id": "palace-2027-01-08",

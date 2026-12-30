@@ -2,6 +2,19 @@
  "news": [
   {
    "brand": "bape",
+   "date": "2027-01-02",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "caa9409acb24",
+   "image": null,
+   "published": "2026-12-30T14:12+00:00",
+   "quiet": true,
+   "source": "Sneaker Bar Detroit",
+   "title": "BAPE STA “Psyche Camo” Returns January 2nd",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwcE1kOUZXUmxwazgyWE43anppV3ZYWWNlZFpud2pYaEpyNTIwSWxOV255UGd4NEwyXzhsbEt0VTFtTnd2dFBNeEk3U0FDTl9paGdVZmpBWVJiVk1EQjYtLU1iUjVxX29ydUtqQVRQbndnU1VYeHFz?oc=5"
+  },
+  {
+   "brand": "bape",
    "date_in_title": false,
    "droplist": false,
    "id": "cfc6c106801c",
@@ -945,17 +958,6 @@
    "source": "Sole Retriever",
    "title": "Corteiz and Nike are Dropping the Black Shox R419 on Christmas",
    "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVd2U2NiTWtVSEt6bHBMN1ZvdXYwMFVyYUltVkgtS2lFN1ROTVZBSWJMTXVoYUdyNDhmUHJ2ZUFZV3hRLURWNHB6aFlOMXE2bDNyUjhENEtnNGJjWWhoMTN6Z3NtVkNlUnZlM1ZzZWNmWTVac2dvUjA5X1B4V0hya3YycklKODRWZ0Nvb0NQQ3JmNmhvSGlKSFJzbnZpYWp1cWJv?oc=5"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "a3b4e075b5c6",
-   "image": "https://images.soleretriever.com/blog/3309e15b465f0d9325f11794567d424b9fcfcadd-1240x760.png",
-   "published": "2026-12-16T19:30+00:00",
-   "source": "Sole Retriever",
-   "title": "Corteiz and Nike are Dropping the Black Shox R419 on Christmas",
-   "url": "https://www.soleretriever.com/sneaker-release-dates/nike/shox/nike-shox-r419-corteiz-black-iq9951-002"
   }
  ]
 }
