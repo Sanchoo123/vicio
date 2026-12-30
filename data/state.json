@@ -627,6 +627,14 @@
    "status": "confirmado",
    "time": "08:00"
   },
+  "corteiz-2026-12-30-snkrs-0823": {
+   "date": "2026-12-30",
+   "droplist": false,
+   "img": true,
+   "n": 4,
+   "status": "confirmado",
+   "time": "08:23"
+  },
   "ementa-2026-11-23": {
    "date": "2026-11-23",
    "droplist": false,
@@ -1122,6 +1130,22 @@
    "n": 3,
    "status": "confirmado",
    "time": "08:00"
+  },
+  "nike-2026-12-30-snkrs-0823": {
+   "date": "2026-12-30",
+   "droplist": false,
+   "img": true,
+   "n": 1,
+   "status": "confirmado",
+   "time": "08:23"
+  },
+  "nike-2026-12-30-snkrs-0830": {
+   "date": "2026-12-30",
+   "droplist": false,
+   "img": true,
+   "n": 1,
+   "status": "confirmado",
+   "time": "08:30"
   },
   "palace-2026-11-13": {
    "date": "2026-11-13",

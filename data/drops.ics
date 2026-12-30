@@ -1064,28 +1064,40 @@ URL:https://hypebeast.com/2026/12/bape-mastermind-japan-eyewear-collection
  -teaser
 END:VEVENT
 BEGIN:VEVENT
-UID:corteiz-2026-12-30-snkrs-0800@vicio
+UID:corteiz-2026-12-30-snkrs-0823@vicio
 DTSTAMP:20261230T000000Z
-DTSTART:20261230T080000Z
-DTEND:20261230T083000Z
+DTSTART:20261230T082300Z
+DTEND:20261230T085300Z
 SUMMARY:Corteiz · Nike x Corteiz “Coleção de vestuário” + 1 lança
  mento
 DESCRIPTION:Nike x Corteiz “Coleção de vestuário” + 1 lançamento\n
- Método: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/pt/laun
- ch?s=upcoming
+ Método: NIKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/launch?s=
+ upcoming
 URL:https://www.nike.com/pt/launch?s=upcoming
 END:VEVENT
 BEGIN:VEVENT
-UID:nike-2026-12-30-snkrs-0800@vicio
+UID:nike-2026-12-30-snkrs-0823@vicio
 DTSTAMP:20261230T000000Z
-DTSTART:20261230T080000Z
-DTEND:20261230T083000Z
-SUMMARY:Nike · Air Force 1 Low Protro “Black and Venom Green” + 1 lan
- çamento
-DESCRIPTION:Air Force 1 Low Protro “Black and Venom Green” + 1 lançam
- ento\nMétodo: SNKRS · FCFS\nNike SNKRS Portugal: https://www.nike.com/p
- t/launch?s=upcoming
-URL:https://www.nike.com/pt/launch?s=upcoming
+DTSTART:20261230T082300Z
+DTEND:20261230T085300Z
+SUMMARY:Nike · Air Force 1 Low Protro “Black and Venom Green”
+DESCRIPTION:Air Force 1 Low Protro “Black and Venom Green”\nMétodo: N
+ IKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/air-force-
+ 1-low-protro-black-and-venom-green-snkrs
+URL:https://www.nike.com/pt/launch/t/air-force-1-low-protro-black-and-veno
+ m-green-snkrs
+END:VEVENT
+BEGIN:VEVENT
+UID:nike-2026-12-30-snkrs-0830@vicio
+DTSTAMP:20261230T000000Z
+DTSTART:20261230T083000Z
+DTEND:20261230T090000Z
+SUMMARY:Nike · Air Force 1 Low Protro “Black and Venom Green”
+DESCRIPTION:Air Force 1 Low Protro “Black and Venom Green”\nMétodo: N
+ IKE.COM\nNike SNKRS Portugal: https://www.nike.com/pt/launch/t/air-force-
+ 1-low-protro-black-and-venom-green-snkrs
+URL:https://www.nike.com/pt/launch/t/air-force-1-low-protro-black-and-veno
+ m-green-snkrs
 END:VEVENT
 BEGIN:VEVENT
 UID:corteiz-2026-12-30@vicio
