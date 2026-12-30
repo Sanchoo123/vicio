@@ -2,6 +2,18 @@
  "news": [
   {
    "brand": "bape",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "c9abf7c63bdf",
+   "image": null,
+   "published": "2026-12-30T17:38+00:00",
+   "quiet": true,
+   "source": "Pursuitist",
+   "title": "LISA Turned Her Pink-Haired Alter Ego Into a BAPE Collection",
+   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnAxamFCMzlGd25Rd2tkRHBMYm9NYkVVTllzTU9Jc29aalg3cUloRXptTmw0bWw5LWtPaEx3Z1B5Q0wtUWNZV3Ywc3VtelY0LXhEV195ckVKMHFoUndkWW02U3NSNTVlTDVUVGdzWmpoMlJWTlQ0ZG1YSk1VS0tKMXZYZGZHdlNmZ1BURQ?oc=5"
+  },
+  {
+   "brand": "bape",
    "date": "2027-01-02",
    "date_in_title": true,
    "droplist": false,
@@ -946,18 +958,6 @@
    "source": "Lifestyle Asia Hong Kong",
    "title": "Is a Supreme x GUCCI collaboration dropping soon?",
    "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPTWtLc3lkS2lIQ3RwZjZnVk03NVU4d3EyOXc5djlSa3VxYWdzREpnZVhxUGxDTVZ6bGlRdG45d2pET3pVYjRTS1BOSDFGZEZueklSa0Y1dUp4RXF4ZVFvWkNCOGtELUM4aXFrX1YxX0tEQUNIVnNERnNpWkdlejNmSnRReDdua0JKZ042R3Raa1MtQdIBlwFBVV95cUxNYl9OWk1neGR1aXBiUGVoWmJKdmYyME9zV1h6WU9WYWs2ODhGLTI4cldEQ2xMVmN0WGRjX1o5UTZqcjFIcWhvaFowaGUtVkNkdVV1MkkyX3pZRDRqSXcySURnZUZoUkRnUlA0Q05BTUg3MXAwSU1tdFUxNVFtOVhMbXk3ZUYzWDdjblVBT0t2cjVPYmtBWEFv?oc=5"
-  },
-  {
-   "brand": "corteiz",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "091e09122d9d",
-   "image": null,
-   "published": "2026-12-16T19:30+00:00",
-   "quiet": true,
-   "source": "Sole Retriever",
-   "title": "Corteiz and Nike are Dropping the Black Shox R419 on Christmas",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNVd2U2NiTWtVSEt6bHBMN1ZvdXYwMFVyYUltVkgtS2lFN1ROTVZBSWJMTXVoYUdyNDhmUHJ2ZUFZV3hRLURWNHB6aFlOMXE2bDNyUjhENEtnNGJjWWhoMTN6Z3NtVkNlUnZlM1ZzZWNmWTVac2dvUjA5X1B4V0hya3YycklKODRWZ0Nvb0NQQ3JmNmhvSGlKSFJzbnZpYWp1cWJv?oc=5"
   }
  ]
 }
