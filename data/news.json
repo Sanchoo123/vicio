@@ -2,6 +2,19 @@
  "news": [
   {
    "brand": "bape",
+   "date": "2027-01-02",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "24d5226e2b44",
+   "image": null,
+   "published": "2026-12-31T20:48+00:00",
+   "quiet": true,
+   "source": "Sneaker Bar Detroit",
+   "title": "BAPE BAPESTA \"Patches\" Pack Releases January 2nd",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5BcWt0d0dUdVF1eGN2ZGx1Z1NFdUlmNlQyYjg2RTc3N09DUnN2dEhPRUJGaTNGYlROM2tJQ2Q2SmZBVS0wTTV5SVpvdFBtZEtxSW1SX2pNc1hmdE9wbVJ0b2NFRW9XbWM?oc=5"
+  },
+  {
+   "brand": "bape",
    "date_in_title": false,
    "droplist": false,
    "id": "fe0fd94ea4b7",
@@ -946,18 +959,6 @@
    "source": "Hypebeast",
    "title": "First Look at the Nike Kobe 10 Flyknit Elite Protro \"Year of the Goat\"",
    "url": "https://hypebeast.com/2026/12/nike-kobe-10-flyknit-elite-protro-year-of-the-goat-iu7420-100-first-look-release-info"
-  },
-  {
-   "brand": "nike",
-   "date": "2027-01-16",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "5e6ffc736692",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fft-PSG-paris-saint-germain-Air-Jordan-5-Off-White-Obsidian-JU4907-100-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-18T08:02+00:00",
-   "source": "Hypebeast",
-   "title": "The PSG x Air Jordan 5 \"Off-White\" Wears Its Age on the Midsole",
-   "url": "https://hypebeast.com/2026/12/psg-paris-saint-germain-air-jordan-5-off-white-obsidian-ju4907-100-release-info"
   }
  ]
 }
