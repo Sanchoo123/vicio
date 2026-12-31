@@ -49,6 +49,19 @@
    "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAwcE1kOUZXUmxwazgyWE43anppV3ZYWWNlZFpud2pYaEpyNTIwSWxOV255UGd4NEwyXzhsbEt0VTFtTnd2dFBNeEk3U0FDTl9paGdVZmpBWVJiVk1EQjYtLU1iUjVxX29ydUtqQVRQbndnU1VYeHFz?oc=5"
   },
   {
+   "brand": "supreme",
+   "date": "2026-12-30",
+   "date_in_title": true,
+   "droplist": false,
+   "id": "83e77dec2303",
+   "image": null,
+   "published": "2026-12-30T08:00+00:00",
+   "quiet": true,
+   "source": "The Globe and Mail",
+   "title": "Supreme Infrastructure Approves Warrant Conversion and Grants 21,25,492 Stock Options on December 30, 2026",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNDBnN3RPeGxaY1I0M1V3cF95VE1pY2RiYVRRdk1tdVl6MGtQblFNX2cxMnljUkUxY2N3LTZyUER0WHBwTXlIZXpmNXBLWlcwYzF6bV9hQkN3bzJLOHVhNHFyYXR3ZVFHWllXdWVmUGgzWXp1ZE55TDhYRzB5WU1FNG5DYXF5WkdPRXdKaEI1X0paSmdJRkZ4MWVMREl3aXAyaHhsN0dJd25QZ0dWZHJxTkx6X1VCNENFRWZTZXJFN25LamExNGtYME5NREpySEQ1cE5SVjQzUmRwOWtMYktndVprcnNPb1psRzNXN2U5UkljQTRqNjJtRWZIaW1BN1E2VDBFY3dzTzVYRUw2UHlUekpzVlQ?oc=5"
+  },
+  {
    "brand": "bape",
    "date_in_title": false,
    "droplist": false,
@@ -944,18 +957,6 @@
    "source": "Hypebeast",
    "title": "Jordan Brand Brings Back the Air Jordan 7 OG \"Playoffs\" for Its 35th Anniversary",
    "url": "https://hypebeast.com/2026/12/air-jordan-7-og-playoffs-jj5628-001-first-look-release-info"
-  },
-  {
-   "brand": "nike",
-   "date": "2027-01-15",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "60ff84321048",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2FAir-Jordan-4-Retro-Spotlight-HV0823-002-Release-Info.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-18T07:42+00:00",
-   "source": "Hypebeast",
-   "title": "The Air Jordan 4 \"Spotlight\" Suits Up in Black Croc and Metallic Silver",
-   "url": "https://hypebeast.com/2026/12/air-jordan-4-retro-spotlight-hv0823-002-release-info"
   }
  ]
 }

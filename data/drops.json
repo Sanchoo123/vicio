@@ -7391,6 +7391,24 @@
    "time": null
   },
   {
+   "brand": "supreme",
+   "date": "2026-12-30",
+   "id": "supreme-2026-12-30",
+   "image": null,
+   "method": "FCFS",
+   "name": "Supreme Infrastructure Approves Warrant Conversion and Grants 21,25,492 Stock Options on D",
+   "origin": "rss",
+   "products": [],
+   "sources": [
+    {
+     "name": "The Globe and Mail",
+     "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNNDBnN3RPeGxaY1I0M1V3cF95VE1pY2RiYVRRdk1tdVl6MGtQblFNX2cxMnljUkUxY2N3LTZyUER0WHBwTXlIZXpmNXBLWlcwYzF6bV9hQkN3bzJLOHVhNHFyYXR3ZVFHWllXdWVmUGgzWXp1ZE55TDhYRzB5WU1FNG5DYXF5WkdPRXdKaEI1X0paSmdJRkZ4MWVMREl3aXAyaHhsN0dJd25QZ0dWZHJxTkx6X1VCNENFRWZTZXJFN25LamExNGtYME5NREpySEQ1cE5SVjQzUmRwOWtMYktndVprcnNPb1psRzNXN2U5UkljQTRqNjJtRWZIaW1BN1E2VDBFY3dzTzVYRUw2UHlUekpzVlQ?oc=5"
+    }
+   ],
+   "status": "confirmado",
+   "time": null
+  },
+  {
    "brand": "bape",
    "date": "2027-01-02",
    "id": "bape-2027-01-02",

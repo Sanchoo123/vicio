@@ -208,6 +208,7 @@
   "81c2dd4032df",
   "82a57da8c8d1",
   "82edacb4cecf",
+  "83e77dec2303",
   "84b3b73825ed",
   "855ca0eb1362",
   "85df5e7b8a66",
@@ -1451,6 +1452,14 @@
    "img": true,
    "n": 0,
    "status": "rumor",
+   "time": null
+  },
+  "supreme-2026-12-30": {
+   "date": "2026-12-30",
+   "droplist": false,
+   "img": false,
+   "n": 0,
+   "status": "confirmado",
    "time": null
   },
   "supreme-2027-01-18": {
