@@ -1,6 +1,17 @@
 {
  "news": [
   {
+   "brand": "gallerydept",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "6db49c3d53dd",
+   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2027%2F01%2F01%2Fgallery-dept-thomas-black-flames-00.jpg?w=800&cbr=1&q=90&fit=max",
+   "published": "2027-01-01T12:09+00:00",
+   "source": "Hypebeast",
+   "title": "GALLERY DEPT. Goes Solo With the Thomas Sneaker “Black Flames”",
+   "url": "https://hypebeast.com/2027/1/gallery-dept-thomas-sneaker-black-flames-release-info"
+  },
+  {
    "brand": "nike",
    "date": "2027-01-01",
    "date_in_title": false,
@@ -946,18 +957,6 @@
    "source": "House of Heat°",
    "title": "LISA x A BATHING APE \"BABY LISA\" Collection Drops Dec. 19",
    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBST1pUUEFMT3NJTFhNR1EyV3MtcGVuRUVFa21GOGZMalNDNFMzWWNJOFpJbzRxNlQydGg0RWRqUTYydzhGS184WV8xRUVWaFFydy1wZmpIeXdyUWlHRTRURFlMSF9NS0J0?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2027-03-05",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "c4dcd725172c",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F18%2Fnike-air-griffey-max-1-seattles-finest-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-19T04:00+00:00",
-   "source": "Hypebeast",
-   "title": "Nike Honors Two Pacific Northwest Icons With the Air Griffey Max 1 \"Seattle's Finest\"",
-   "url": "https://hypebeast.com/2026/12/nike-air-griffey-max-1-seattles-finest-release-info"
   }
  ]
 }
