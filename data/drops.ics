@@ -1182,4 +1182,14 @@ DESCRIPTION:Virgil Abloh’s Pan-African Flag Supreme Box Logo\nMétodo: F
 URL:https://hypebeast.com/2026/12/virgil-abloh-pan-african-flag-supreme-bo
  x-logo-the-codes-nyc
 END:VEVENT
+BEGIN:VEVENT
+UID:palace-2027-01-22@vicio
+DTSTAMP:20270122T000000Z
+DTSTART:20270122T110000Z
+DTEND:20270122T113000Z
+SUMMARY:Palace · Drop semanal (previsto)
+DESCRIPTION:Drop semanal\nMétodo: FCFS\nRitmo habitual da marca: https://
+ www.palaceskateboards.com
+URL:https://www.palaceskateboards.com
+END:VEVENT
 END:VCALENDAR

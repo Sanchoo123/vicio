@@ -1267,6 +1267,14 @@
    "status": "previsto",
    "time": "11:00"
   },
+  "palace-2027-01-22": {
+   "date": "2027-01-22",
+   "droplist": false,
+   "img": false,
+   "n": 0,
+   "status": "previsto",
+   "time": "11:00"
+  },
   "represent-2026-11-13": {
    "date": "2026-11-13",
    "droplist": false,
@@ -2648,7 +2656,7 @@
     9180641656962,
     9180664529026
    ],
-   "locked": false,
+   "locked": true,
    "url": "https://www.crtz.xyz",
    "watch": {}
   },

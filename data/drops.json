@@ -7479,6 +7479,24 @@
    ],
    "status": "rumor",
    "time": null
+  },
+  {
+   "brand": "palace",
+   "date": "2027-01-22",
+   "id": "palace-2027-01-22",
+   "image": null,
+   "method": "FCFS",
+   "name": "Drop semanal",
+   "origin": "pattern",
+   "products": [],
+   "sources": [
+    {
+     "name": "Ritmo habitual da marca",
+     "url": "https://www.palaceskateboards.com"
+    }
+   ],
+   "status": "previsto",
+   "time": "11:00"
   }
  ]
 }
