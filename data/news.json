@@ -122,8 +122,7 @@
   },
   {
    "brand": "corteiz",
-   "date": "2026-12-30",
-   "date_in_title": true,
+   "date_in_title": false,
    "droplist": false,
    "id": "4d1ced7085db",
    "image": null,
@@ -479,6 +478,18 @@
    "source": "MNEEMO",
    "title": "Corteiz Black Widow Shox: On Sale Now for £174.99, and Which Sizes Are Left",
    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9LXzJudURXQ242aExFVVlSZ01kLVBiSUVKZF9DTHNDTzRCX1VOMzlmLThLTk55RnJveFZfc3Z0alpDNUlCSHhyTnN1T0hYQWxOWVc3NEZBQ1czMGpDdW13SmsyV3I4dWc5aElqcUJqWF9HYVdFRU9EVkphQzA?oc=5"
+  },
+  {
+   "brand": "stussy",
+   "date_in_title": false,
+   "droplist": false,
+   "id": "0371b8dd15e7",
+   "image": null,
+   "published": "2026-12-23T18:31+00:00",
+   "quiet": true,
+   "source": "finally offline",
+   "title": "Stüssy Collabs 2026: Six Old Friends and a Newcomer",
+   "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOOUZTWlVJbl9Jcks4VWZxTGppYjlOck12SGRTQldvVExhNkxHSUY5dU1JcVZCTGI5NXpuQ2UtVnJNTkU0S3FZbXIwMTU0NVB3REdqeFFzZUhld1RmampKUlpULW93akxkTFppOU0tYnJkeW11OE1mVWFIM0U2UHVQZkNBbGwyQQ?oc=5"
   },
   {
    "brand": "nike",
@@ -947,18 +958,6 @@
    "source": "House of Heat°",
    "title": "CORDURA Fabric & Stussy Colors Take Over This Nike Air Max Plus",
    "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE8tOW1DbHV6UnZaN2hYX3ZIcXczUmVxMjdrVlpTa2E5RDZJR2NmUU1YLU1VNWpkNHpnT3JBUS04UHVVRkozOFU3Wm81MHlOc3ZEMVA5R1R2Wjh6TzM4allDT3lWRnVjcGtWSHljd2t2X0plcW5xTFBEZXp3?oc=5"
-  },
-  {
-   "brand": "nike",
-   "date": "2027-02-25",
-   "date_in_title": false,
-   "droplist": false,
-   "id": "df9cf695d23f",
-   "image": "https://image-cdn.hypb.st/https%3A%2F%2Fhypebeast.com%2Fimage%2F2026%2F12%2F16%2Fnike-kobe-10-flyknit-elite-protro-year-of-the-goat-iu7420-100-first-look-release-info-000.jpg?w=800&cbr=1&q=90&fit=max",
-   "published": "2026-12-18T08:35+00:00",
-   "source": "Hypebeast",
-   "title": "First Look at the Nike Kobe 10 Flyknit Elite Protro \"Year of the Goat\"",
-   "url": "https://hypebeast.com/2026/12/nike-kobe-10-flyknit-elite-protro-year-of-the-goat-iu7420-100-first-look-release-info"
   }
  ]
 }
